@@ -71,29 +71,30 @@ button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
 .ask{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:24px;padding:12px 18px;font-size:clamp(22px,5.6vw,32px);font-weight:800;line-height:1.15;box-shadow:0 5px 0 rgba(0,0,0,.08);max-width:100%}
 .ask .say{width:56px;height:56px;border-radius:50%;background:var(--sun);display:grid;place-items:center;flex:none}
 .ask .say svg{width:30px;height:30px;fill:none;stroke:#1d2a3a;stroke-width:3;stroke-linecap:round}
-.show{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;background:var(--card);border-radius:24px;padding:14px;max-width:100%;font-size:clamp(34px,9vw,56px);line-height:1.1}
-.show .big1{font-size:1.8em}
+.show{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;background:var(--card);border-radius:24px;padding:14px;max-width:100%;font-size:clamp(42px,11vw,66px);line-height:1.1}
+.show .big1{font-size:2em}
 .show .grp{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:100%}
 .show .op{font-weight:800;color:var(--red);margin:0 6px}
 .x{position:relative;opacity:.4}
 .x::after{content:"";position:absolute;left:-4%;right:-4%;top:46%;height:6px;background:var(--red);transform:rotate(-35deg);border-radius:3px}
 .opts{display:grid;gap:14px;width:100%;grid-template-columns:repeat(var(--c,3),minmax(0,1fr))}
 @media(max-width:520px){.opts.c4{--c:2!important}}
-.o{background:var(--card);border-radius:26px;min-height:clamp(110px,20vh,210px);display:grid;place-items:center;padding:10px;box-shadow:0 7px 0 rgba(0,0,0,.12);font-size:clamp(50px,13vw,80px);line-height:1;font-weight:800;transition:transform .12s,opacity .3s;overflow:hidden}
+.o{background:var(--card);border-radius:26px;min-height:clamp(110px,20vh,210px);display:grid;place-items:center;padding:10px;box-shadow:0 7px 0 rgba(0,0,0,.12);font-size:clamp(64px,calc(60vw / var(--c,3)),120px);line-height:1;font-weight:800;transition:transform .12s,opacity .3s;overflow:hidden}
 .o:active{transform:translateY(4px)}
 .o svg{width:min(100%,120px);height:auto}
-.o.txt{font-size:clamp(42px,11vw,68px)}
+.o.txt{font-size:clamp(48px,calc(54vw / var(--c,3)),96px)}
+@media(max-width:520px){.opts.c4 .o{font-size:clamp(70px,25vw,112px)}.opts.c4 .o.txt{font-size:clamp(60px,22vw,96px)}}
 .o.ok{background:#d9f7df;box-shadow:0 7px 0 #57c46b;animation:pop .5s}
 :root[data-theme=dark] .o.ok{background:#1f4a2b}
 .o.no{opacity:.35;animation:shake .4s}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
-.cmp .o{font-size:clamp(24px,6vw,40px);min-height:200px;align-content:center;display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.cmp .o{font-size:clamp(34px,9vw,54px);min-height:200px;align-content:center;display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
 .cnti{position:relative;display:inline-grid;place-items:center;font-size:clamp(48px,12vw,76px);width:1.35em;height:1.35em;background:var(--card);border-radius:22px;box-shadow:0 6px 0 rgba(0,0,0,.1);transition:transform .2s}
 .cnti.done{transform:scale(.92);background:#fff3c4}
 :root[data-theme=dark] .cnti.done{background:#4a3c10}
 .cnti i{position:absolute;top:-10px;right:-10px;font-style:normal;font-size:26px;font-weight:800;background:var(--red);color:#fff;border-radius:50%;width:42px;height:42px;display:grid;place-items:center}
 .field{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;padding:10px}
-.seq{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;font-size:clamp(34px,9vw,56px)}
+.seq{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;font-size:clamp(42px,12vw,64px)}
 .seq span{background:var(--card);border-radius:18px;width:1.4em;height:1.4em;display:grid;place-items:center}
 .seq .q{background:var(--sun);color:#1d2a3a;font-weight:800}
 .big{font-size:clamp(70px,20vw,120px);line-height:1;font-weight:800}
@@ -217,11 +218,11 @@ const boop=()=>tone([[260,.25,'triangle'],[200,.3,'triangle']]);
 /* ---------- Dữ liệu ---------- */
 const COLORS=[{n:'đỏ',c:'#e53935',w:'red'},{n:'vàng',c:'#fdd835',w:'yellow'},{n:'xanh dương',c:'#1e88e5',w:'blue'},{n:'xanh lá',c:'#43a047',w:'green'},{n:'cam',c:'#fb8c00',w:'orange'},{n:'tím',c:'#8e24aa',w:'purple'},{n:'hồng',c:'#f06292',w:'pink'},{n:'nâu',c:'#795548',w:'brown'},{n:'đen',c:'#263238',w:'black'},{n:'trắng',c:'#ffffff',w:'white'}];
 const ANIMALS=[{n:'con mèo',e:'🐱',s:'meo meo'},{n:'con chó',e:'🐶',s:'gâu gâu'},{n:'con gà',e:'🐔',s:'ò ó o'},{n:'con vịt',e:'🦆',s:'cạp cạp'},{n:'con bò',e:'🐮',s:'ụm bò'},{n:'con lợn',e:'🐷',s:'ụt ịt'},{n:'con dê',e:'🐐',s:'be be'},{n:'con ngựa',e:'🐴',s:'hí hí'},{n:'con ếch',e:'🐸',s:'ộp ộp'},{n:'con chim',e:'🐦',s:'chíp chíp'},{n:'con sư tử',e:'🦁',s:'gừm gừm'},{n:'con cừu',e:'🐑',s:'be be'},{n:'con voi',e:'🐘',s:'',x:1},{n:'con khỉ',e:'🐒',s:'khẹc khẹc',x:1},{n:'con thỏ',e:'🐰',s:'',x:1},{n:'con gấu',e:'🐻',s:'',x:1},{n:'con rùa',e:'🐢',s:'',x:1},{n:'con chuột',e:'🐭',s:'chít chít',x:1},{n:'con hổ',e:'🐯',s:'',x:1},{n:'con cá',e:'🐟',s:'',x:1}];
-const FRUITS=[{n:'quả táo',e:'🍎'},{n:'quả chuối',e:'🍌'},{n:'quả cam',e:'🍊'},{n:'chùm nho',e:'🍇'},{n:'quả dưa hấu',e:'🍉'},{n:'quả dâu tây',e:'🍓'},{n:'quả dứa',e:'🍍'},{n:'quả xoài',e:'🥭'},{n:'quả lê',e:'🍐'},{n:'quả dừa',e:'🥥'},{n:'quả đào',e:'🍑'},{n:'quả chanh',e:'🍋'}];
-const VEGS=[{n:'củ cà rốt',e:'🥕'},{n:'bắp ngô',e:'🌽'},{n:'quả cà chua',e:'🍅'},{n:'quả dưa chuột',e:'🥒'},{n:'củ khoai tây',e:'🥔'},{n:'củ hành tây',e:'🧅'},{n:'cây súp lơ xanh',e:'🥦'},{n:'quả cà tím',e:'🍆'},{n:'quả ớt',e:'🌶️'},{n:'cây nấm',e:'🍄'},{n:'quả bí ngô',e:'🎃'},{n:'củ tỏi',e:'🧄'}];
+const FRUITS=[{n:'quả táo',e:'🍎'},{n:'quả chuối',e:'🍌'},{n:'quả cam',e:'🍊'},{n:'chùm nho',e:'🍇'},{n:'quả dưa hấu',e:'🍉'},{n:'quả dâu tây',e:'🍓'},{n:'quả dứa',e:'🍍'},{n:'quả xoài',e:'🥭'},{n:'quả lê',e:'🍐'},{n:'quả dừa',e:'🥥'}];
+const VEGS=[{n:'củ cà rốt',e:'🥕'},{n:'bắp ngô',e:'🌽'},{n:'quả cà chua',e:'🍅'},{n:'quả dưa chuột',e:'🥒'},{n:'củ khoai tây',e:'🥔'},{n:'cây súp lơ xanh',e:'🥦'},{n:'quả cà tím',e:'🍆'},{n:'quả ớt',e:'🌶️'},{n:'cây nấm',e:'🍄'},{n:'quả bí ngô',e:'🎃'}];
 const VEH=[{n:'ô tô',e:'🚗',s:'bim bim'},{n:'xe buýt',e:'🚌',s:''},{n:'xe đạp',e:'🚲',s:'kính coong'},{n:'xe máy',e:'🏍️',s:'brừm brừm'},{n:'tàu hoả',e:'🚂',s:'xình xịch, tu tu'},{n:'máy bay',e:'✈️',s:'ù ù'},{n:'trực thăng',e:'🚁',s:'phành phạch'},{n:'thuyền buồm',e:'⛵',s:''},{n:'xe cứu hoả',e:'🚒',s:'i u i u'},{n:'xe cứu thương',e:'🚑',s:''},{n:'máy cày',e:'🚜',s:'tạch tạch'},{n:'tàu thuỷ',e:'🚢',s:''}];
-const BODY=[{n:'đôi mắt',e:'👀',d:'Bé dùng gì để nhìn?'},{n:'cái tai',e:'👂',d:'Bé dùng gì để nghe?'},{n:'cái mũi',e:'👃',d:'Bé dùng gì để ngửi?'},{n:'cái miệng',e:'👄',d:'Bé dùng gì để ăn?'},{n:'bàn tay',e:'✋',d:'Bé dùng gì để cầm đồ chơi?'},{n:'bàn chân',e:'🦶',d:'Bé dùng gì để đi?'},{n:'cái răng',e:'🦷',d:'Bé dùng gì để nhai?'},{n:'cánh tay',e:'💪',d:'Bé dùng gì để ôm mẹ?'}];
-const JOBS=[{n:'chú công an',e:'👮',d:'Ai giữ trật tự, giúp đỡ mọi người?'},{n:'bác sĩ',e:'🧑‍⚕️',d:'Ai khám bệnh cho bé?'},{n:'đầu bếp',e:'🧑‍🍳',d:'Ai nấu món ăn ngon?'},{n:'lính cứu hoả',e:'🧑‍🚒',d:'Ai dập tắt đám cháy?'},{n:'bác nông dân',e:'🧑‍🌾',d:'Ai trồng lúa, trồng rau?'},{n:'cô giáo',e:'👩‍🏫',d:'Ai dạy bé học ở lớp?'},{n:'chú công nhân',e:'👷',d:'Ai xây những ngôi nhà cao?'},{n:'phi công',e:'🧑‍✈️',d:'Ai lái máy bay?'},{n:'hoạ sĩ',e:'🧑‍🎨',d:'Ai vẽ những bức tranh đẹp?'},{n:'thợ sửa xe',e:'🧑‍🔧',d:'Ai sửa xe bị hỏng?'}];
+const BODY=[{n:'đôi mắt',e:'👀',d:'Bé dùng gì để nhìn?'},{n:'cái tai',e:'👂',d:'Bé dùng gì để nghe?'},{n:'cái mũi',e:'👃',d:'Bé dùng gì để ngửi?'},{n:'cái miệng',e:'👄',d:'Bé dùng gì để ăn?'},{n:'bàn tay',e:'✋',d:'Bé dùng gì để cầm đồ chơi?'},{n:'bàn chân',e:'🦶',d:'Bé dùng gì để đi?'},{n:'cái răng',e:'🦷',d:'Bé dùng gì để nhai?'}];
+const JOBS=[{n:'chú công an',e:'👮',d:'Ai giữ trật tự, giúp đỡ mọi người?'},{n:'bác sĩ',e:'🧑‍⚕️',d:'Ai khám bệnh cho bé?'},{n:'đầu bếp',e:'🧑‍🍳',d:'Ai nấu món ăn ngon?'},{n:'lính cứu hoả',e:'🧑‍🚒',d:'Ai dập tắt đám cháy?'},{n:'bác nông dân',e:'🧑‍🌾',d:'Ai trồng lúa, trồng rau?'},{n:'cô giáo',e:'👩‍🏫',d:'Ai dạy bé học ở lớp?'},{n:'chú công nhân',e:'👷',d:'Ai xây những ngôi nhà cao?'},{n:'phi công',e:'🧑‍✈️',d:'Ai lái máy bay?'}];
 const FEEL=[{n:'vui',e:'😄',d:'Bé được tặng quà, bé thấy thế nào?'},{n:'buồn',e:'😢',d:'Đồ chơi yêu thích bị hỏng, bé thấy thế nào?'},{n:'tức giận',e:'😠',d:'Bạn giật đồ chơi của bé, bé thấy thế nào?'},{n:'sợ hãi',e:'😨',d:'Trời có sấm sét rất to, bé thấy thế nào?'},{n:'buồn ngủ',e:'😴',d:'Đến tối muộn, bé thấy thế nào?'},{n:'ngạc nhiên',e:'😲',d:'Bé bất ngờ thấy cầu vồng, bé thấy thế nào?'},{n:'bị ốm',e:'🤒',d:'Bé bị sốt, bé thấy thế nào?'}];
 const SHAPES=[{n:'hình tròn',d:'<circle cx="50" cy="50" r="40"/>'},{n:'hình vuông',d:'<rect x="12" y="12" width="76" height="76" rx="6"/>'},{n:'hình tam giác',d:'<path d="M50 10L92 88H8z"/>'},{n:'hình chữ nhật',d:'<rect x="4" y="26" width="92" height="48" rx="6"/>'},{n:'hình ngôi sao',d:'<path d="M50 6l12 28 30 3-23 20 7 30-26-16-26 16 7-30L8 37l30-3z"/>'},{n:'hình trái tim',d:'<path d="M50 88S8 62 8 34a20 20 0 0142-6 20 20 0 0142 6c0 28-42 54-42 54z"/>'},{n:'hình bầu dục',d:'<ellipse cx="50" cy="50" rx="44" ry="28"/>'},{n:'hình thoi',d:'<path d="M50 6L90 50 50 94 10 50z"/>'}];
 const THINGS=[{e:'🍎',n:'quả táo'},{e:'🍌',n:'quả chuối'},{e:'🐟',n:'con cá'},{e:'🚗',n:'chiếc ô tô'},{e:'🎈',n:'quả bóng bay'},{e:'🐤',n:'chú gà con'},{e:'🌸',n:'bông hoa'},{e:'⭐',n:'ngôi sao'},{e:'🧸',n:'chú gấu bông'}];
@@ -245,7 +246,7 @@ const PRAISE=['Giỏi quá!','Đúng rồi!','Tuyệt vời!','Hoan hô bé!','B
 const NOPT={mam:[2,3,4],choi:[3,4,6]};
 const lvOf=id=>{const s=D.stars[id]||0;return s>=25?3:s>=10?2:1};
 let age='mam',game=null,busy=false,lastAns=null,L=1;
-const N=()=>NOPT[age][L-1];
+const N=()=>Math.min(NOPT[age][L-1],innerWidth<600?4:6);
 
 function fresh(pool,key){let x,k=0;do{x=pick(pool)}while(pool.length>1&&key(x)===lastAns&&++k<20);lastAns=key(x);return x}
 function opts(pool,a,n,key){const out=[a],seen=new Set([key(a)]);for(const o of shuffle(pool)){if(out.length>=n)break;if(!seen.has(key(o))){seen.add(key(o));out.push(o)}}return shuffle(out)}
@@ -285,7 +286,7 @@ function gCount(){const max=[3,5,7][L-1];let n;do{n=1+rnd(max)}while(n===lastAns
 function nameGame(pool,ask,wp){const a=fresh(pool,x=>x.n);const d=L>1&&a.d&&Math.random()<.6;const q=d?a.d:ask(a);
  quiz({ask:q,speak:q,opts:opts(pool,a,N(),x=>x.n).map(x=>pic(x,a,wp)),right:'Đúng rồi, '+a.n})}
 function gSize(){const n=N();const th=pick(THINGS.concat(FRUITS,ANIMALS.slice(0,12)));const big=Math.random()<.5;
- const ss={2:[.5,1.15],3:[.45,.75,1.15],4:[.4,.6,.85,1.15]}[n];const t=big?ss[ss.length-1]:ss[0];
+ const ss={2:[.5,1],3:[.45,.7,1],4:[.4,.6,.8,1]}[n];const t=big?ss[ss.length-1]:ss[0];
  const w=n===2?(big?'to hơn':'nhỏ hơn'):(big?'to nhất':'nhỏ nhất');
  quiz({ask:'Cái nào '+w+'?',speak:'Bé chạm vào '+th.n+' '+w,opts:shuffle(ss).map(s=>({html:`<span style="font-size:${s}em">${th.e}</span>`,ok:s===t,label:'',wrong:'Chưa đúng, bé nhìn kỹ lại nhé'})),right:'Đúng rồi, cái này '+w})}
 function gSame(){const groups=[ANIMALS,FRUITS,VEH,VEGS];const all=groups.flat();const a=pick(all);const src=L===3?groups.find(g=>g.includes(a)):all;
