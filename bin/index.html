@@ -169,6 +169,7 @@ body.port .num b{font-size:13cqw}body.port .num i{font-size:4.4cqw}
   <div class="row" style="margin-top:14px"><button class="go" id="again">Chơi lại</button><button class="go alt" id="ovMap">Bản đồ</button></div>
 </div></div>
 <div class="fx" id="fx"></div>
+<script src="../voice.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -189,12 +190,11 @@ let AGE=DB.age||'S';
 /* ---------- Giọng đọc, âm thanh ---------- */
 const syn=window.speechSynthesis;let vi=null;
 const lv=()=>{if(syn)vi=syn.getVoices().find(v=>/^vi/i.test(v.lang))||null};if(syn){lv();syn.onvoiceschanged=lv}
-function say(t,keep){if(!syn)return Promise.resolve();try{if(syn.speaking||syn.pending)syn.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='vi-VN';if(vi)u.voice=vi;u.rate=.92;u.pitch=1.2;
- setMood('talk');return new Promise(r=>{let done=false;const f=()=>{if(done)return;done=true;if(!keep)setMood('happy');r()};u.onend=f;u.onerror=f;setTimeout(f,Math.max(1800,t.length*95));syn.speak(u)})}catch(e){return Promise.resolve()}}
-const hush=()=>{try{if(syn)syn.cancel()}catch(e){}};
+function say(t,keep){setMood('talk');return VO.say(t,{rate:.92,pitch:1.2}).then(()=>{if(!keep)setMood('happy')})}
+const hush=()=>VO.stop();
 let ac=null;
-function tone(seq){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();let t=ac.currentTime;for(const [f,d,ty] of seq){const o=ac.createOscillator(),g=ac.createGain();o.type=ty||'sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.22,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d);t+=d*.8}}catch(e){}}
-const ding=()=>tone([[660,.12],[880,.12],[1320,.25]]),boop=()=>tone([[260,.22,'triangle'],[200,.25,'triangle']]),pip=k=>tone([[420+k*70,.15]]);
+function tone(seq){const n=seq.length;if(n===1)VO.sfx('dem',Math.min(2,Math.max(.5,seq[0][0]/880)),.8);else if(n===2)VO.sfx('ghep');else VO.sfx('dung')}
+const ding=()=>VO.sfx('dung'),boop=()=>VO.sfx('sai',1,.8),pip=k=>tone([[420+k*70,.15]]);
 
 /* ---------- Nghé Bin dẫn đường ---------- */
 const POSE={happy:'bin_wave',talk:'bin_point',sad:'bin_sad',think:'bin_think'};
@@ -238,7 +238,7 @@ const clearSel=()=>{if(selected)selected.classList.remove('sel');selected=null};
 const back=el=>{clearSel();el.style.transform='';el.classList.add('no');setTimeout(()=>el.classList.remove('no'),420)};
 let mistakes=0,missUntil=0;
 const miss=(msg,el)=>{if(Date.now()<missUntil){if(el)back(el);return}missUntil=Date.now()+700;if(!(el&&el._missed)){mistakes++;if(el)el._missed=1}boop();sad();if(el)back(el);$('#bubble').textContent=msg;say(msg)};
-const praise=()=>pick(['Bé giỏi quá!','Đúng rồi!','Hoan hô bé!','Tuyệt vời!']);
+const praise=()=>pick(['Bé giỏi quá!','Đúng rồi!','Hoan hô bé!','Tuyệt vời!','Bé tinh mắt quá!','Bé làm tốt lắm!','Xuất sắc!','Bé nhanh tay quá!','Bin thích quá, bé giỏi ghê!','Bé thông minh quá!']);
 
 /* Hình dễ nhầm với nhau: không cho xuất hiện cùng lúc */
 const SIM={cam:['xoai','bido'],bido:['cam'],o_di_bien:['mu_coi'],mu_coi:['o_di_bien'],xoai:['cam'],raucai:['raumuong'],raumuong:['raucai'],ho:['su_tu'],su_tu:['ho'],gau:['khi'],khi:['gau'],vo_so:['oc'],oc:['vo_so'],cua:['tom'],tom:['cua'],
@@ -455,7 +455,7 @@ async function run(){const tok=++RUN;mistakes=0;$('#ov').classList.remove('on');
 function confetti(){const fx=$('#fx');const cs=['#ff5a4e','#ffc93c','#2f9be8','#57c46b','#8e24aa'];for(let i=0;i<50;i++){const e=document.createElement('i');e.style.left=rnd(100)+'vw';e.style.background=pick(cs);e.style.animationDelay=(Math.random()*.5)+'s';fx.appendChild(e)}setTimeout(()=>fx.innerHTML='',2400)}
 function finish(){const st=mistakes===0?3:mistakes<=3?2:1;$('#ovS').innerHTML=stars(st);$('#ovBin').innerHTML='<img src="img/bin_jump.webp" alt="" style="height:100%;object-fit:contain">';
  $('#stk').innerHTML=`<img src="img/${TRIP.pose}.webp" alt="Hình dán ${TRIP.title}">`;$('#tip').textContent=' '+pick(TRIP.tips);
- $('#ov').classList.add('on');confetti();ding();const r=DB.trips[TRIP.id]||{best:0,done:0};r.best=Math.max(r.best,st);r.done++;DB.trips[TRIP.id]=r;saveDB();
+ $('#ov').classList.add('on');confetti();VO.sfx('vo_tay_chuc_mung');const r=DB.trips[TRIP.id]||{best:0,done:0};r.best=Math.max(r.best,st);r.done++;DB.trips[TRIP.id]=r;saveDB();
  talk(TRIP.bye+' Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!')}
 function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{if(history.state&&history.state.trip)history.replaceState({trip:id},'');else history.pushState({trip:id},'')}catch(e){}run()}
 addEventListener('popstate',()=>{if(TRIP)goMap()});
