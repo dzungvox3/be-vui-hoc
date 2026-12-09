@@ -1,4 +1,4 @@
-cap nhat 2026-12-10 01:09
-xong 3464 / 6299, con lai 2835
+cap nhat 2026-12-10 02:10
+xong 4104 / 6299, con lai 2195
 thu tu uu tien: (a) khen/dong vien/so dem, (b) cau <= 30 ky tu, (c) con lai theo do dai tang dan
 chay lai: tools/dieu_phoi_giong.sh (bo qua file da co)
