@@ -1,4 +1,4 @@
-# 182 xong, 20 chua ve (tong 202)
+# 197 xong, 5 chua ve (tong 202)
 xong	nguoi-nghe/cong_an.png	chú công an giao thông
 xong	nguoi-nghe/bo_doi.png	chú bộ đội
 xong	nguoi-nghe/bac_si.png	bác sĩ
@@ -181,21 +181,21 @@ xong	noi-chon/rang.png	phòng khám răng
 xong	noi-chon/ban_an.png	nhà hàng
 xong	noi-chon/canh_dong.png	cánh đồng lúa
 xong	noi-chon/truong_hoc.png	trường học
-chua_ve	noi-chon/cong_truong.png	công trường
-chua_ve	noi-chon/ngoi_nha.png	ngôi nhà
-chua_ve	noi-chon/bien.png	biển
-chua_ve	noi-chon/duong_pho.png	đường phố
-chua_ve	noi-chon/den_giao_thong.png	đèn giao thông
-chua_ve	noi-chon/bien_bao.png	qua đường
-chua_ve	noi-chon/be_boi.png	bể bơi
-chua_ve	noi-chon/bep_lua.png	bếp lửa
-chua_ve	thien-nhien/binh_minh.png	buổi sáng
-chua_ve	thien-nhien/mat_troi.png	buổi trưa
-chua_ve	thien-nhien/trang.png	buổi tối
-chua_ve	thien-nhien/may_den.png	mây đen
-chua_ve	thien-nhien/mua.png	trời mưa
-chua_ve	thien-nhien/cau_vong.png	cầu vồng
-chua_ve	thien-nhien/sao.png	ngôi sao
+xong	noi-chon/cong_truong.png	công trường
+xong	noi-chon/ngoi_nha.png	ngôi nhà
+xong	noi-chon/bien.png	biển
+xong	noi-chon/duong_pho.png	đường phố
+xong	noi-chon/den_giao_thong.png	đèn giao thông
+xong	noi-chon/bien_bao.png	qua đường
+xong	noi-chon/be_boi.png	bể bơi
+xong	noi-chon/bep_lua.png	bếp lửa
+xong	thien-nhien/binh_minh.png	buổi sáng
+xong	thien-nhien/mat_troi.png	buổi trưa
+xong	thien-nhien/trang.png	buổi tối
+xong	thien-nhien/may_den.png	mây đen
+xong	thien-nhien/mua.png	trời mưa
+xong	thien-nhien/cau_vong.png	cầu vồng
+xong	thien-nhien/sao.png	ngôi sao
 chua_ve	thien-nhien/hoa.png	bông hoa
 chua_ve	thien-nhien/hoa_dao.png	bông hoa (mật hoa)
 chua_ve	thien-nhien/cay.png	cây to
