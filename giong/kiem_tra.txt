@@ -1,0 +1,18 @@
+# 2026-12-10 05:53  tong 6299, dat 6283, loi lan dau 16 (da thu lai tung cau), con loi 16
+# quy tac: 0.06-0.25 s/ky tu (+1.2 s dem), toi thieu 0.4 s, khung MP3 hop le
+qua_dai	1.87s	340ca71c	vi	1
+qua_dai	1.87s	370cabd5	vi	2
+qua_dai	1.87s	360caa42	vi	3
+qua_dai	1.87s	330ca589	vi	6
+qua_dai	1.87s	320ca3f6	vi	7
+qua_dai	1.87s	3d0cb547	vi	8
+qua_dai	1.87s	1beb2a44	vi	10
+qua_dai	1.87s	1ceb2bd7	vi	11
+qua_dai	1.87s	1deb2d6a	vi	12
+qua_dai	1.87s	1eeb2efd	vi	13
+qua_dai	1.87s	17eb23f8	vi	14
+qua_dai	1.87s	18eb258b	vi	15
+qua_dai	1.87s	19eb271e	vi	16
+qua_dai	1.87s	1aeb28b1	vi	17
+qua_dai	1.87s	13eb1dac	vi	18
+qua_dai	1.87s	14eb1f3f	vi	19
