@@ -459,9 +459,10 @@ function finish(){const st=mistakes===0?3:mistakes<=3?2:1;$('#ovS').innerHTML=st
  $('#stk').innerHTML=`<img src="img/${TRIP.pose}.webp" alt="Hình dán ${TRIP.title}">`;$('#tip').textContent=' '+pick(TRIP.tips);
  $('#ov').classList.add('on');confetti();ding();const r=DB.trips[TRIP.id]||{best:0,done:0};r.best=Math.max(r.best,st);r.done++;DB.trips[TRIP.id]=r;saveDB();
  talk(TRIP.bye+' Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!')}
-function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{history.pushState({trip:id},'')}catch(e){}run()}
+function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{if(history.state&&history.state.trip)history.replaceState({trip:id},'');else history.pushState({trip:id},'')}catch(e){}run()}
 addEventListener('popstate',()=>{if(TRIP)goMap()});
-$('#toMap').onclick=()=>{if(history.state&&history.state.trip)history.back();else goMap()};
+/* Nút bản đồ: về thẳng bản đồ, không dựa vào history.back() (trong khung nhúng hoặc trình duyệt trong app, back() có thể không có tác dụng). Nút quay lại của điện thoại vẫn dùng popstate. */
+$('#toMap').onclick=()=>goMap();
 $('#again').onclick=()=>run();
 $('#ovMap').onclick=()=>$('#toMap').onclick();
 document.querySelectorAll('.age button').forEach(b=>b.onclick=()=>{AGE=b.dataset.a;DB.age=AGE;saveDB();drawMap();say(AGE==='S'?'Bé hai đến ba tuổi':'Bé bốn đến năm tuổi')});
