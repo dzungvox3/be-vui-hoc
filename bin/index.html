@@ -145,6 +145,7 @@ body.port .num b{font-size:13cqw}body.port .num i{font-size:4.4cqw}
 @media(max-width:560px){#mapS header h1{display:none}#mapS header{justify-content:space-between}}
 @media(max-height:720px){.ov #ovBin{display:none}.ov .sticker img{width:80px;height:80px}.ov .box{padding:12px 16px 16px}.stars{font-size:38px}}
 .spot{min-height:44px;justify-content:center}.age button{min-height:40px}#mapS header .home{min-height:40px;display:inline-flex;align-items:center}header .back{width:44px;height:44px}
+.basket .lab{white-space:nowrap}
 .go.alt{background:var(--sky);box-shadow:0 6px 0 #1d6fb8;animation:none}
 </style>
 </head>
@@ -217,6 +218,7 @@ const spread=(n,y,a=8,b=92)=>Array.from({length:n},(_,i)=>[a+(b-a)*(i+.5)/n,y]);
 /* Vị trí hàng đồ vật phía trên khi phía dưới có giỏ/đích */
 function topRow(bg,n){const sh=bg==='cho';if(!PORT)return n<=6?spread(n,sh?55:56):spread(Math.ceil(n/2),sh?55:50).concat(spread(n-Math.ceil(n/2),sh?55:50).map(([x,y])=>[x,y]));
  if(n<=4)return spread(n,sh?44:48);const a=Math.ceil(n/2);return spread(a,sh?44:44).concat(spread(n-a,sh?60:60))}
+function relayout(){const s=$('#scene');s.querySelectorAll('*').forEach(e=>{if(e._lay)e._lay();if(e._pos){const [x,y]=e._pos();e.style.left=x+'%';e.style.top=y+'%'}})}
 function onTap(el,fn){let sx=0,sy=0,down=false;el.addEventListener('pointerdown',e=>{down=true;sx=e.clientX;sy=e.clientY});el.addEventListener('pointerup',e=>{if(!down)return;down=false;if(Math.abs(e.clientX-sx)+Math.abs(e.clientY-sy)<14)fn(e)});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn(e)}})}
 function item(s,k,x,y,label){const b=document.createElement('button');b.className='it';b.style.left=x+'%';b.style.top=y+'%';b.innerHTML=im(k);b.setAttribute('aria-label',label||'');b.style.rotate=(rnd(13)-6)+'deg';s.appendChild(b);return b}
 function flyTo(el,target,html,cb){const a=el.getBoundingClientRect(),b=target.getBoundingClientRect();const f=document.createElement('div');f.className='fly';f.innerHTML=html||el.innerHTML;f.style.left=a.left+'px';f.style.top=a.top+'px';f.style.fontSize=getComputedStyle(el).fontSize;document.body.appendChild(f);
@@ -254,14 +256,14 @@ function mFind(c){const tk=RUN;const s=scene(c.bg);const tg=c.target||pick(c.poo
  const list=shuffle([...Array(k).fill(tg),...fill.slice(0,12-k)]);
  const chip=document.createElement('div');chip.className='chip';chip.innerHTML=`<span class="t">${im(c.box||'ro')}</span><span id="cnt">0</span>/${k} <span class="t">${im(tg[0])}</span>`;s.appendChild(chip);
  let got=0;talk(c.text(NUMW[k],tg[1]));
- return new Promise(res=>{list.forEach((x,i)=>{const [px,py]=slots(c.bg)[i];const b=item(s,x[0],px,py,x[1]);b.dataset.ok=x[0]===tg[0]?1:0;
+ return new Promise(res=>{list.forEach((x,i)=>{const [px,py]=slots(c.bg)[i];const b=item(s,x[0],px,py,x[1]);b._pos=()=>slots(c.bg)[i];b.dataset.ok=x[0]===tg[0]?1:0;
   onTap(b,()=>{if(busy||b.classList.contains('gone'))return;if(x[0]===tg[0]){got++;pip(got);b.classList.add('gone');flyTo(b,chip);$('#cnt').textContent=got;say(NUMW[got]);
     if(got===k){busy=true;setTimeout(async()=>{if(tk!==RUN)return;ding();hop();await talk(c.done(NUMW[k],tg[1]));if(tk===RUN){busy=false;res()}},500)}}
    else miss('Ồ, đây là '+x[1]+'. Mình đang tìm '+tg[1]+' cơ!',b)})})})}
 
 /* Hộp đích ở phía dưới (giỏ, thùng, tủ, hộp màu, mâm) */
-function boxes(s,defs){const n=defs.length;const w=n===2?(PORT?42:36):(PORT?29:26);const gap=(100-n*w)/(n+1);
- return defs.map((d,i)=>{const e=document.createElement('div');e.className='basket';e.dataset.k=d.k;e.style.left=(gap+i*(w+gap))+'cqw';e.style.width=w+'cqw';e.style.height=(PORT?w*.8:w*.66)+'cqw';
+function boxes(s,defs){const n=defs.length;
+ return defs.map((d,i)=>{const e=document.createElement('div');e.className='basket';e.dataset.k=d.k;e._lay=()=>{const w=n===2?(PORT?42:36):(PORT?29:26);const gap=(100-n*w)/(n+1);e.style.left=(gap+i*(w+gap))+'cqw';e.style.width=w+'cqw';e.style.height=(PORT?w*.8:w*.66)+'cqw'};e._lay();
   e.innerHTML=(d.box==='tray'?'<div class="tray"></div>':'<img class="bk" src="img/'+d.box+'.webp" alt="">')+`<div class="in"></div><span class="lab" style="--lc:${d.col||'#fff'}">${d.label}</span>`;s.appendChild(e);return e})}
 
 /* 2. Phân loại: kéo từng đồ vật vào đúng hộp */
@@ -271,31 +273,31 @@ function mSort(c){const tk=RUN;const s=scene(c.bg);const G=c.groups;const list=s
  return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}const x=el._x;if(+t.dataset.k===x[2]){el.classList.add('gone');clearSel();t.querySelector('.in').insertAdjacentHTML('beforeend','<span>'+im(x[0])+'</span>');ding();say(c.ok?c.ok(x,G[x[2]]):x[1]);left--;
     if(!left){busy=true;setTimeout(async()=>{if(tk!==RUN)return;hop();await talk(c.done);if(tk===RUN){busy=false;res()}},600)}}
    else{t.classList.add('no');setTimeout(()=>t.classList.remove('no'),420);miss(c.wrong(x,G[x[2]]),el)}};
-  list.forEach((x,i)=>{const b=item(s,x[0],pos[i][0],pos[i][1],x[1]);b._x=x;b.dataset.k=x[2];draggable(b,()=>T,drop)});
+  list.forEach((x,i)=>{const b=item(s,x[0],pos[i][0],pos[i][1],x[1]);b._pos=()=>topRow(c.bg,list.length)[i];b._x=x;b.dataset.k=x[2];draggable(b,()=>T,drop)});
   T.forEach(t=>t.onclick=()=>{if(busy||!selected)return;drop(selected,t)})})}
 
 /* 3. Đếm và kéo đủ n đồ vật vào hộp */
 function mCount(c){const tk=RUN;const s=scene(c.bg);const n=c.n;let got=0;
- const [d]=boxes(s,[{k:0,box:c.box,label:im(c.item[0])+` <b id="ec">0</b>/${n}`}]);d.style.left=PORT?'29cqw':'58cqw';d.style.width=PORT?'42cqw':'36cqw';d.style.height=PORT?'34cqw':'25cqw';
- const base=slots(c.bg);const tray=(PORT?base.slice(0,8):[base[0],base[1],base[2],base[3],base[6],base[7],base[8],base[9]].map(([x,y])=>[x*.62+2,y])).slice(0,Math.max(n+3,8));
+ const [d]=boxes(s,[{k:0,box:c.box,label:im(c.item[0])+` <b id="ec">0</b>/${n}`}]);d._lay=()=>{d.style.left=PORT?'29cqw':'58cqw';d.style.width=PORT?'42cqw':'36cqw';d.style.height=PORT?'34cqw':'25cqw'};d._lay();
+ const trayF=()=>{const base=slots(c.bg);return (PORT?base.slice(0,8):[base[0],base[1],base[2],base[3],base[6],base[7],base[8],base[9]].map(([x,y])=>[x*.62+2,y])).slice(0,Math.max(n+3,8))};const tray=trayF();
  talk(c.text(NUMW[n]));
  return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}if(got>=n){back(el);talk('Đủ '+NUMW[n]+' '+c.unit+' rồi bé ơi!');return}
    got++;el.classList.add('gone');clearSel();t.querySelector('.in').insertAdjacentHTML('beforeend','<span>'+im(c.item[0])+'</span>');$('#ec').textContent=got;pip(got);say(NUMW[got]);
    if(got===n){busy=true;setTimeout(async()=>{if(tk!==RUN)return;ding();hop();await talk(c.done(NUMW[n]));if(tk===RUN){busy=false;res()}},700)}};
-  tray.forEach(([x,y])=>{const b=item(s,c.item[0],x,y,c.item[1]);b.style.rotate='0deg';draggable(b,()=>[d],drop)});d.onclick=()=>{if(busy||!selected)return;drop(selected,d)}})}
+  tray.forEach(([x,y],j)=>{const b=item(s,c.item[0],x,y,c.item[1]);b._pos=()=>trayF()[j];b.style.rotate='0deg';draggable(b,()=>[d],drop)});d.onclick=()=>{if(busy||!selected)return;drop(selected,d)}})}
 
 /* 4. So sánh to nhỏ: chọn cái to nhất / nhỏ nhất */
 function mSize(c){const tk=RUN;const s=scene(c.bg);const ch=shuffle(c.choices);const zs=ch.map(x=>x[2]);const want=c.big?Math.max(...zs):Math.min(...zs);
  talk(c.text);
  return new Promise(res=>{ch.forEach((x,i)=>{const z=x[2];const b=document.createElement('button');b.className='big';b.setAttribute('aria-label',x[1]);
-  if(PORT){b.style.left='10%';b.style.width='80%';b.style.top=(36+i*21)+'%';b.style.height='19%'}else{b.style.left=(8+i*31)+'%';b.style.width='26%';b.style.top='38%';b.style.height='40%'}
+  b._lay=()=>{if(PORT){b.style.left='10%';b.style.width='80%';b.style.top=(36+i*21)+'%';b.style.height='19%'}else{b.style.left=(8+i*31)+'%';b.style.width='26%';b.style.top='38%';b.style.height='40%'}};b._lay();
   b.innerHTML=`<span style="font-size:${z*16}cqw;filter:drop-shadow(0 .05em .04em rgba(0,0,0,.3))">${im(x[0])}</span>`;b.dataset.ok=z===want?1:0;s.appendChild(b);
   onTap(b,async()=>{if(busy)return;if(z===want){busy=true;b.classList.add('ok');ding();hop();await talk(c.ok(x));if(tk===RUN){busy=false;res()}}else miss(c.wrong,b)})})})}
 
 /* 5. Ghép đôi: kéo đồ vật đến đúng chỗ (cho con vật ăn, đồ dùng hằng ngày, ghép bóng) */
 function mMatch(c){const tk=RUN;const s=scene(c.bg);const P=c.pairs;const n=P.length;
- const sz=PORT?(n>3?21:25):(n>3?17:20);const tp=spread(n,PORT?76:77,6,94);const order=shuffle(P.map((_,i)=>i));let left=n;
- const T=order.map((pi,j)=>{const p=P[pi];const e=document.createElement('div');e.className='tgt';e.dataset.i=pi;e.style.left=tp[j][0]+'%';e.style.top=tp[j][1]+'%';e.style.width=sz+'cqw';e.style.height=(sz*1.08)+'cqw';
+ const order=shuffle(P.map((_,i)=>i));let left=n;
+ const T=order.map((pi,j)=>{const p=P[pi];const e=document.createElement('div');e.className='tgt';e.dataset.i=pi;e._lay=()=>{const sz=PORT?(n>3?21:25):(n>3?17:20);const tp=spread(n,PORT?76:77,6,94);e.style.left=tp[j][0]+'%';e.style.top=tp[j][1]+'%';e.style.width=sz+'cqw';e.style.height=(sz*1.08)+'cqw'};e._lay();
   e.innerHTML=`<div class="pic">${c.shadow?'<img class="e sh" src="img/'+p[0]+'.webp" alt="">':im(p[2])}</div>`+(c.shadow?'':`<span class="lab">${p[3]}</span>`);s.appendChild(e);return e});
  const pos=topRow(s.dataset.bg,n);const so=shuffle(P.map((_,i)=>i));
  talk(c.text);
@@ -304,24 +306,21 @@ function mMatch(c){const tk=RUN;const s=scene(c.bg);const P=c.pairs;const n=P.le
     if(c.shadow)t.querySelector('.pic').innerHTML=im(p[0]);else t.insertAdjacentHTML('beforeend','<span class="got">'+im(p[0])+'</span>');
     ding();say(c.ok(p));left--;if(!left){busy=true;setTimeout(async()=>{if(tk!==RUN)return;hop();await talk(c.done);if(tk===RUN){busy=false;res()}},700)}}
    else{t.classList.add('no');setTimeout(()=>t.classList.remove('no'),420);miss(c.wrong(p,P[+t.dataset.i]),el)}};
-  so.forEach((pi,j)=>{const b=item(s,P[pi][0],pos[j][0],pos[j][1],P[pi][1]);b.dataset.i=pi;draggable(b,()=>T,drop)});
+  so.forEach((pi,j)=>{const b=item(s,P[pi][0],pos[j][0],pos[j][1],P[pi][1]);b._pos=()=>topRow(s.dataset.bg,n)[j];b.dataset.i=pi;draggable(b,()=>T,drop)});
   T.forEach(t=>onTap(t,()=>{if(busy||!selected)return;drop(selected,t)}))})}
 
 /* 6. Đếm rồi chọn số: chạm từng con để đếm, rồi chọn đúng số */
-function mCountPick(c){const tk=RUN;const s=scene(c.bg);const n=c.n;const base=slots(c.bg);const area=PORT?base.slice(0,8):base.slice(0,6).concat(base.slice(6,12)).filter(([x,y])=>y<70||PORT);
- const spots=shuffle(PORT?base.slice(0,8):base.slice(0,6)).slice(0,n);let counted=0;
+function mCountPick(c){const tk=RUN;const s=scene(c.bg);const n=c.n;const idx=shuffle([0,1,2,3,4,5]).slice(0,n);let counted=0;
  let opts=[n];for(const d of shuffle([-1,1,2,-2]))if(opts.length<3&&n+d>=1&&n+d<=6)opts.push(n+d);opts=opts.sort((a,b)=>a-b);
  talk(c.text);
- return new Promise(res=>{spots.forEach(([x,y])=>{const b=item(s,c.item[0],x,y,c.item[1]);onTap(b,()=>{if(busy||b.classList.contains('cnt'))return;counted++;b.classList.add('cnt');b.insertAdjacentHTML('beforeend','<i class="n">'+counted+'</i>');pip(counted);say(NUMW[counted])})});
-  const w=PORT?26:20;const gap=(100-3*w)/4;
-  opts.forEach((v,i)=>{const b=document.createElement('button');b.className='num';b.dataset.v=v;b.style.left=(gap+i*(w+gap))+'cqw';b.style.width=w+'cqw';b.style.height=(PORT?w*.8:w*.75)+'cqw';b.setAttribute('aria-label',NUMW[v]);
+ return new Promise(res=>{idx.forEach(q=>{const [x,y]=slots(c.bg)[q];const b=item(s,c.item[0],x,y,c.item[1]);b._pos=()=>slots(c.bg)[q];onTap(b,()=>{if(busy||b.classList.contains('cnt'))return;counted++;b.classList.add('cnt');b.insertAdjacentHTML('beforeend','<i class="n">'+counted+'</i>');pip(counted);say(NUMW[counted])})});
+  opts.forEach((v,i)=>{const b=document.createElement('button');b.className='num';b.dataset.v=v;b._lay=()=>{const w=PORT?26:20;const gap=(100-3*w)/4;b.style.left=(gap+i*(w+gap))+'cqw';b.style.width=w+'cqw';b.style.height=(PORT?w*.8:w*.75)+'cqw'};b._lay();b.setAttribute('aria-label',NUMW[v]);
    b.innerHTML=`<b>${v}</b><i>${'●'.repeat(v)}</i>`;s.appendChild(b);
    onTap(b,async()=>{if(busy)return;if(v===n){busy=true;b.classList.add('ok');ding();hop();await talk(c.done(NUMW[n]));if(tk===RUN){busy=false;res()}}else miss('Chưa đúng. Bé chạm vào từng '+c.unit+' để đếm cùng Bin nhé!',b)})})})}
 
 /* 7. Lật thẻ tìm cặp */
 function mMemory(c){const tk=RUN;const s=scene(c.bg);const np=c.pairs;const p=pickApart(c.pool,np);const cards=shuffle([...p,...p]);
- const box=document.createElement('div');box.className='cards';const cols=PORT?2:(np>3?4:3);box.style.gridTemplateColumns=`repeat(${cols},1fr)`;s.appendChild(box);
- if(np>3){box.style.gap=PORT?'2.4cqw':'2cqw';box.style.inset=PORT?'3cqw':'3cqw 8cqw'}
+ const box=document.createElement('div');box.className='cards';box._lay=()=>{box.style.gridTemplateColumns=`repeat(${PORT?2:(np>3?4:3)},1fr)`;if(np>3){box.style.gap=PORT?'2.4cqw':'2cqw';box.style.inset=PORT?'3cqw':'3cqw 8cqw'}};box._lay();s.appendChild(box);
  let open=[],pairs=0;talk(c.text||'Chơi lật thẻ với Bin nhé. Bé lật tìm hai thẻ giống nhau.');
  return new Promise(res=>{cards.forEach(x=>{const d=document.createElement('button');d.className='card';d.dataset.e=x[0];d.setAttribute('aria-label','thẻ');d.innerHTML=`<div class="f"><div class="a">?</div><div class="b">${im(x[0])}</div></div>`;box.appendChild(d);
   onTap(d,()=>{if(busy||d.classList.contains('up'))return;d.classList.add('up');pip(open.length+1);say(x[1]);open.push(d);
@@ -385,8 +384,8 @@ const TRIPS=[
   tips:['Cho bé tìm đồ vật cùng màu trong nhà: cái gì màu đỏ, cái gì màu vàng?','Cắt giấy thành hình tròn, vuông, tam giác, cho bé gọi tên.','Tối trước khi đi học, cho bé tự xếp bình nước và khăn vào cặp.','Hỏi bé: hôm nay ở lớp con chơi với bạn nào?'],
   steps:()=>[
    ['sap_do',()=>{const cs=pickApart(COLORS.filter(c=>!S()||EZC.includes(c[0])).map(c=>['sap_'+c[0],c[1],c[2],c[0]]),S()?2:3);
-     return mSort({bg:'class',per:2,groups:cs.map(c=>({label:'Màu '+c[1],box:'hop_'+c[3],col:c[2],items:[[c[0],'chiếc bút sáp màu '+c[1]],[c[0],'chiếc bút sáp màu '+c[1]]]})),
-       text:'Cô giáo nhờ bé cất bút sáp vào hộp cùng màu. Bé kéo nhé!',ok:(x,g)=>cap(x[1])+', hộp '+g.label.toLowerCase()+'.',done:'Bút sáp về đúng hộp rồi! Bé giỏi quá!',wrong:(x,g)=>cap(x[1])+'. Bé tìm hộp '+g.label.toLowerCase()+' nhé'})}],
+     return mSort({bg:'class',per:2,groups:cs.map(c=>({label:cap(c[1]),box:'hop_'+c[3],col:c[2],items:[[c[0],'chiếc bút sáp màu '+c[1]],[c[0],'chiếc bút sáp màu '+c[1]]]})),
+       text:'Cô giáo nhờ bé cất bút sáp vào hộp cùng màu. Bé kéo nhé!',ok:(x,g)=>cap(x[1])+', hộp màu '+g.label.toLowerCase()+'.',done:'Bút sáp về đúng hộp rồi! Bé giỏi quá!',wrong:(x,g)=>cap(x[1])+'. Bé tìm hộp màu '+g.label.toLowerCase()+' nhé'})}],
    ['khoi_sao',()=>{const P=pickApart(SHAPES,S()?3:4).map(x=>[x[0],x[1],x[0],x[1]]);
      return mMatch({bg:'class',shadow:true,pairs:P,text:'Bé kéo mỗi miếng gỗ vào đúng cái bóng của nó nhé!',ok:p=>cap(p[1])+'.',done:'Miếng gỗ nào cũng về đúng chỗ rồi!',wrong:p=>'Chưa vừa rồi. '+cap(p[1])+' ở chỗ khác bé ơi'})}],
    ['cap_sach',()=>mSort({bg:'class',per:S()?2:3,groups:[{label:'Cặp sách',box:'cap_sach',col:'#d6ecff',items:SCHOOL},{label:'Thùng đồ chơi',box:'hop_do_choi',col:'#ffe0b2',items:TOYS}],
@@ -458,16 +457,16 @@ function finish(){const st=mistakes===0?3:mistakes<=3?2:1;$('#ovS').innerHTML=st
  $('#stk').innerHTML=`<img src="img/${TRIP.pose}.webp" alt="Hình dán ${TRIP.title}">`;$('#tip').textContent=' '+pick(TRIP.tips);
  $('#ov').classList.add('on');confetti();ding();const r=DB.trips[TRIP.id]||{best:0,done:0};r.best=Math.max(r.best,st);r.done++;DB.trips[TRIP.id]=r;saveDB();
  talk(TRIP.bye+' Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!')}
-function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{history.pushState({trip:id},'')}catch(e){}run()}
+function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{if(history.state&&history.state.trip)history.replaceState({trip:id},'');else history.pushState({trip:id},'')}catch(e){}run()}
 addEventListener('popstate',()=>{if(TRIP)goMap()});
-$('#toMap').onclick=()=>{if(history.state&&history.state.trip)history.back();else goMap()};
+$('#toMap').onclick=()=>goMap();
 $('#again').onclick=()=>run();
 $('#ovMap').onclick=()=>$('#toMap').onclick();
 document.querySelectorAll('.age button').forEach(b=>b.onclick=()=>{AGE=b.dataset.a;DB.age=AGE;saveDB();drawMap();say(AGE==='S'?'Bé hai đến ba tuổi':'Bé bốn đến năm tuổi')});
 /* Xoay máy: vẽ lại theo chiều mới */
 let rzT=0;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{if(!TRIP){drawMap();return}const p=innerHeight>innerWidth*1.1;if(p===PORT)return;
  if(cur===-1){PORT=p;document.body.classList.toggle('port',p);const bg=$('#scene img.bgi');if(bg)bg.outerHTML=bgImg(TRIP.bg)}
- else if(restartR&&cur<STEPS.length){const at=cur;const tr=()=>{if(cur!==at||!restartR)return;if(busy){setTimeout(tr,300);return}restartR()};tr()}},250)});
+ else if(cur<STEPS.length){PORT=p;document.body.classList.toggle('port',p);const s=$('#scene'),bg=s.querySelector('img.bgi');if(bg)bg.outerHTML=bgImg(s.dataset.bg);clearSel();s.querySelectorAll('.it').forEach(e=>{e.style.transform='';e.classList.remove('drag')});relayout()}},250)});
 const q=new URLSearchParams(location.search).get('trip');
 show('mapS');drawMap();if(q)startTrip(q);
 }
