@@ -86,6 +86,7 @@ img.e{width:1em;height:1em;object-fit:contain;display:inline-block;vertical-alig
  .bin{width:96px;height:110px}.bubble{margin:0;font-size:17px;padding:8px 12px;min-height:0}.bubble::before{display:none}
  .scene{width:min(100%,calc((100dvh - 64px)*4/3))}}
 body.port .scene{aspect-ratio:3/4;width:min(100%,calc((100dvh - 230px)*3/4))}
+@media (orientation:landscape) and (max-height:560px){body.port .scene{width:min(100%,calc((100dvh - 64px)*3/4))}}
 body.port .it{font-size:15cqw}
 body.port .cards{grid-template-columns:repeat(2,1fr)}
 body.port .card .b{font-size:20cqw}body.port .card .a{font-size:14cqw}
@@ -245,7 +246,7 @@ let cur=-1,restartR=null;
 const stepP=fn=>new Promise(res=>{restartR=()=>res('restart');fn().then(()=>res('ok'))});
 async function run(){mistakes=0;$('#ov').classList.remove('on');paintSteps(-1);cur=-1;await stIntro();for(let i=0;i<STEPS.length;i++){cur=i;paintSteps(i);let r;do{r=await stepP(STEPS[i][1]);busy=false;clearSel()}while(r==='restart');restartR=null;await wait(300)}cur=STEPS.length;paintSteps(STEPS.length);finish()}
 /* Xoay máy: vẽ lại chặng hiện tại theo chiều mới */
-let rzT=0;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{const p=innerHeight>innerWidth*1.1;if(p===PORT)return;if(cur===-1){PORT=p;document.body.classList.toggle('port',p);const bg=$('#scene img.bgi');if(bg)bg.outerHTML=MARKET()}else if(restartR&&cur<STEPS.length){const at=cur;const tr=()=>{if(cur!==at||!restartR)return;if(busy){setTimeout(tr,300);return}restartR()};tr()}},250)});
+let rzT=0;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{const p=innerHeight>innerWidth*1.1;if(p===PORT)return;if(cur===-1){PORT=p;document.body.classList.toggle('port',p);const bg=$('#scene img.bgi');if(bg)bg.outerHTML=MARKET()}/* Đang chơi dở: giữ nguyên tiến độ, khung cảnh tự co giãn theo màn mới; sang chặng sau mới đổi bố cục */},250)});
 $('#again').onclick=()=>run();
 run();
 }

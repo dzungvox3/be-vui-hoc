@@ -86,6 +86,7 @@ img.e{width:1em;height:1em;object-fit:contain;display:inline-block;vertical-alig
  .bin{width:96px;height:110px}.bubble{margin:0;font-size:17px;padding:8px 12px;min-height:0}.bubble::before{display:none}
  .scene{width:min(100%,calc((100dvh - 64px)*4/3))}}
 body.port .scene{aspect-ratio:3/4;width:min(100%,calc((100dvh - 230px)*3/4))}
+@media (orientation:landscape) and (max-height:560px){body.port .scene{width:min(100%,calc((100dvh - 64px)*3/4))}}
 body.port .it{font-size:15cqw}
 body.port .cards{grid-template-columns:repeat(2,1fr)}
 body.port .card .b{font-size:20cqw}body.port .card .a{font-size:14cqw}
@@ -467,7 +468,7 @@ document.querySelectorAll('.age button').forEach(b=>b.onclick=()=>{AGE=b.dataset
 /* Xoay máy: vẽ lại theo chiều mới */
 let rzT=0;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{if(!TRIP){drawMap();return}const p=innerHeight>innerWidth*1.1;if(p===PORT)return;
  if(cur===-1){PORT=p;document.body.classList.toggle('port',p);const bg=$('#scene img.bgi');if(bg)bg.outerHTML=bgImg(TRIP.bg)}
- else if(restartR&&cur<STEPS.length){const at=cur;const tr=()=>{if(cur!==at||!restartR)return;if(busy){setTimeout(tr,300);return}restartR()};tr()}},250)});
+ /* Đang chơi dở: giữ nguyên tiến độ, khung cảnh tự co giãn theo màn mới; sang chặng sau mới đổi bố cục */},250)});
 const q=new URLSearchParams(location.search).get('trip');
 show('mapS');drawMap();if(q)startTrip(q);
 }
