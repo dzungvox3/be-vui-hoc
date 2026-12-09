@@ -1,4 +1,4 @@
-# 126 xong, 76 chua ve (tong 202)
+# 182 xong, 20 chua ve (tong 202)
 xong	nguoi-nghe/cong_an.png	chú công an giao thông
 xong	nguoi-nghe/bo_doi.png	chú bộ đội
 xong	nguoi-nghe/bac_si.png	bác sĩ
@@ -125,62 +125,62 @@ xong	xe-co/may_cay.png	máy cày
 xong	xe-co/tau_thuy.png	tàu thuỷ
 xong	xe-co/ca_no.png	ca nô
 xong	xe-co/xe_cong_an.png	xe công an
-chua_ve	do-dung/ban_chai.png	bàn chải đánh răng
-chua_ve	do-dung/thia.png	cái thìa
-chua_ve	do-dung/bat.png	cái bát
-chua_ve	do-dung/ao.png	cái áo
-chua_ve	do-dung/giay.png	đôi giày
-chua_ve	do-dung/mu.png	cái mũ
-chua_ve	do-dung/ba_lo.png	cái ba lô
-chua_ve	do-dung/giuong.png	cái giường
-chua_ve	do-dung/gau_bong.png	gấu bông
-chua_ve	do-dung/o.png	cái ô
-chua_ve	do-dung/xa_phong.png	bánh xà phòng
-chua_ve	do-dung/ghe.png	cái ghế
-chua_ve	do-dung/ao_am.png	áo ấm
-chua_ve	do-dung/kinh_boi.png	kính bơi
-chua_ve	do-dung/dong_ho.png	cái đồng hồ
-chua_ve	do-dung/dong_ho_bao_thuc.png	đồng hồ báo thức
-chua_ve	do-dung/dien_thoai.png	cái điện thoại
-chua_ve	do-dung/cua_so.png	cái cửa sổ
-chua_ve	do-dung/bong_da.png	quả bóng
-chua_ve	do-dung/ti_vi.png	cái ti vi
-chua_ve	do-dung/cua_ra_vao.png	cánh cửa
-chua_ve	do-dung/leu.png	cái lều
-chua_ve	do-dung/am.png	cái ấm
-chua_ve	do-dung/dan.png	cây đàn
-chua_ve	do-dung/pin.png	cục pin
-chua_ve	do-dung/nen.png	cây nến
-chua_ve	do-dung/sach.png	quyển sách
-chua_ve	do-dung/sach_mo.png	đọc truyện
-chua_ve	do-dung/vay.png	chiếc váy
-chua_ve	do-dung/keo_cat.png	cái kéo
-chua_ve	do-dung/cuon_chi.png	cuộn chỉ
-chua_ve	do-dung/bua.png	cái búa
-chua_ve	do-dung/tua_vit.png	cái tua vít
-chua_ve	do-dung/choi.png	cái chổi
-chua_ve	do-dung/ro.png	cái rổ
-chua_ve	do-dung/chao.png	cái chảo
-chua_ve	do-dung/ong_nghe.png	ống nghe
-chua_ve	do-dung/kim_tiem.png	kim tiêm
-chua_ve	do-dung/binh_cuu_hoa.png	bình cứu hoả
-chua_ve	do-dung/can_cau.png	cần câu
-chua_ve	do-dung/bang_mau.png	bảng màu
-chua_ve	do-dung/buc_tranh.png	bức tranh
-chua_ve	do-dung/micro.png	cái micro
-chua_ve	do-dung/vien_gach.png	viên gạch
-chua_ve	do-dung/thuoc_ke.png	vẽ thiết kế
-chua_ve	do-dung/thuoc.png	viên thuốc
-chua_ve	do-dung/dao.png	con dao
-chua_ve	do-dung/o_dien.png	ổ điện
-chua_ve	do-dung/thung_rac.png	thùng rác
-chua_ve	do-dung/bong_bay.png	quả bóng bay
-chua_ve	do-dung/mu_bao_hiem.png	mũ bảo hiểm
-chua_ve	noi-chon/benh_vien.png	bệnh viện
-chua_ve	noi-chon/rang.png	phòng khám răng
-chua_ve	noi-chon/ban_an.png	nhà hàng
-chua_ve	noi-chon/canh_dong.png	cánh đồng lúa
-chua_ve	noi-chon/truong_hoc.png	trường học
+xong	do-dung/ban_chai.png	bàn chải đánh răng
+xong	do-dung/thia.png	cái thìa
+xong	do-dung/bat.png	cái bát
+xong	do-dung/ao.png	cái áo
+xong	do-dung/giay.png	đôi giày
+xong	do-dung/mu.png	cái mũ
+xong	do-dung/ba_lo.png	cái ba lô
+xong	do-dung/giuong.png	cái giường
+xong	do-dung/gau_bong.png	gấu bông
+xong	do-dung/o.png	cái ô
+xong	do-dung/xa_phong.png	bánh xà phòng
+xong	do-dung/ghe.png	cái ghế
+xong	do-dung/ao_am.png	áo ấm
+xong	do-dung/kinh_boi.png	kính bơi
+xong	do-dung/dong_ho.png	cái đồng hồ
+xong	do-dung/dong_ho_bao_thuc.png	đồng hồ báo thức
+xong	do-dung/dien_thoai.png	cái điện thoại
+xong	do-dung/cua_so.png	cái cửa sổ
+xong	do-dung/bong_da.png	quả bóng
+xong	do-dung/ti_vi.png	cái ti vi
+xong	do-dung/cua_ra_vao.png	cánh cửa
+xong	do-dung/leu.png	cái lều
+xong	do-dung/am.png	cái ấm
+xong	do-dung/dan.png	cây đàn
+xong	do-dung/pin.png	cục pin
+xong	do-dung/nen.png	cây nến
+xong	do-dung/sach.png	quyển sách
+xong	do-dung/sach_mo.png	đọc truyện
+xong	do-dung/vay.png	chiếc váy
+xong	do-dung/keo_cat.png	cái kéo
+xong	do-dung/cuon_chi.png	cuộn chỉ
+xong	do-dung/bua.png	cái búa
+xong	do-dung/tua_vit.png	cái tua vít
+xong	do-dung/choi.png	cái chổi
+xong	do-dung/ro.png	cái rổ
+xong	do-dung/chao.png	cái chảo
+xong	do-dung/ong_nghe.png	ống nghe
+xong	do-dung/kim_tiem.png	kim tiêm
+xong	do-dung/binh_cuu_hoa.png	bình cứu hoả
+xong	do-dung/can_cau.png	cần câu
+xong	do-dung/bang_mau.png	bảng màu
+xong	do-dung/buc_tranh.png	bức tranh
+xong	do-dung/micro.png	cái micro
+xong	do-dung/vien_gach.png	viên gạch
+xong	do-dung/thuoc_ke.png	vẽ thiết kế
+xong	do-dung/thuoc.png	viên thuốc
+xong	do-dung/dao.png	con dao
+xong	do-dung/o_dien.png	ổ điện
+xong	do-dung/thung_rac.png	thùng rác
+xong	do-dung/bong_bay.png	quả bóng bay
+xong	do-dung/mu_bao_hiem.png	mũ bảo hiểm
+xong	noi-chon/benh_vien.png	bệnh viện
+xong	noi-chon/rang.png	phòng khám răng
+xong	noi-chon/ban_an.png	nhà hàng
+xong	noi-chon/canh_dong.png	cánh đồng lúa
+xong	noi-chon/truong_hoc.png	trường học
 chua_ve	noi-chon/cong_truong.png	công trường
 chua_ve	noi-chon/ngoi_nha.png	ngôi nhà
 chua_ve	noi-chon/bien.png	biển
