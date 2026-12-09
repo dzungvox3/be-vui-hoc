@@ -1,0 +1,187 @@
+{
+ "voice": "vi-VN-HoaiMyNeural",
+ "rate": "-15%",
+ "pitch": "+15Hz",
+ "groups": {
+  "khen_cau": [
+   {
+    "file": "khen_cau/khen_cau_01.mp3",
+    "text": "Giỏi quá!"
+   },
+   {
+    "file": "khen_cau/khen_cau_02.mp3",
+    "text": "Đúng rồi!"
+   },
+   {
+    "file": "khen_cau/khen_cau_03.mp3",
+    "text": "Tuyệt vời!"
+   },
+   {
+    "file": "khen_cau/khen_cau_04.mp3",
+    "text": "Hoan hô bé!"
+   },
+   {
+    "file": "khen_cau/khen_cau_05.mp3",
+    "text": "Bé làm đúng rồi!"
+   },
+   {
+    "file": "khen_cau/khen_cau_06.mp3",
+    "text": "Chính xác!"
+   },
+   {
+    "file": "khen_cau/khen_cau_07.mp3",
+    "text": "Bé giỏi lắm!"
+   },
+   {
+    "file": "khen_cau/khen_cau_08.mp3",
+    "text": "Đúng rồi, bé thông minh quá!"
+   },
+   {
+    "file": "khen_cau/khen_cau_09.mp3",
+    "text": "Wow, bé nhanh quá!"
+   },
+   {
+    "file": "khen_cau/khen_cau_10.mp3",
+    "text": "Xuất sắc!"
+   },
+   {
+    "file": "khen_cau/khen_cau_11.mp3",
+    "text": "Bé chọn đúng rồi đó!"
+   },
+   {
+    "file": "khen_cau/khen_cau_12.mp3",
+    "text": "Tuyệt quá, bé ơi!"
+   },
+   {
+    "file": "khen_cau/khen_cau_13.mp3",
+    "text": "Đúng rồi, cô khen bé!"
+   },
+   {
+    "file": "khen_cau/khen_cau_14.mp3",
+    "text": "Bé tài quá đi!"
+   },
+   {
+    "file": "khen_cau/khen_cau_15.mp3",
+    "text": "Hay quá! Bé đúng rồi!"
+   },
+   {
+    "file": "khen_cau/khen_cau_16.mp3",
+    "text": "A, đúng rồi! Bé giỏi ghê!"
+   },
+   {
+    "file": "khen_cau/khen_cau_17.mp3",
+    "text": "Bé nhớ giỏi quá!"
+   },
+   {
+    "file": "khen_cau/khen_cau_18.mp3",
+    "text": "Thật là tuyệt!"
+   },
+   {
+    "file": "khen_cau/khen_cau_19.mp3",
+    "text": "Đúng rồi, bé tuyệt lắm!"
+   },
+   {
+    "file": "khen_cau/khen_cau_20.mp3",
+    "text": "Giỏi lắm, bé yêu!"
+   }
+  ],
+  "dong_vien": [
+   {
+    "file": "dong_vien/dong_vien_01.mp3",
+    "text": "Chưa đúng, bé thử lại nhé."
+   },
+   {
+    "file": "dong_vien/dong_vien_02.mp3",
+    "text": "Gần đúng rồi, bé thử lần nữa nào!"
+   },
+   {
+    "file": "dong_vien/dong_vien_03.mp3",
+    "text": "Không sao đâu, bé chọn lại nhé."
+   },
+   {
+    "file": "dong_vien/dong_vien_04.mp3",
+    "text": "Ồ, chưa phải rồi. Bé nhìn kỹ lại nhé!"
+   },
+   {
+    "file": "dong_vien/dong_vien_05.mp3",
+    "text": "Bé thử thêm một lần nữa nào!"
+   },
+   {
+    "file": "dong_vien/dong_vien_06.mp3",
+    "text": "Cố lên bé ơi, bé làm được mà!"
+   },
+   {
+    "file": "dong_vien/dong_vien_07.mp3",
+    "text": "Hmm, bé nghĩ lại xem nào."
+   },
+   {
+    "file": "dong_vien/dong_vien_08.mp3",
+    "text": "Chưa đúng rồi, nhưng bé đang cố gắng lắm!"
+   }
+  ],
+  "xong_bai": [
+   {
+    "file": "xong_bai/xong_bai_01.mp3",
+    "text": "Hoan hô! Bé đã hoàn thành bài học rồi!"
+   },
+   {
+    "file": "xong_bai/xong_bai_02.mp3",
+    "text": "Tuyệt vời! Bé học xong bài này rồi, giỏi quá!"
+   },
+   {
+    "file": "xong_bai/xong_bai_03.mp3",
+    "text": "Yeah! Bé làm hết bài rồi! Cô tự hào về bé lắm!"
+   },
+   {
+    "file": "xong_bai/xong_bai_04.mp3",
+    "text": "Bé giỏi quá! Thêm một bài học nữa đã xong!"
+   },
+   {
+    "file": "xong_bai/xong_bai_05.mp3",
+    "text": "Xuất sắc! Bé xứng đáng được một tràng pháo tay!"
+   },
+   {
+    "file": "xong_bai/xong_bai_06.mp3",
+    "text": "Hoan hô bé! Bé chăm chỉ quá!"
+   },
+   {
+    "file": "xong_bai/xong_bai_07.mp3",
+    "text": "Bé học giỏi quá! Mình cùng vỗ tay nào!"
+   },
+   {
+    "file": "xong_bai/xong_bai_08.mp3",
+    "text": "Tuyệt quá! Bé đã chinh phục bài học này!"
+   },
+   {
+    "file": "xong_bai/xong_bai_09.mp3",
+    "text": "Giỏi lắm! Bé thật là siêu!"
+   },
+   {
+    "file": "xong_bai/xong_bai_10.mp3",
+    "text": "Hoan hô! Bé lại học thêm được nhiều điều hay!"
+   },
+   {
+    "file": "xong_bai/xong_bai_11.mp3",
+    "text": "Wow! Bé làm xong rồi! Bé thật đáng khen!"
+   },
+   {
+    "file": "xong_bai/xong_bai_12.mp3",
+    "text": "Bé ơi, bé tuyệt vời lắm! Mình học tiếp nhé!"
+   }
+  ],
+  "sao": [
+   {
+    "file": "sao/sao_01.mp3",
+    "text": "Xuất sắc! Bé được ba ngôi sao!"
+   },
+   {
+    "file": "sao/sao_02.mp3",
+    "text": "Hoan hô! Bé được hai ngôi sao!"
+   },
+   {
+    "file": "sao/sao_03.mp3",
+    "text": "Giỏi lắm! Bé được một ngôi sao!"
+   }
+  ]
+ }
+}
