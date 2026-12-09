@@ -1,0 +1,1237 @@
+{
+ "quy_cach": "Mỗi hình 1:1 (vuông), độ phân giải lớn nhất agy cho phép. Phong cách 3D dễ thương nhưng chất liệu thật, ánh sáng mềm, màu tươi sáng hợp trẻ em 2–5 tuổi, giống các hình agy đã vẽ thử (voi, cam, gấu bông). Một đối tượng duy nhất ở giữa, thấy trọn vẹn (người/con vật toàn thân), chiếm khoảng 80% khung, nền TRẮNG THUẦN #FFFFFF, không bóng đổ dưới sàn, không chữ, không khung. Người: nét mặt và trang phục Việt Nam. Bé trai trong nhóm be-cam-xuc và be-co-the phải là cùng một nhân vật (vẽ be_vui trước, dùng làm ảnh tham chiếu cho các hình còn lại).",
+ "nhom": {
+  "nguoi-nghe": [
+   {
+    "id": "cong_an",
+    "emoji": "",
+    "vi": "chú công an giao thông",
+    "mo_ta": "nam cảnh sát giao thông Việt Nam, áo sơ mi vàng nhạt, quần xanh rêu, mũ kê-pi trắng, tay cầm gậy chỉ huy sọc đỏ trắng giơ lên, toàn thân"
+   },
+   {
+    "id": "bo_doi",
+    "emoji": "",
+    "vi": "chú bộ đội",
+    "mo_ta": "nam bộ đội Việt Nam, quân phục xanh lá, mũ cối xanh, đeo ba lô, đứng nghiêm chào, toàn thân"
+   },
+   {
+    "id": "bac_si",
+    "emoji": "",
+    "vi": "bác sĩ",
+    "mo_ta": "bác sĩ Việt Nam, áo blouse trắng, đeo ống nghe, toàn thân"
+   },
+   {
+    "id": "y_ta",
+    "emoji": "",
+    "vi": "cô y tá",
+    "mo_ta": "nữ y tá Việt Nam, đồng phục hồng nhạt, mũ y tá, tay cầm ống tiêm nhỏ, toàn thân"
+   },
+   {
+    "id": "nha_si",
+    "emoji": "",
+    "vi": "cô nha sĩ",
+    "mo_ta": "nữ nha sĩ Việt Nam, áo xanh ngọc, khẩu trang kéo xuống cằm, tay cầm mô hình chiếc răng, toàn thân"
+   },
+   {
+    "id": "dau_bep",
+    "emoji": "",
+    "vi": "chú đầu bếp",
+    "mo_ta": "đầu bếp Việt Nam, áo trắng, mũ đầu bếp cao, tay cầm chảo, toàn thân"
+   },
+   {
+    "id": "cuu_hoa",
+    "emoji": "",
+    "vi": "chú lính cứu hoả",
+    "mo_ta": "lính cứu hoả Việt Nam, đồng phục chống cháy màu vàng nâu có sọc phản quang, mũ chữa cháy, cầm vòi nước, toàn thân"
+   },
+   {
+    "id": "nong_dan",
+    "emoji": "",
+    "vi": "bác nông dân",
+    "mo_ta": "nông dân Việt Nam, áo nâu, quần xắn ống, đội nón lá, chân đất, ôm bó lúa vàng, toàn thân"
+   },
+   {
+    "id": "co_giao",
+    "emoji": "",
+    "vi": "cô giáo",
+    "mo_ta": "cô giáo mầm non Việt Nam mặc áo dài xanh, ôm quyển sách, mỉm cười, toàn thân"
+   },
+   {
+    "id": "cong_nhan",
+    "emoji": "",
+    "vi": "chú công nhân",
+    "mo_ta": "công nhân xây dựng Việt Nam, mũ bảo hộ vàng, áo phản quang cam, cầm bay xây và viên gạch, toàn thân"
+   },
+   {
+    "id": "ky_su",
+    "emoji": "",
+    "vi": "chú kỹ sư",
+    "mo_ta": "kỹ sư xây dựng Việt Nam, mũ bảo hộ trắng, áo sơ mi xanh nhạt, cầm cuộn bản vẽ, toàn thân"
+   },
+   {
+    "id": "tho_may",
+    "emoji": "",
+    "vi": "cô thợ may",
+    "mo_ta": "cô thợ may Việt Nam, đeo thước dây quanh cổ, cầm kéo và tấm vải, toàn thân"
+   },
+   {
+    "id": "tho_cat_toc",
+    "emoji": "",
+    "vi": "chú thợ cắt tóc",
+    "mo_ta": "thợ cắt tóc Việt Nam, áo đen, cầm kéo và lược, toàn thân"
+   },
+   {
+    "id": "ngu_dan",
+    "emoji": "",
+    "vi": "bác ngư dân",
+    "mo_ta": "ngư dân Việt Nam, đội nón lá, áo xanh, quần xắn, cầm cần câu có con cá, toàn thân"
+   },
+   {
+    "id": "tho_moc",
+    "emoji": "",
+    "vi": "chú thợ mộc",
+    "mo_ta": "thợ mộc Việt Nam, đeo tạp dề da nâu, cầm búa, bên cạnh cái ghế gỗ, toàn thân"
+   },
+   {
+    "id": "hoa_si",
+    "emoji": "",
+    "vi": "chú hoạ sĩ",
+    "mo_ta": "hoạ sĩ, đội mũ nồi, cầm bảng màu và cọ vẽ, toàn thân"
+   },
+   {
+    "id": "ca_si",
+    "emoji": "",
+    "vi": "cô ca sĩ",
+    "mo_ta": "nữ ca sĩ Việt Nam mặc áo dài hồng, cầm micro, toàn thân"
+   },
+   {
+    "id": "lao_cong",
+    "emoji": "",
+    "vi": "cô lao công",
+    "mo_ta": "cô lao công Việt Nam, áo cam phản quang, đội nón lá, cầm chổi tre cán dài, toàn thân"
+   },
+   {
+    "id": "ban_hang",
+    "emoji": "",
+    "vi": "cô bán hàng",
+    "mo_ta": "cô bán hàng ở chợ Việt Nam, đội nón lá, ôm rổ đầy rau quả, toàn thân"
+   },
+   {
+    "id": "tho_dien",
+    "emoji": "",
+    "vi": "chú thợ điện",
+    "mo_ta": "thợ điện Việt Nam, đồng phục xanh dương, mũ bảo hộ, cầm tua vít và cuộn dây điện, toàn thân"
+   },
+   {
+    "id": "tai_xe",
+    "emoji": "",
+    "vi": "bác tài xế",
+    "mo_ta": "tài xế xe buýt Việt Nam, áo xanh ngọc, mũ lưỡi trai, cầm vô lăng, toàn thân"
+   }
+  ],
+  "be-cam-xuc": [
+   {
+    "id": "be_vui",
+    "emoji": "",
+    "vi": "bé vui",
+    "mo_ta": "một bé trai Việt Nam 4 tuổi (tóc đen, áo phông vàng, quần short xanh dương, dép đỏ) cười tươi, hai tay giơ lên, toàn thân"
+   },
+   {
+    "id": "be_buon",
+    "emoji": "",
+    "vi": "bé buồn",
+    "mo_ta": "cùng bé trai đó, mặt buồn, rơm rớm nước mắt, tay dụi mắt, toàn thân"
+   },
+   {
+    "id": "be_gian",
+    "emoji": "",
+    "vi": "bé tức giận",
+    "mo_ta": "cùng bé trai đó, mặt tức giận, hai tay nắm chặt, toàn thân"
+   },
+   {
+    "id": "be_so",
+    "emoji": "",
+    "vi": "bé sợ hãi",
+    "mo_ta": "cùng bé trai đó, mặt sợ hãi, hai tay ôm má, toàn thân"
+   },
+   {
+    "id": "be_buon_ngu",
+    "emoji": "",
+    "vi": "bé buồn ngủ",
+    "mo_ta": "cùng bé trai đó mặc đồ ngủ, ngáp, ôm gấu bông, toàn thân"
+   },
+   {
+    "id": "be_om",
+    "emoji": "",
+    "vi": "bé bị ốm",
+    "mo_ta": "cùng bé trai đó quấn chăn, má đỏ, khăn trên trán, mặt mệt, toàn thân"
+   }
+  ],
+  "be-co-the": [
+   {
+    "id": "bp_mat",
+    "emoji": "",
+    "vi": "đôi mắt",
+    "mo_ta": "cùng bé trai đó, toàn thân, hai tay chỉ vào đôi mắt, có vòng tròn vàng phát sáng quanh đôi mắt"
+   },
+   {
+    "id": "bp_tai",
+    "emoji": "",
+    "vi": "cái tai",
+    "mo_ta": "cùng bé trai đó, toàn thân, tay chỉ vào tai, vòng tròn vàng phát sáng quanh cái tai"
+   },
+   {
+    "id": "bp_mui",
+    "emoji": "",
+    "vi": "cái mũi",
+    "mo_ta": "cùng bé trai đó, toàn thân, tay chỉ vào mũi, vòng tròn vàng phát sáng quanh mũi"
+   },
+   {
+    "id": "bp_mieng",
+    "emoji": "",
+    "vi": "cái miệng",
+    "mo_ta": "cùng bé trai đó, toàn thân, tay chỉ vào miệng đang cười, vòng tròn vàng phát sáng quanh miệng"
+   },
+   {
+    "id": "bp_toc",
+    "emoji": "",
+    "vi": "mái tóc",
+    "mo_ta": "cùng bé trai đó, toàn thân, tay chải tóc bằng lược, vòng tròn vàng phát sáng quanh mái tóc"
+   },
+   {
+    "id": "bp_tay",
+    "emoji": "",
+    "vi": "bàn tay",
+    "mo_ta": "cùng bé trai đó, toàn thân, giơ một bàn tay xoè ra, vòng tròn vàng phát sáng quanh bàn tay"
+   },
+   {
+    "id": "bp_chan",
+    "emoji": "",
+    "vi": "bàn chân",
+    "mo_ta": "cùng bé trai đó, toàn thân, chân trần, giơ một bàn chân, vòng tròn vàng phát sáng quanh bàn chân"
+   },
+   {
+    "id": "bp_bung",
+    "emoji": "",
+    "vi": "cái bụng",
+    "mo_ta": "cùng bé trai đó, toàn thân, hai tay xoa bụng tròn no, vòng tròn vàng phát sáng quanh cái bụng"
+   }
+  ],
+  "con-vat": [
+   {
+    "id": "meo",
+    "emoji": "🐈",
+    "vi": "con mèo",
+    "mo_ta": "mèo mướp Việt Nam"
+   },
+   {
+    "id": "cho",
+    "emoji": "🐕",
+    "vi": "con chó",
+    "mo_ta": "chó ta lông vàng"
+   },
+   {
+    "id": "ga_trong",
+    "emoji": "🐓",
+    "vi": "con gà trống",
+    "mo_ta": "gà trống ta lông đỏ cam đuôi đen"
+   },
+   {
+    "id": "vit",
+    "emoji": "🦆",
+    "vi": "con vịt",
+    "mo_ta": "vịt trắng mỏ vàng"
+   },
+   {
+    "id": "bo",
+    "emoji": "🐄",
+    "vi": "con bò",
+    "mo_ta": "bò vàng Việt Nam"
+   },
+   {
+    "id": "lon",
+    "emoji": "🐖",
+    "vi": "con lợn",
+    "mo_ta": "lợn hồng"
+   },
+   {
+    "id": "de",
+    "emoji": "🐐",
+    "vi": "con dê",
+    "mo_ta": "dê có râu, sừng nhỏ"
+   },
+   {
+    "id": "trau",
+    "emoji": "🐃",
+    "vi": "con trâu",
+    "mo_ta": "trâu đen Việt Nam sừng cong"
+   },
+   {
+    "id": "ngua",
+    "emoji": "🐎",
+    "vi": "con ngựa",
+    "mo_ta": "ngựa nâu"
+   },
+   {
+    "id": "cuu",
+    "emoji": "🐑",
+    "vi": "con cừu",
+    "mo_ta": "cừu lông trắng xoăn"
+   },
+   {
+    "id": "tho",
+    "emoji": "🐇",
+    "vi": "con thỏ",
+    "mo_ta": "thỏ trắng"
+   },
+   {
+    "id": "voi",
+    "emoji": "🐘",
+    "vi": "con voi",
+    "mo_ta": "voi xám"
+   },
+   {
+    "id": "khi",
+    "emoji": "🐒",
+    "vi": "con khỉ",
+    "mo_ta": "khỉ nâu"
+   },
+   {
+    "id": "ho",
+    "emoji": "🐅",
+    "vi": "con hổ",
+    "mo_ta": "hổ vằn"
+   },
+   {
+    "id": "soc",
+    "emoji": "🐿️",
+    "vi": "con sóc",
+    "mo_ta": "sóc nâu đuôi xù"
+   },
+   {
+    "id": "chuot",
+    "emoji": "🐁",
+    "vi": "con chuột",
+    "mo_ta": "chuột xám nhỏ"
+   },
+   {
+    "id": "ca",
+    "emoji": "🐟",
+    "vi": "con cá",
+    "mo_ta": "cá chép đỏ"
+   },
+   {
+    "id": "rua",
+    "emoji": "🐢",
+    "vi": "con rùa",
+    "mo_ta": "rùa xanh"
+   },
+   {
+    "id": "cua",
+    "emoji": "🦀",
+    "vi": "con cua",
+    "mo_ta": "cua đồng/cua biển đỏ"
+   },
+   {
+    "id": "tom",
+    "emoji": "🦐",
+    "vi": "con tôm",
+    "mo_ta": "tôm hồng"
+   },
+   {
+    "id": "bach_tuoc",
+    "emoji": "🐙",
+    "vi": "con bạch tuộc",
+    "mo_ta": "bạch tuộc tím"
+   },
+   {
+    "id": "ca_heo",
+    "emoji": "🐬",
+    "vi": "con cá heo",
+    "mo_ta": "cá heo xám xanh"
+   },
+   {
+    "id": "ca_voi",
+    "emoji": "🐋",
+    "vi": "con cá voi",
+    "mo_ta": "cá voi xanh"
+   },
+   {
+    "id": "ca_sau",
+    "emoji": "🐊",
+    "vi": "con cá sấu",
+    "mo_ta": "cá sấu xanh"
+   },
+   {
+    "id": "chim",
+    "emoji": "🐦",
+    "vi": "con chim",
+    "mo_ta": "chim sẻ"
+   },
+   {
+    "id": "ong",
+    "emoji": "🐝",
+    "vi": "con ong",
+    "mo_ta": "ong mật"
+   },
+   {
+    "id": "buom",
+    "emoji": "🦋",
+    "vi": "con bướm",
+    "mo_ta": "bướm cánh xanh vàng"
+   },
+   {
+    "id": "ga_con",
+    "emoji": "🐤",
+    "vi": "con gà con",
+    "mo_ta": "gà con lông vàng"
+   },
+   {
+    "id": "ga_no",
+    "emoji": "🐣",
+    "vi": "gà con nở",
+    "mo_ta": "gà con vừa nở chui ra từ vỏ trứng"
+   },
+   {
+    "id": "oc_sen",
+    "emoji": "🐌",
+    "vi": "con ốc sên",
+    "mo_ta": "ốc sên"
+   },
+   {
+    "id": "kien",
+    "emoji": "🐜",
+    "vi": "con kiến",
+    "mo_ta": "kiến đen"
+   },
+   {
+    "id": "sau",
+    "emoji": "🐛",
+    "vi": "con sâu",
+    "mo_ta": "sâu xanh"
+   },
+   {
+    "id": "giun",
+    "emoji": "🪱",
+    "vi": "con giun",
+    "mo_ta": "giun đất hồng"
+   }
+  ],
+  "do-an": [
+   {
+    "id": "tao",
+    "emoji": "🍎",
+    "vi": "quả táo",
+    "mo_ta": "táo đỏ"
+   },
+   {
+    "id": "chuoi",
+    "emoji": "🍌",
+    "vi": "quả chuối",
+    "mo_ta": "nải chuối vàng"
+   },
+   {
+    "id": "cam",
+    "emoji": "🍊",
+    "vi": "quả cam",
+    "mo_ta": "quả cam"
+   },
+   {
+    "id": "nho",
+    "emoji": "🍇",
+    "vi": "chùm nho",
+    "mo_ta": "chùm nho tím"
+   },
+   {
+    "id": "dua_hau",
+    "emoji": "🍉",
+    "vi": "quả dưa hấu",
+    "mo_ta": "miếng dưa hấu đỏ có vỏ xanh"
+   },
+   {
+    "id": "dau_tay",
+    "emoji": "🍓",
+    "vi": "quả dâu tây",
+    "mo_ta": "dâu tây"
+   },
+   {
+    "id": "dua",
+    "emoji": "🍍",
+    "vi": "quả dứa",
+    "mo_ta": "quả dứa"
+   },
+   {
+    "id": "xoai",
+    "emoji": "🥭",
+    "vi": "quả xoài",
+    "mo_ta": "xoài chín vàng"
+   },
+   {
+    "id": "le",
+    "emoji": "🍐",
+    "vi": "quả lê",
+    "mo_ta": "lê xanh vàng"
+   },
+   {
+    "id": "qua_bo",
+    "emoji": "🥑",
+    "vi": "quả bơ",
+    "mo_ta": "quả bơ bổ đôi"
+   },
+   {
+    "id": "kiwi",
+    "emoji": "🥝",
+    "vi": "quả kiwi",
+    "mo_ta": "kiwi bổ đôi"
+   },
+   {
+    "id": "ca_rot",
+    "emoji": "🥕",
+    "vi": "củ cà rốt",
+    "mo_ta": "cà rốt có lá"
+   },
+   {
+    "id": "bap_ngo",
+    "emoji": "🌽",
+    "vi": "bắp ngô",
+    "mo_ta": "bắp ngô vàng có lá"
+   },
+   {
+    "id": "ca_chua",
+    "emoji": "🍅",
+    "vi": "quả cà chua",
+    "mo_ta": "cà chua đỏ"
+   },
+   {
+    "id": "dua_chuot",
+    "emoji": "🥒",
+    "vi": "quả dưa chuột",
+    "mo_ta": "dưa chuột xanh"
+   },
+   {
+    "id": "khoai_tay",
+    "emoji": "🥔",
+    "vi": "củ khoai tây",
+    "mo_ta": "khoai tây"
+   },
+   {
+    "id": "sup_lo",
+    "emoji": "🥦",
+    "vi": "cây súp lơ xanh",
+    "mo_ta": "bông súp lơ xanh"
+   },
+   {
+    "id": "ca_tim",
+    "emoji": "🍆",
+    "vi": "quả cà tím",
+    "mo_ta": "cà tím"
+   },
+   {
+    "id": "ot",
+    "emoji": "🌶️",
+    "vi": "quả ớt",
+    "mo_ta": "ớt đỏ"
+   },
+   {
+    "id": "nam",
+    "emoji": "🍄",
+    "vi": "cây nấm",
+    "mo_ta": "nấm rơm/nấm mũ nâu ăn được (không phải nấm độc đỏ chấm trắng)"
+   },
+   {
+    "id": "rau_cai",
+    "emoji": "🥬",
+    "vi": "cây rau cải",
+    "mo_ta": "cây cải xanh"
+   },
+   {
+    "id": "khoai_lang",
+    "emoji": "🍠",
+    "vi": "củ khoai lang",
+    "mo_ta": "khoai lang vỏ tím"
+   },
+   {
+    "id": "xuong",
+    "emoji": "🦴",
+    "vi": "khúc xương",
+    "mo_ta": "khúc xương cho chó"
+   },
+   {
+    "id": "co",
+    "emoji": "🌿",
+    "vi": "cỏ",
+    "mo_ta": "bó cỏ xanh tươi"
+   },
+   {
+    "id": "thit",
+    "emoji": "🍖",
+    "vi": "miếng thịt",
+    "mo_ta": "miếng thịt đùi"
+   },
+   {
+    "id": "hat_de",
+    "emoji": "🌰",
+    "vi": "hạt dẻ",
+    "mo_ta": "vài hạt dẻ nâu"
+   },
+   {
+    "id": "com",
+    "emoji": "🍚",
+    "vi": "bát cơm",
+    "mo_ta": "bát cơm trắng"
+   },
+   {
+    "id": "noi_canh",
+    "emoji": "🍲",
+    "vi": "nồi canh",
+    "mo_ta": "nồi canh rau nóng"
+   },
+   {
+    "id": "kem",
+    "emoji": "🍦",
+    "vi": "que kem",
+    "mo_ta": "kem ốc quế"
+   },
+   {
+    "id": "keo",
+    "emoji": "🍬",
+    "vi": "cái kẹo",
+    "mo_ta": "cái kẹo bọc giấy màu"
+   },
+   {
+    "id": "banh_quy",
+    "emoji": "🍪",
+    "vi": "cái bánh quy",
+    "mo_ta": "bánh quy tròn"
+   },
+   {
+    "id": "trung",
+    "emoji": "🥚",
+    "vi": "quả trứng",
+    "mo_ta": "quả trứng gà"
+   },
+   {
+    "id": "coc_sua",
+    "emoji": "🥛",
+    "vi": "cốc sữa",
+    "mo_ta": "cốc sữa trắng"
+   },
+   {
+    "id": "coc_nuoc",
+    "emoji": "🥤",
+    "vi": "cốc nước lạ",
+    "mo_ta": "cốc nhựa có ống hút, nước màu lạ"
+   }
+  ],
+  "xe-co": [
+   {
+    "id": "o_to",
+    "emoji": "🚗",
+    "vi": "ô tô",
+    "mo_ta": "ô tô con màu đỏ"
+   },
+   {
+    "id": "xe_buyt",
+    "emoji": "🚌",
+    "vi": "xe buýt",
+    "mo_ta": "xe buýt Việt Nam màu xanh lá/vàng"
+   },
+   {
+    "id": "xe_dap",
+    "emoji": "🚲",
+    "vi": "xe đạp",
+    "mo_ta": "xe đạp"
+   },
+   {
+    "id": "xe_may",
+    "emoji": "🛵",
+    "vi": "xe máy",
+    "mo_ta": "xe máy tay ga kiểu Việt Nam"
+   },
+   {
+    "id": "tau_hoa",
+    "emoji": "🚂",
+    "vi": "tàu hoả",
+    "mo_ta": "đầu máy tàu hoả"
+   },
+   {
+    "id": "may_bay",
+    "emoji": "✈️",
+    "vi": "máy bay",
+    "mo_ta": "máy bay chở khách"
+   },
+   {
+    "id": "truc_thang",
+    "emoji": "🚁",
+    "vi": "trực thăng",
+    "mo_ta": "trực thăng"
+   },
+   {
+    "id": "thuyen_buom",
+    "emoji": "⛵",
+    "vi": "thuyền buồm",
+    "mo_ta": "thuyền buồm"
+   },
+   {
+    "id": "xe_cuu_hoa",
+    "emoji": "🚒",
+    "vi": "xe cứu hoả",
+    "mo_ta": "xe cứu hoả màu đỏ có thang (không chữ)"
+   },
+   {
+    "id": "xe_cuu_thuong",
+    "emoji": "🚑",
+    "vi": "xe cứu thương",
+    "mo_ta": "xe cứu thương màu trắng có chữ thập đỏ (không chữ)"
+   },
+   {
+    "id": "may_cay",
+    "emoji": "🚜",
+    "vi": "máy cày",
+    "mo_ta": "máy cày"
+   },
+   {
+    "id": "tau_thuy",
+    "emoji": "🚢",
+    "vi": "tàu thuỷ",
+    "mo_ta": "tàu thuỷ lớn"
+   },
+   {
+    "id": "ca_no",
+    "emoji": "🚤",
+    "vi": "ca nô",
+    "mo_ta": "ca nô"
+   },
+   {
+    "id": "xe_cong_an",
+    "emoji": "🚓",
+    "vi": "xe công an",
+    "mo_ta": "xe ô tô công an Việt Nam màu trắng xanh có đèn (không chữ)"
+   }
+  ],
+  "do-dung": [
+   {
+    "id": "ban_chai",
+    "emoji": "🪥",
+    "vi": "bàn chải đánh răng",
+    "mo_ta": "bàn chải đánh răng"
+   },
+   {
+    "id": "thia",
+    "emoji": "🥄",
+    "vi": "cái thìa",
+    "mo_ta": "cái thìa"
+   },
+   {
+    "id": "bat",
+    "emoji": "🥣",
+    "vi": "cái bát",
+    "mo_ta": "cái bát sứ"
+   },
+   {
+    "id": "ao",
+    "emoji": "👕",
+    "vi": "cái áo",
+    "mo_ta": "áo phông"
+   },
+   {
+    "id": "giay",
+    "emoji": "👟",
+    "vi": "đôi giày",
+    "mo_ta": "đôi giày thể thao trẻ em"
+   },
+   {
+    "id": "mu",
+    "emoji": "🧢",
+    "vi": "cái mũ",
+    "mo_ta": "mũ lưỡi trai"
+   },
+   {
+    "id": "ba_lo",
+    "emoji": "🎒",
+    "vi": "cái ba lô",
+    "mo_ta": "ba lô đi học trẻ em"
+   },
+   {
+    "id": "giuong",
+    "emoji": "🛏️",
+    "vi": "cái giường",
+    "mo_ta": "giường ngủ có gối chăn"
+   },
+   {
+    "id": "gau_bong",
+    "emoji": "🧸",
+    "vi": "gấu bông",
+    "mo_ta": "gấu bông"
+   },
+   {
+    "id": "o",
+    "emoji": "☂️",
+    "vi": "cái ô",
+    "mo_ta": "cái ô (dù) đang mở"
+   },
+   {
+    "id": "xa_phong",
+    "emoji": "🧼",
+    "vi": "bánh xà phòng",
+    "mo_ta": "bánh xà phòng có bọt"
+   },
+   {
+    "id": "ghe",
+    "emoji": "🪑",
+    "vi": "cái ghế",
+    "mo_ta": "ghế gỗ"
+   },
+   {
+    "id": "ao_am",
+    "emoji": "🧥",
+    "vi": "áo ấm",
+    "mo_ta": "áo khoác ấm"
+   },
+   {
+    "id": "kinh_boi",
+    "emoji": "🥽",
+    "vi": "kính bơi",
+    "mo_ta": "kính bơi"
+   },
+   {
+    "id": "dong_ho",
+    "emoji": "🕒",
+    "vi": "cái đồng hồ",
+    "mo_ta": "đồng hồ treo tường tròn"
+   },
+   {
+    "id": "dong_ho_bao_thuc",
+    "emoji": "⏰",
+    "vi": "đồng hồ báo thức",
+    "mo_ta": "đồng hồ báo thức"
+   },
+   {
+    "id": "dien_thoai",
+    "emoji": "📱",
+    "vi": "cái điện thoại",
+    "mo_ta": "điện thoại di động"
+   },
+   {
+    "id": "cua_so",
+    "emoji": "🪟",
+    "vi": "cái cửa sổ",
+    "mo_ta": "cửa sổ gỗ"
+   },
+   {
+    "id": "bong_da",
+    "emoji": "⚽",
+    "vi": "quả bóng",
+    "mo_ta": "quả bóng đá"
+   },
+   {
+    "id": "ti_vi",
+    "emoji": "📺",
+    "vi": "cái ti vi",
+    "mo_ta": "ti vi"
+   },
+   {
+    "id": "cua_ra_vao",
+    "emoji": "🚪",
+    "vi": "cánh cửa",
+    "mo_ta": "cánh cửa gỗ"
+   },
+   {
+    "id": "leu",
+    "emoji": "⛺",
+    "vi": "cái lều",
+    "mo_ta": "cái lều cắm trại"
+   },
+   {
+    "id": "am",
+    "emoji": "🫖",
+    "vi": "cái ấm",
+    "mo_ta": "ấm trà"
+   },
+   {
+    "id": "dan",
+    "emoji": "🎸",
+    "vi": "cây đàn",
+    "mo_ta": "đàn ghi ta"
+   },
+   {
+    "id": "pin",
+    "emoji": "🔋",
+    "vi": "cục pin",
+    "mo_ta": "cục pin"
+   },
+   {
+    "id": "nen",
+    "emoji": "🕯️",
+    "vi": "cây nến",
+    "mo_ta": "cây nến đang cháy"
+   },
+   {
+    "id": "sach",
+    "emoji": "📚",
+    "vi": "quyển sách",
+    "mo_ta": "chồng sách"
+   },
+   {
+    "id": "sach_mo",
+    "emoji": "📖",
+    "vi": "đọc truyện",
+    "mo_ta": "quyển truyện tranh mở"
+   },
+   {
+    "id": "vay",
+    "emoji": "👗",
+    "vi": "chiếc váy",
+    "mo_ta": "chiếc váy"
+   },
+   {
+    "id": "keo_cat",
+    "emoji": "✂️",
+    "vi": "cái kéo",
+    "mo_ta": "cái kéo"
+   },
+   {
+    "id": "cuon_chi",
+    "emoji": "🧵",
+    "vi": "cuộn chỉ",
+    "mo_ta": "cuộn chỉ"
+   },
+   {
+    "id": "bua",
+    "emoji": "🔨",
+    "vi": "cái búa",
+    "mo_ta": "cái búa"
+   },
+   {
+    "id": "tua_vit",
+    "emoji": "🪛",
+    "vi": "cái tua vít",
+    "mo_ta": "tua vít"
+   },
+   {
+    "id": "choi",
+    "emoji": "🧹",
+    "vi": "cái chổi",
+    "mo_ta": "chổi tre Việt Nam"
+   },
+   {
+    "id": "ro",
+    "emoji": "🧺",
+    "vi": "cái rổ",
+    "mo_ta": "rổ tre"
+   },
+   {
+    "id": "chao",
+    "emoji": "🍳",
+    "vi": "cái chảo",
+    "mo_ta": "chảo rán"
+   },
+   {
+    "id": "ong_nghe",
+    "emoji": "🩺",
+    "vi": "ống nghe",
+    "mo_ta": "ống nghe bác sĩ"
+   },
+   {
+    "id": "kim_tiem",
+    "emoji": "💉",
+    "vi": "kim tiêm",
+    "mo_ta": "ống tiêm"
+   },
+   {
+    "id": "binh_cuu_hoa",
+    "emoji": "🧯",
+    "vi": "bình cứu hoả",
+    "mo_ta": "bình cứu hoả đỏ"
+   },
+   {
+    "id": "can_cau",
+    "emoji": "🎣",
+    "vi": "cần câu",
+    "mo_ta": "cần câu cá"
+   },
+   {
+    "id": "bang_mau",
+    "emoji": "🎨",
+    "vi": "bảng màu",
+    "mo_ta": "bảng màu vẽ"
+   },
+   {
+    "id": "buc_tranh",
+    "emoji": "🖼️",
+    "vi": "bức tranh",
+    "mo_ta": "bức tranh có khung"
+   },
+   {
+    "id": "micro",
+    "emoji": "🎤",
+    "vi": "cái micro",
+    "mo_ta": "micro"
+   },
+   {
+    "id": "vien_gach",
+    "emoji": "🧱",
+    "vi": "viên gạch",
+    "mo_ta": "vài viên gạch đỏ"
+   },
+   {
+    "id": "thuoc_ke",
+    "emoji": "📐",
+    "vi": "vẽ thiết kế",
+    "mo_ta": "thước ê-ke và bản vẽ"
+   },
+   {
+    "id": "thuoc",
+    "emoji": "💊",
+    "vi": "viên thuốc",
+    "mo_ta": "vỉ thuốc"
+   },
+   {
+    "id": "dao",
+    "emoji": "🔪",
+    "vi": "con dao",
+    "mo_ta": "con dao bếp"
+   },
+   {
+    "id": "o_dien",
+    "emoji": "🔌",
+    "vi": "ổ điện",
+    "mo_ta": "ổ cắm điện trên tường"
+   },
+   {
+    "id": "thung_rac",
+    "emoji": "🗑️",
+    "vi": "thùng rác",
+    "mo_ta": "thùng rác xanh có nắp"
+   },
+   {
+    "id": "bong_bay",
+    "emoji": "🎈",
+    "vi": "quả bóng bay",
+    "mo_ta": "quả bóng bay đỏ"
+   },
+   {
+    "id": "mu_bao_hiem",
+    "emoji": "⛑️",
+    "vi": "mũ bảo hiểm",
+    "mo_ta": "mũ bảo hiểm xe máy trẻ em"
+   }
+  ],
+  "noi-chon": [
+   {
+    "id": "benh_vien",
+    "emoji": "🏥",
+    "vi": "bệnh viện",
+    "mo_ta": "toà nhà bệnh viện nhỏ có chữ thập đỏ (không chữ)"
+   },
+   {
+    "id": "rang",
+    "emoji": "🦷",
+    "vi": "phòng khám răng",
+    "mo_ta": "chiếc răng trắng sạch"
+   },
+   {
+    "id": "ban_an",
+    "emoji": "🍽️",
+    "vi": "nhà hàng",
+    "mo_ta": "bàn ăn bày đĩa thức ăn"
+   },
+   {
+    "id": "canh_dong",
+    "emoji": "🌾",
+    "vi": "cánh đồng lúa",
+    "mo_ta": "bó lúa chín vàng trên ruộng"
+   },
+   {
+    "id": "truong_hoc",
+    "emoji": "🏫",
+    "vi": "trường học",
+    "mo_ta": "trường mầm non Việt Nam mái ngói đỏ, tường vàng"
+   },
+   {
+    "id": "cong_truong",
+    "emoji": "🏗️",
+    "vi": "công trường",
+    "mo_ta": "công trường có cần cẩu và toà nhà đang xây"
+   },
+   {
+    "id": "ngoi_nha",
+    "emoji": "🏠",
+    "vi": "ngôi nhà",
+    "mo_ta": "ngôi nhà Việt Nam mái ngói đỏ"
+   },
+   {
+    "id": "bien",
+    "emoji": "🌊",
+    "vi": "biển",
+    "mo_ta": "sóng biển xanh"
+   },
+   {
+    "id": "duong_pho",
+    "emoji": "🛣️",
+    "vi": "đường phố",
+    "mo_ta": "đoạn đường phố có vạch kẻ"
+   },
+   {
+    "id": "den_giao_thong",
+    "emoji": "🚦",
+    "vi": "đèn giao thông",
+    "mo_ta": "cột đèn giao thông"
+   },
+   {
+    "id": "bien_bao",
+    "emoji": "🚸",
+    "vi": "qua đường",
+    "mo_ta": "biển báo trẻ em qua đường (không chữ)"
+   },
+   {
+    "id": "be_boi",
+    "emoji": "🏊",
+    "vi": "bể bơi",
+    "mo_ta": "bể bơi xanh có thang"
+   },
+   {
+    "id": "bep_lua",
+    "emoji": "🔥",
+    "vi": "bếp lửa",
+    "mo_ta": "bếp gas đang cháy lửa"
+   }
+  ],
+  "thien-nhien": [
+   {
+    "id": "binh_minh",
+    "emoji": "🌅",
+    "vi": "buổi sáng",
+    "mo_ta": "mặt trời mọc trên cánh đồng"
+   },
+   {
+    "id": "mat_troi",
+    "emoji": "☀️",
+    "vi": "buổi trưa",
+    "mo_ta": "ông mặt trời rực rỡ"
+   },
+   {
+    "id": "trang",
+    "emoji": "🌙",
+    "vi": "buổi tối",
+    "mo_ta": "trăng lưỡi liềm và sao trên trời đêm"
+   },
+   {
+    "id": "may_den",
+    "emoji": "☁️",
+    "vi": "mây đen",
+    "mo_ta": "đám mây xám"
+   },
+   {
+    "id": "mua",
+    "emoji": "🌧️",
+    "vi": "trời mưa",
+    "mo_ta": "đám mây đang mưa"
+   },
+   {
+    "id": "cau_vong",
+    "emoji": "🌈",
+    "vi": "cầu vồng",
+    "mo_ta": "cầu vồng và mây trắng"
+   },
+   {
+    "id": "sao",
+    "emoji": "⭐",
+    "vi": "ngôi sao",
+    "mo_ta": "ngôi sao vàng"
+   },
+   {
+    "id": "hoa",
+    "emoji": "🌻",
+    "vi": "bông hoa",
+    "mo_ta": "hoa hướng dương"
+   },
+   {
+    "id": "hoa_dao",
+    "emoji": "🌸",
+    "vi": "bông hoa (mật hoa)",
+    "mo_ta": "bông hoa hồng phấn"
+   },
+   {
+    "id": "cay",
+    "emoji": "🌳",
+    "vi": "cây to",
+    "mo_ta": "cây xanh to"
+   },
+   {
+    "id": "mam",
+    "emoji": "🌱",
+    "vi": "mầm non",
+    "mo_ta": "mầm cây nhỏ trên đất"
+   },
+   {
+    "id": "chau_cay",
+    "emoji": "🪴",
+    "vi": "cây nhỏ",
+    "mo_ta": "cây nhỏ trong chậu"
+   }
+  ],
+  "bong-bay-mau": [
+   {
+    "id": "bb_do",
+    "emoji": "",
+    "vi": "bóng bay màu đỏ",
+    "mo_ta": "một quả bóng bay màu đỏ có dây"
+   },
+   {
+    "id": "bb_vang",
+    "emoji": "",
+    "vi": "bóng bay màu vàng",
+    "mo_ta": "một quả bóng bay màu vàng có dây"
+   },
+   {
+    "id": "bb_xanh_duong",
+    "emoji": "",
+    "vi": "bóng bay màu xanh dương",
+    "mo_ta": "một quả bóng bay màu xanh dương có dây"
+   },
+   {
+    "id": "bb_xanh_la",
+    "emoji": "",
+    "vi": "bóng bay màu xanh lá cây",
+    "mo_ta": "một quả bóng bay màu xanh lá cây có dây"
+   },
+   {
+    "id": "bb_cam",
+    "emoji": "",
+    "vi": "bóng bay màu cam",
+    "mo_ta": "một quả bóng bay màu cam có dây"
+   },
+   {
+    "id": "bb_tim",
+    "emoji": "",
+    "vi": "bóng bay màu tím",
+    "mo_ta": "một quả bóng bay màu tím có dây"
+   },
+   {
+    "id": "bb_hong",
+    "emoji": "",
+    "vi": "bóng bay màu hồng",
+    "mo_ta": "một quả bóng bay màu hồng có dây"
+   },
+   {
+    "id": "bb_nau",
+    "emoji": "",
+    "vi": "bóng bay màu nâu",
+    "mo_ta": "một quả bóng bay màu nâu có dây"
+   },
+   {
+    "id": "bb_den",
+    "emoji": "",
+    "vi": "bóng bay màu đen",
+    "mo_ta": "một quả bóng bay màu đen có dây"
+   },
+   {
+    "id": "bb_trang",
+    "emoji": "",
+    "vi": "bóng bay màu trắng",
+    "mo_ta": "một quả bóng bay màu trắng có dây"
+   }
+  ]
+ }
+}
