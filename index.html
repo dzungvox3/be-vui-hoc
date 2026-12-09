@@ -73,7 +73,7 @@ button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
 .ask .say svg{width:30px;height:30px;fill:none;stroke:#1d2a3a;stroke-width:3;stroke-linecap:round}
 .show{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;background:var(--card);border-radius:24px;padding:12px;max-width:100%;font-size:clamp(42px,11vw,66px);line-height:1.1}
 .show.rows{display:grid;grid-template-columns:repeat(5,auto);gap:4px 8px;font-size:clamp(40px,11vw,64px)}
-.show.col{flex-direction:column;gap:0;font-size:clamp(30px,8vw,50px)}
+.show.col{flex-direction:column;flex-wrap:nowrap;max-height:none;gap:0;font-size:clamp(30px,8vw,50px)}
 .show{max-height:30vh}
 .stage .show~.opts .o,.stage .seq~.opts .o{height:clamp(96px,19vh,220px)}
 .opts.sz .o .in{font-size:96cqmin}
@@ -83,12 +83,15 @@ button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
 .x{position:relative}.x i{font-style:normal;opacity:.35}
 .x::after{content:"";position:absolute;left:-4%;right:-4%;top:46%;height:6px;background:var(--red);transform:rotate(-35deg);border-radius:3px}
 .opts{display:grid;gap:14px;width:100%;grid-template-columns:repeat(var(--c,3),minmax(0,1fr))}
-@media(max-width:520px){.opts.c4{--c:2!important}}
+@media(max-width:600px){.opts.c4,.opts.c3{--c:2!important}.opts.c3 .o:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}.opts.c3 .o{height:clamp(120px,29vh,260px)}}
+@media(max-width:600px){.opts.c4 .o{height:clamp(120px,29vh,260px)}}
+@media(min-width:700px){.stage .opts .o{height:clamp(130px,40vh,600px)}.stage .opts.r2 .o,.stage .opts.c4 .o{height:clamp(130px,30vh,420px)}.stage .show~.opts .o,.stage .seq~.opts .o{height:clamp(110px,24vh,300px)}}
 .o{background:var(--card);border-radius:26px;height:clamp(130px,32vh,300px);container-type:size;display:grid;place-items:center;padding:8px;box-shadow:0 7px 0 rgba(0,0,0,.12);line-height:1;font-weight:800;transition:transform .12s,opacity .3s;overflow:hidden}
-.o .in{font-size:68cqmin;line-height:1;display:grid;place-items:center}
+.o .in{font-size:min(21vw,15vh);font-size:76cqmin;line-height:1;display:grid;place-items:center}
 .o.txt .in{font-size:58cqmin}
 .o:active{transform:translateY(4px)}
-.o svg{width:82cqmin;height:82cqmin}
+.o svg{width:min(24vw,15vh);height:min(24vw,15vh);width:82cqmin;height:82cqmin}
+.o .in svg.fig{width:min(28vw,160px);height:min(30vh,230px);width:98cqw;height:98cqh}
 .o.bal{background:light-dark(#dbe8f3,#6b7c92)}
 .opts.r2 .o{height:clamp(120px,25vh,260px)}
 @media(max-width:520px){.opts.c4 .o{height:clamp(120px,25vh,240px)}}
@@ -126,6 +129,7 @@ button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
 @keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.08)}100%{transform:scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@media(min-width:700px) and (orientation:landscape){.opts.c4{--c:2!important;max-width:min(760px,90vh);margin-inline:auto}.stage .stage .o,.stage .show~.opts .o,.stage .seq~.opts .o{height:clamp(90px,17vh,200px)}.show.col,.show.rows{font-size:clamp(28px,5.5vh,52px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -225,28 +229,78 @@ function tone(seq){if(!D.sound)return;try{ac=ac||new (window.AudioContext||windo
 const ding=()=>tone([[660,.15],[880,.15],[1320,.3]]);
 const boop=()=>tone([[260,.25,'triangle'],[200,.3,'triangle']]);
 
+/* ---------- Hình người tự vẽ (toàn thân, trang phục Việt Nam) ---------- */
+const SK='#f3c49c',HR='#20160f';
+function fig(o){
+ const shirt=o.shirt||'#ffca28',sleeve=o.sleeve||shirt,pants=o.pants||'#1e63b5',face=o.face||'smile';
+ const AR={rub:[[34,58,27,90],[66,58,76,48,60,35]],down:[[34,58,27,90],[66,58,73,90]],up:[[34,58,18,26],[66,58,82,26]],salute:[[34,58,27,90],[66,58,81,46,63,27]],hold:[[34,58,40,80],[66,58,60,80]],cheeks:[[34,58,21,52,36,40],[66,58,79,52,64,40]],right:[[34,58,27,90],[66,58,80,76]],fists:[[34,58,21,74,29,90],[66,58,79,74,71,90]]}[o.arms||'down'];
+ const arm=p=>{const pts=[];for(let i=0;i<p.length;i+=2)pts.push(p[i]+','+p[i+1]);const n=p.length;return `<polyline points="${pts.join(' ')}" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><polyline points="${pts.join(' ')}" fill="none" stroke="${sleeve}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="${p[n-2]}" cy="${p[n-1]}" r="5.5" fill="${SK}"/>`};
+ let legs='';const lg=o.legs||'pants';
+ if(o.dress)legs=`<path d="M35 94 L49 94 L48 132 L33 132Z M51 94 L65 94 L67 132 L52 132Z" fill="${pants}" stroke="rgba(0,0,0,.15)"/>`;else if(lg==='pants')legs=`<rect x="36" y="94" width="13" height="38" rx="3" fill="${pants}"/><rect x="51" y="94" width="13" height="38" rx="3" fill="${pants}"/>`;
+ else{const cut=lg==='shorts'?110:120;legs=`<rect x="38" y="94" width="10" height="38" rx="3" fill="${SK}"/><rect x="52" y="94" width="10" height="38" rx="3" fill="${SK}"/><rect x="35" y="94" width="14" height="${cut-94}" rx="3" fill="${pants}"/><rect x="51" y="94" width="14" height="${cut-94}" rx="3" fill="${pants}"/>`}
+ const feet=o.bare?`<ellipse cx="42" cy="134" rx="7" ry="3.5" fill="${SK}"/><ellipse cx="58" cy="134" rx="7" ry="3.5" fill="${SK}"/>`:`<ellipse cx="41" cy="134" rx="8.5" ry="4.5" fill="${o.shoe||'#3b2a20'}"/><ellipse cx="59" cy="134" rx="8.5" ry="4.5" fill="${o.shoe||'#3b2a20'}"/>`;
+ const dress=o.dress?`<path d="M34 92 L40 92 L30 132 L22 129Z M66 92 L60 92 L70 132 L78 129Z" fill="${shirt}" stroke="rgba(0,0,0,.18)"/><path d="M41 92 L59 92 L63 132 L37 132Z" fill="${shirt}" stroke="rgba(0,0,0,.18)"/><rect x="45" y="46" width="10" height="8" rx="2" fill="${shirt}" stroke="rgba(0,0,0,.2)"/>`:'';
+ const torso=`<path d="M33 54 Q50 49 67 54 L68 97 L32 97Z" fill="${shirt}" stroke="rgba(0,0,0,.15)" stroke-width="1.2"/>`;
+ const hairBack=o.hair==='long'?`<path d="M31 30 Q30 11 50 11 Q70 11 69 30 L72 68 Q50 74 28 68Z" fill="${HR}"/>`:'';
+ const head=`<rect x="45" y="47" width="10" height="8" fill="${SK}"/><circle cx="33" cy="36" r="4.5" fill="${SK}"/><circle cx="67" cy="36" r="4.5" fill="${SK}"/><circle cx="50" cy="34" r="17" fill="${SK}"/><path d="M50 35.5 q-1.6 3 .4 3.6" stroke="#c98d6a" stroke-width="1.4" fill="none"/>`;
+ const hair=o.hair==='none'?'':o.hair==='long'?`<path d="M33 32 Q33 15 50 15 Q67 15 67 32 Q60 21 50 23 Q40 21 33 32Z" fill="${HR}"/>`:`<path d="M33 33 Q32 15 50 15 Q68 15 67 33 Q64 23 56 23 Q50 27 44 23 Q36 23 33 33Z" fill="${HR}"/>`;
+ const ck=c=>`<circle cx="41" cy="40" r="${c?4:2.6}" fill="${c||'#ff8a80'}" opacity=".55"/><circle cx="59" cy="40" r="${c?4:2.6}" fill="${c||'#ff8a80'}" opacity=".55"/>`;
+ const E='<circle cx="44" cy="33" r="2.3" fill="#222"/><circle cx="56" cy="33" r="2.3" fill="#222"/>',M='stroke="#7a2e22" stroke-width="2" fill="none" stroke-linecap="round"';
+ const F={
+  smile:E+`<path d="M44 40 Q50 45 56 40" ${M}/>`+ck(),
+  happy:`<path d="M41 34 Q44 30 47 34 M53 34 Q56 30 59 34" stroke="#222" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M43 39 Q50 49 57 39Z" fill="#8a3328"/>`+ck(),
+  sad:E+`<path d="M40 28 L46 26 M60 28 L54 26" stroke="#222" stroke-width="2" stroke-linecap="round"/><path d="M44 44 Q50 39 56 44" ${M}/><path d="M42 37 q-3 6 0 8 q3-2 0-8z" fill="#29b6f6"/><path d="M41 46 q-2 4 0 5 q2-1 0-5z" fill="#29b6f6"/>`,
+  angry:E+`<path d="M39 27 L47 30 M61 27 L53 30" stroke="#222" stroke-width="2.6" stroke-linecap="round"/><path d="M44 44 Q50 40 56 44" ${M}/>`+ck('#ff5a4e')+`<path d="M67 21 l4 -4 M69 27 l6 -1 M65 17 l1 -5" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"/>`,
+  scared:`<circle cx="44" cy="33" r="4.2" fill="#fff" stroke="#222" stroke-width="1.2"/><circle cx="56" cy="33" r="4.2" fill="#fff" stroke="#222" stroke-width="1.2"/><circle cx="44" cy="33" r="1.8" fill="#222"/><circle cx="56" cy="33" r="1.8" fill="#222"/><path d="M40 26 Q44 23 47 26 M53 26 Q56 23 60 26" stroke="#222" stroke-width="1.8" fill="none"/><ellipse cx="50" cy="43" rx="3.2" ry="4.2" fill="#8a3328"/><path d="M68 22 q-2 4 0 5 q2-1 0-5z" fill="#4fc3f7"/>`,
+  sleepy:`<path d="M41 34 Q44 36 47 34 M53 34 Q56 36 59 34" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="42" rx="3" ry="3.6" fill="#8a3328"/><text x="62" y="26" font-size="12" font-weight="800" fill="#5c6bc0" font-family="sans-serif">z</text><text x="69" y="19" font-size="15" font-weight="800" fill="#5c6bc0" font-family="sans-serif">Z</text>`,
+  sick:`<path d="M41 33 L47 33 M53 33 L59 33" stroke="#222" stroke-width="2" stroke-linecap="round"/><path d="M44 44 q2-2 4 0 q2 2 4 0" ${M}/>`+ck('#ff5a4e')+`<rect x="37" y="18" width="26" height="7" rx="2" fill="#90caf9"/><path d="M53 42 L64 47" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="64" cy="47" r="2" fill="#e53935"/>`
+ }[face];
+ const H={
+  kepi:`<ellipse cx="50" cy="18" rx="21" ry="7" fill="#4e6b2c"/><rect x="33" y="18" width="34" height="8" fill="#c62828"/><path d="M33 26 Q50 33 67 26 L66 29 Q50 37 34 29Z" fill="#1b1b1b"/><circle cx="50" cy="21" r="4" fill="#fdd835"/><circle cx="50" cy="21" r="2" fill="#c62828"/>`,
+  coi:`<path d="M30 29 Q30 7 50 7 Q70 7 70 29Z" fill="#4a6a2e"/><ellipse cx="50" cy="29" rx="24" ry="4.5" fill="#3d5925"/><circle cx="50" cy="18" r="4.5" fill="#d32f2f"/><path d="M50 15 l1 2.4 2.6.2-2 1.6.7 2.5-2.3-1.4-2.3 1.4.7-2.5-2-1.6 2.6-.2z" fill="#fdd835"/>`,
+  non:`<path d="M20 30 L50 3 L80 30 Q50 37 20 30Z" fill="#ecd28f" stroke="#b8964a" stroke-width="1.2"/><path d="M50 3 L35 31 M50 3 L65 31 M50 3 L50 33" stroke="#c9a85c" stroke-width=".9"/><path d="M36 32 Q50 56 64 32" stroke="#8d6e63" stroke-width="1" fill="none"/>`,
+  helmet:`<path d="M32 28 Q32 10 50 10 Q68 10 68 28Z" fill="#fbc02d"/><rect x="28" y="25" width="44" height="5" rx="2.5" fill="#f9a825"/><path d="M50 10 L50 26" stroke="#f57f17" stroke-width="3"/>`,
+  fire:`<path d="M31 28 Q31 9 50 9 Q69 9 69 28Z" fill="#d32f2f"/><path d="M27 27 Q50 22 73 27 L76 32 Q50 27 24 32Z" fill="#b71c1c"/><path d="M45 12 L55 12 L56 24 L44 24Z" fill="#fdd835"/>`,
+  chef:`<circle cx="40" cy="11" r="8.5" fill="#fff" stroke="#cfd8dc"/><circle cx="60" cy="11" r="8.5" fill="#fff" stroke="#cfd8dc"/><circle cx="50" cy="7" r="9.5" fill="#fff" stroke="#cfd8dc"/><rect x="35" y="11" width="30" height="13" fill="#fff" stroke="#cfd8dc"/>`
+ }[o.hat]||'';const Hs=(o.hat==='kepi'||o.hat==='non')?`<g transform="translate(0,-4)">${H}</g>`:H;
+ const ring=o.ring?`<${o.ring[0]} ${o.ring[1]} fill="none" stroke="#ff3d00" stroke-width="${o.close?2.2:o.thick?5:3.5}"/>`:'';const hs=o.big?1.35:1,HG=a=>hs===1?a:`<g transform="translate(50 40) scale(${hs}) translate(-50 -40)">${a}</g>`;
+ const armsS=AR.map(arm).join('');return `<svg class="fig" viewBox="${o.vb||(o.big?'10 -10 80 160':'12 -6 76 156')}">${o.back||''}${HG(hairBack)}${legs}${feet}${dress}${torso}${o.mid||''}${o.armsTop?'':armsS}${HG(head+hair+F+Hs)}${o.armsTop?armsS:''}${o.front||''}${ring}</svg>`;
+}
+const collar='<rect x="40" y="51" width="6" height="4" fill="#d32f2f"/><rect x="54" y="51" width="6" height="4" fill="#d32f2f"/><rect x="32" y="88" width="36" height="5" fill="#4e342e"/>';
+const KID={shirt:'#ffca28',pants:'#1e88e5',legs:'shorts',shoe:'#e53935'};
+const kid=x=>fig(Object.assign({},KID,x));const kidFace=r=>kid({ring:r,close:1,vb:'21 2 58 52'});
+const PART={eye:['ellipse','cx="50" cy="33" rx="12" ry="6"'],ear:['circle','cx="67" cy="36" r="7.5"'],nose:['circle','cx="50" cy="37.3" r="3.6"'],mouth:['ellipse','cx="50" cy="42.5" rx="7.5" ry="3.8"'],hand:['circle','cx="27" cy="90" r="11"'],foot:['ellipse','cx="59" cy="134" rx="14" ry="10"'],hair:['ellipse','cx="50" cy="19" rx="19" ry="8"'],belly:['circle','cx="50" cy="78" r="15"']};
+
 /* ---------- Dữ liệu ---------- */
 const COLORS=[{n:'đỏ',c:'#e53935',w:'red'},{n:'vàng',c:'#fdd835',w:'yellow'},{n:'xanh dương',c:'#1e88e5',w:'blue'},{n:'xanh lá',c:'#43a047',w:'green'},{n:'cam',c:'#fb8c00',w:'orange'},{n:'tím',c:'#8e24aa',w:'purple'},{n:'hồng',c:'#f06292',w:'pink'},{n:'nâu',c:'#795548',w:'brown'},{n:'đen',c:'#263238',w:'black'},{n:'trắng',c:'#ffffff',w:'white'}];
-const ANIMALS=[{n:'con mèo',e:'🐱',s:'meo meo'},{n:'con chó',e:'🐶',s:'gâu gâu'},{n:'con gà trống',e:'🐓',s:'ò ó o'},{n:'con vịt',e:'🦆',s:'cạp cạp'},{n:'con bò',e:'🐮',s:'ụm bò'},{n:'con lợn',e:'🐷',s:'ụt ịt'},{n:'con dê',e:'🐐',s:'be be'},{n:'con ngựa',e:'🐴',s:'hí hí'},{n:'con ếch',e:'🐸',s:'ộp ộp'},{n:'con chim',e:'🐦',s:'chíp chíp'},{n:'con sư tử',e:'🦁',s:'gừm gừm'},{n:'con cừu',e:'🐑',s:'be be'},{n:'con voi',e:'🐘',s:'',x:1},{n:'con khỉ',e:'🐒',s:'khẹc khẹc',x:1},{n:'con thỏ',e:'🐰',s:'',x:1},{n:'con gấu',e:'🐻',s:'',x:1},{n:'con rùa',e:'🐢',s:'',x:1},{n:'con chuột',e:'🐭',s:'chít chít',x:1},{n:'con hổ',e:'🐯',s:'',x:1},{n:'con cá',e:'🐟',s:'',x:1}];
+const ANIMALS=[{n:'con mèo',e:'🐈',s:'meo meo'},{n:'con chó',e:'🐕',s:'gâu gâu'},{n:'con gà trống',e:'🐓',s:'ò ó o'},{n:'con vịt',e:'🦆',s:'cạp cạp'},{n:'con bò',e:'🐄',s:'ụm bò'},{n:'con lợn',e:'🐖',s:'ụt ịt'},{n:'con dê',e:'🐐',s:'be be'},{n:'con ngựa',e:'🐎',s:'hí hí'},{n:'con trâu',e:'🐃',s:'nghé ọ'},{n:'con chim',e:'🐦',s:'chíp chíp'},{n:'con cừu',e:'🐑',s:'be be'},{n:'con voi',e:'🐘',s:'',x:1},{n:'con khỉ',e:'🐒',s:'khẹc khẹc',x:1},{n:'con thỏ',e:'🐇',s:'',x:1},{n:'con rùa',e:'🐢',s:'',x:1},{n:'con chuột',e:'🐁',s:'chít chít',x:1},{n:'con hổ',e:'🐅',s:'',x:1},{n:'con cá',e:'🐟',s:'',x:1},{n:'con gà con',e:'🐤',s:'chiếp chiếp',x:1}];
 const FRUITS=[{n:'quả táo',e:'🍎'},{n:'quả chuối',e:'🍌'},{n:'quả cam',e:'🍊'},{n:'chùm nho',e:'🍇'},{n:'quả dưa hấu',e:'🍉'},{n:'quả dâu tây',e:'🍓'},{n:'quả dứa',e:'🍍'},{n:'quả xoài',e:'🥭'},{n:'quả lê',e:'🍐'}];
 const VEGS=[{n:'củ cà rốt',e:'🥕'},{n:'bắp ngô',e:'🌽'},{n:'quả cà chua',e:'🍅'},{n:'quả dưa chuột',e:'🥒'},{n:'củ khoai tây',e:'🥔'},{n:'cây súp lơ xanh',e:'🥦'},{n:'quả cà tím',e:'🍆'},{n:'quả ớt',e:'🌶️'},{n:'cây nấm',e:'🍄'}];
-const VEH=[{n:'ô tô',e:'🚗',s:'bim bim'},{n:'xe buýt',e:'🚌',s:''},{n:'xe đạp',e:'🚲',s:'kính coong'},{n:'xe máy',e:'🏍️',s:''},{n:'tàu hoả',e:'🚂',s:'xình xịch, tu tu'},{n:'máy bay',e:'✈️',s:'ù ù'},{n:'trực thăng',e:'🚁',s:'phành phạch'},{n:'thuyền buồm',e:'⛵',s:''},{n:'xe cứu hoả',e:'🚒',s:'i u i u'},{n:'xe cứu thương',e:'🚑',s:''},{n:'máy cày',e:'🚜',s:'tạch tạch'},{n:'tàu thuỷ',e:'🚢',s:''}];
-const BODY=[{n:'đôi mắt',e:'👀',d:'Bé dùng gì để nhìn?'},{n:'cái tai',e:'👂',d:'Bé dùng gì để nghe?'},{n:'cái mũi',e:'👃',d:'Bé dùng gì để ngửi?'},{n:'cái miệng',e:'👄',d:'Bé dùng gì để nói?'},{n:'bàn tay',e:'✋',d:'Bé dùng gì để cầm đồ chơi?'},{n:'bàn chân',e:'🦶',d:'Bé dùng gì để đi?'},{n:'cái răng',e:'🦷',d:'Bé dùng gì để nhai?'}];
-const JOBS=[{n:'chú công an',e:'👮',d:'Ai giữ trật tự, giúp đỡ mọi người?'},{n:'bác sĩ',e:'🧑‍⚕️',d:'Ai khám bệnh cho bé?'},{n:'đầu bếp',e:'🧑‍🍳',d:'Ai nấu món ăn ngon?'},{n:'lính cứu hoả',e:'🧑‍🚒',d:'Ai dập tắt đám cháy?'},{n:'bác nông dân',e:'🧑‍🌾',d:'Ai trồng lúa, trồng rau?'},{n:'cô giáo',e:'👩‍🏫',d:'Ai dạy bé học ở lớp?'},{n:'chú công nhân',e:'👷',d:'Ai xây những ngôi nhà cao?'}];
-const FEEL=[{n:'vui',e:'😄',d:'Bé được tặng quà, bé thấy thế nào?'},{n:'buồn',e:'😢',d:'Đồ chơi yêu thích bị hỏng, bé thấy thế nào?'},{n:'tức giận',e:'😠',d:'Bạn giật đồ chơi của bé, bé thấy thế nào?'},{n:'sợ hãi',e:'😱',d:'Trời có sấm sét rất to, bé thấy thế nào?'},{n:'buồn ngủ',e:'😴',d:'Đến tối muộn, bé thấy thế nào?'},{n:'bị ốm',e:'🤒',d:'Bé bị sốt, bé thấy thế nào?'}];
+const VEH=[{n:'ô tô',e:'🚗',s:'bim bim'},{n:'xe buýt',e:'🚌',s:''},{n:'xe đạp',e:'🚲',s:'kính coong'},{n:'xe máy',e:'🛵',s:''},{n:'tàu hoả',e:'🚂',s:'xình xịch, tu tu'},{n:'máy bay',e:'✈️',s:'ù ù'},{n:'trực thăng',e:'🚁',s:'phành phạch'},{n:'thuyền buồm',e:'⛵',s:''},{n:'xe cứu hoả',e:'🚒',s:'i u i u'},{n:'xe cứu thương',e:'🚑',s:''},{n:'máy cày',e:'🚜',s:'tạch tạch'},{n:'tàu thuỷ',e:'🚢',s:''}];
+const BODY=[{n:'đôi mắt',e:kidFace(PART.eye),d:'Bé dùng gì để nhìn?'},{n:'cái tai',e:kidFace(PART.ear),d:'Bé dùng gì để nghe?'},{n:'cái mũi',e:kidFace(PART.nose),d:'Bé dùng gì để ngửi?'},{n:'cái miệng',e:kidFace(PART.mouth),d:'Bé dùng gì để nói?'},{n:'mái tóc',e:kidFace(PART.hair),d:'Bé dùng lược để chải gì?'},{n:'bàn tay',e:kid({ring:PART.hand,thick:1}),d:'Bé dùng gì để cầm đồ chơi?'},{n:'bàn chân',e:kid({ring:PART.foot,thick:1}),d:'Bé dùng gì để đi?'},{n:'cái bụng',e:kid({ring:PART.belly,thick:1}),d:'Bé ăn no thì cái gì căng tròn?'}];
+const JOBS=[
+ {n:'chú công an',e:fig({shirt:'#e8c96a',pants:'#4e6b2c',shoe:'#1b1b1b',hat:'kepi',hair:'none',arms:'up',vb:'8 -6 84 156',mid:'<rect x="40" y="51" width="6" height="4" fill="#d32f2f"/><rect x="54" y="51" width="6" height="4" fill="#d32f2f"/><rect x="32" y="88" width="36" height="5" fill="#fafafa"/>',front:'<g transform="rotate(-25 82 26)"><rect x="80" y="2" width="5" height="26" rx="2" fill="#fff" stroke="#999" stroke-width=".6"/><rect x="80" y="4" width="5" height="4" fill="#e53935"/><rect x="80" y="12" width="5" height="4" fill="#e53935"/><rect x="80" y="20" width="5" height="4" fill="#e53935"/></g><rect x="49" y="41" width="7" height="4" rx="2" fill="#b0bec5"/>'}),d:'Ai thổi còi, chỉ đường cho xe cộ?'},
+ {n:'chú bộ đội',e:fig({shirt:'#3f5f27',pants:'#3f5f27',back:'<rect x="28" y="56" width="44" height="34" rx="6" fill="#33501f"/>',shoe:'#1b1b1b',hat:'coi',hair:'none',arms:'salute',front:collar}),d:'Ai canh giữ biên giới, bảo vệ Tổ quốc?'},
+ {n:'bác sĩ',e:fig({shirt:'#ffffff',pants:'#5c7fa3',shoe:'#eceff1',arms:'down',front:'<path d="M32 95 L68 95 L68 112 L32 112Z" fill="#fff" stroke="rgba(0,0,0,.15)"/><path d="M44 52 L50 63 L56 52Z" fill="#90caf9"/><path d="M42 54 Q38 74 47 77 M58 54 Q62 74 53 77" stroke="#546e7a" stroke-width="2" fill="none"/><circle cx="50" cy="79" r="3.2" fill="#546e7a"/><rect x="56" y="66" width="9" height="9" fill="#fff" stroke="#cfd8dc"/><path d="M60.5 67.5v6M57.5 70.5h6" stroke="#e53935" stroke-width="2"/>'}),d:'Ai khám bệnh cho bé?'},
+ {n:'chú đầu bếp',e:fig({vb:'18 -8 64 158',shirt:'#ffffff',pants:'#37474f',hat:'chef',hair:'none',arms:'hold',mid:'',front:'<path d="M45 51 L50 58 L55 51Z" fill="#e53935"/><path d="M42 70 q-3-5 0-9 M50 70 q-3-5 0-9 M58 70 q-3-5 0-9" stroke="#b0bec5" stroke-width="2" fill="none"/><rect x="32" y="74" width="36" height="4" rx="2" fill="#78909c"/><rect x="35" y="77" width="30" height="16" rx="3" fill="#90a4ae"/>'}),d:'Ai nấu món ăn ngon?'},
+ {n:'chú lính cứu hoả',e:fig({vb:'4 -6 108 156',shirt:'#c8892c',pants:'#c8892c',shoe:'#1b1b1b',hat:'fire',hair:'none',arms:'right',mid:'<rect x="32" y="68" width="36" height="3.5" fill="#eceff1"/><rect x="32" y="84" width="36" height="3.5" fill="#eceff1"/>',front:'<rect x="36" y="118" width="13" height="3" fill="#eceff1"/><rect x="51" y="118" width="13" height="3" fill="#eceff1"/><path d="M78 80 Q86 110 66 140" stroke="#e53935" stroke-width="4" fill="none"/><path d="M78 77 L90 70" stroke="#263238" stroke-width="5" stroke-linecap="round"/><path d="M92 69 Q106 76 100 104 M91 72 Q102 82 96 106 M93 67 Q110 72 104 100" stroke="#29b6f6" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M100 144 q-16-14-3-40 q4 14 9 10 q9 16-6 30z" fill="#ff5722"/><path d="M100 144 q-7-8 0-20 q5 10 4 20z" fill="#ffca28"/>'}),d:'Ai dập tắt đám cháy?'},
+ {n:'bác nông dân',e:fig({vb:'8 -6 84 156',shirt:'#8d5a3b',pants:'#2b2b2b',legs:'rolled',bare:1,hat:'non',hair:'none',arms:'right',back:'<rect x="0" y="126" width="100" height="24" fill="#aed581"/><path d="M8 130 v-8 M16 134 v-9 M84 132 v-9 M92 128 v-8" stroke="#558b2f" stroke-width="2"/>',front:'<g stroke="#c9a227" stroke-width="2.2" stroke-linecap="round"><path d="M80 80 L76 56 M80 80 L81 54 M80 80 L86 57"/></g><ellipse cx="76" cy="54" rx="2.6" ry="5.5" fill="#e6c44a"/><ellipse cx="81" cy="51" rx="2.6" ry="5.5" fill="#e6c44a"/><ellipse cx="87" cy="55" rx="2.6" ry="5.5" fill="#e6c44a"/>'}),d:'Ai trồng lúa, trồng rau?'},
+ {n:'cô giáo',e:fig({vb:'0 -6 100 156',shirt:'#64b5f6',pants:'#e3e7ea',shoe:'#6d4c41',hair:'long',dress:1,arms:'hold',back:'<rect x="2" y="6" width="28" height="22" fill="#2e7d32" stroke="#8d6e63" stroke-width="2"/><text x="16" y="21" font-size="9" fill="#fff" text-anchor="middle" font-family="sans-serif">a b c</text>',front:'<rect x="39" y="72" width="22" height="15" rx="1.5" fill="#e53935"/><rect x="49" y="72" width="2" height="15" fill="#b71c1c"/>'}),d:'Ai dạy bé học ở lớp?'},
+ {n:'chú công nhân',e:fig({vb:'0 -6 100 156',shirt:'#1565c0',pants:'#37474f',shoe:'#5d4037',hat:'helmet',hair:'none',arms:'right',mid:'<path d="M33 54 Q40 52 44 54 L44 97 L32 97Z M67 54 Q60 52 56 54 L56 97 L68 97Z" fill="#ff6d00"/><rect x="32" y="76" width="12" height="3.5" fill="#eeeeee"/><rect x="56" y="76" width="12" height="3.5" fill="#eeeeee"/>',back:'<g fill="#d84315" stroke="#fff" stroke-width="1"><rect x="2" y="114" width="14" height="7"/><rect x="16" y="114" width="14" height="7"/><rect x="2" y="121" width="7" height="7"/><rect x="9" y="121" width="14" height="7"/><rect x="23" y="121" width="7" height="7"/><rect x="2" y="128" width="14" height="7"/><rect x="16" y="128" width="14" height="7"/></g>',front:'<path d="M80 77 L86 70" stroke="#795548" stroke-width="3"/><path d="M84 71 L97 65 L93 79Z" fill="#9e9e9e"/>'}),d:'Ai xây những ngôi nhà cao?'}];
+const FEEL=[{n:'vui',e:kid({big:1,face:'happy',arms:'up'}),d:'Bé được tặng quà, bé thấy thế nào?'},{n:'buồn',e:kid({big:1,face:'sad',arms:'rub',armsTop:1}),d:'Đồ chơi yêu thích bị hỏng, bé thấy thế nào?'},{n:'tức giận',e:kid({big:1,face:'angry',arms:'fists'}),d:'Bạn giật đồ chơi của bé, bé thấy thế nào?'},{n:'sợ hãi',e:kid({big:1,face:'scared',arms:'cheeks',armsTop:1}),d:'Trời có sấm sét rất to, bé thấy thế nào?'},{n:'buồn ngủ',e:kid({big:1,face:'sleepy',arms:'hold',shirt:'#9fa8da',pants:'#5c6bc0',front:'<circle cx="43" cy="70" r="5" fill="#a1887f"/><circle cx="57" cy="70" r="5" fill="#a1887f"/><circle cx="50" cy="78" r="9" fill="#a1887f"/><circle cx="50" cy="94" r="10" fill="#8d6e63"/><circle cx="47" cy="77" r="1.3" fill="#222"/><circle cx="53" cy="77" r="1.3" fill="#222"/>'}),d:'Đến tối muộn, bé thấy thế nào?'},{n:'bị ốm',e:kid({big:1,face:'sick',arms:'hold',mid:'<path d="M24 60 Q50 50 76 60 L80 126 L20 126Z" fill="#ef9a9a" stroke="#e57373" stroke-width="1.5"/><g stroke="#fff" stroke-width="3" opacity=".8"><path d="M24 76 H77 M22 94 H78 M21 112 H79 M37 58 V126 M50 55 V126 M63 58 V126"/></g><path d="M24 60 Q50 50 76 60 L74 68 Q50 60 26 68Z" fill="#fff"/>'}),d:'Bé bị sốt, bé thấy thế nào?'}];
 const SHAPES=[{n:'hình tròn',d:'<circle cx="50" cy="50" r="40"/>'},{n:'hình vuông',d:'<rect x="12" y="12" width="76" height="76" rx="6"/>'},{n:'hình tam giác',d:'<path d="M50 10L92 88H8z"/>'},{n:'hình chữ nhật',d:'<rect x="4" y="26" width="92" height="48" rx="6"/>'},{n:'hình ngôi sao',d:'<path d="M50 6l12 28 30 3-23 20 7 30-26-16-26 16 7-30L8 37l30-3z"/>'},{n:'hình trái tim',d:'<path d="M50 88S8 62 8 34a20 20 0 0142-6 20 20 0 0142 6c0 28-42 54-42 54z"/>'},{n:'hình bầu dục',d:'<ellipse cx="50" cy="50" rx="44" ry="28"/>'}];
 const THINGS=[{e:'🍎',n:'quả táo'},{e:'🍌',n:'quả chuối'},{e:'🐟',n:'con cá'},{e:'🚗',n:'chiếc ô tô'},{e:'🎈',n:'quả bóng bay'},{e:'🐤',n:'chú gà con'},{e:'🌸',n:'bông hoa'},{e:'⭐',n:'ngôi sao'},{e:'🧸',n:'chú gấu bông'}];
 const NUMW=['không','một','hai','ba','bốn','năm','sáu','bảy','tám','chín','mười'];
 const nw=n=>n<=10?NUMW[n]:String(n);
 const LETTERS=[['A','a','cái áo'],['Ă','á',''],['Â','ớ',''],['B','bờ','con bò'],['C','cờ','con cá'],['D','dờ','con dê'],['Đ','đờ','cái đèn'],['E','e','em bé'],['Ê','ê','con ếch'],['G','gờ','con gà'],['H','hờ','bông hoa'],['I','i',''],['K','ca','cây kem'],['L','lờ','chiếc lá'],['M','mờ','con mèo'],['N','nờ','chùm nho'],['O','o','con ong'],['Ô','ô','ô tô'],['Ơ','ơ','quả ớt'],['P','pờ','cục pin'],['Q','cu',''],['R','rờ','con rùa'],['S','sờ','ngôi sao'],['T','tờ','quả táo'],['U','u',''],['Ư','ư',''],['V','vờ','con voi'],['X','xờ','xe đạp'],['Y','i dài','']];
 const EASY=['A','B','C','D','E','G','H','I','M','N','O','T'];
-const FIRST=[['A','áo','👕'],['B','bò','🐮'],['B','bóng','⚽'],['C','cá','🐟'],['C','cua','🦀'],['D','dê','🐐'],['D','dưa hấu','🍉'],['Đ','đồng hồ','⏰'],['E','em bé','👶'],['Ê','ếch','🐸'],['G','gà','🐔'],['G','gấu','🐻'],['H','hoa','🌸'],['K','kem','🍦'],['K','kéo','✂️'],['L','lợn','🐷'],['M','mèo','🐱'],['M','mũ','🧢'],['N','nho','🍇'],['N','nấm','🍄'],['O','ong','🐝'],['Ô','ô tô','🚗'],['Ô','ô','☂️'],['Ơ','ớt','🌶️'],['R','rùa','🐢'],['S','sao','⭐'],['T','táo','🍎'],['T','tàu','🚂'],['V','voi','🐘'],['V','vịt','🦆'],['X','xe đạp','🚲'],['X','xoài','🥭']];
+const FIRST=[['A','áo','👕'],['B','bò','🐄'],['B','bóng','⚽'],['C','cá','🐟'],['C','cua','🦀'],['D','dê','🐐'],['D','dưa hấu','🍉'],['Đ','đồng hồ','⏰'],['G','gà','🐓'],['H','hoa','🌸'],['K','kem','🍦'],['K','kéo','✂️'],['L','lợn','🐖'],['M','mèo','🐈'],['M','mũ','🧢'],['N','nho','🍇'],['N','nấm','🍄'],['O','ong','🐝'],['Ô','ô tô','🚗'],['Ô','ô','☂️'],['Ơ','ớt','🌶️'],['R','rùa','🐢'],['S','sao','⭐'],['T','táo','🍎'],['T','tàu','🚂'],['T','trâu','🐃'],['V','voi','🐘'],['V','vịt','🦆'],['X','xe đạp','🚲'],['X','xoài','🥭']];
 const balloon=c=>`<svg viewBox="0 0 100 130"><path d="M50 98v30" stroke="#999" stroke-width="3" fill="none"/><ellipse cx="50" cy="50" rx="38" ry="46" fill="${c}" stroke="rgba(0,0,0,.45)" stroke-width="3"/><path d="M44 96h12l-6 8z" fill="${c}"/><ellipse cx="36" cy="32" rx="8" ry="13" fill="#fff" opacity=".45"/></svg>`;
 const shape=(s,c)=>`<svg viewBox="0 0 100 100"><g fill="${c}" stroke="rgba(0,0,0,.18)" stroke-width="3">${s.d}</g></svg>`;
 const EN={
- base:[['cat','🐱','con mèo'],['dog','🐶','con chó'],['fish','🐟','con cá'],['bird','🐦','con chim'],['apple','🍎','quả táo'],['banana','🍌','quả chuối'],['ball','⚽','quả bóng'],['car','🚗','ô tô'],['sun','☀️','mặt trời'],['moon','🌙','mặt trăng'],['cake','🍰','bánh ngọt'],['book','📖','quyển sách'],['flower','🌸','bông hoa'],['tree','🌳','cái cây'],['house','🏠','ngôi nhà']].map(([w,h,vi])=>({w,h,vi})),
+ base:[['cat','🐈','con mèo'],['dog','🐕','con chó'],['fish','🐟','con cá'],['bird','🐦','con chim'],['apple','🍎','quả táo'],['banana','🍌','quả chuối'],['ball','⚽','quả bóng'],['car','🚗','ô tô'],['sun','☀️','mặt trời'],['moon','🌙','mặt trăng'],['cake','🍰','bánh ngọt'],['book','📖','quyển sách'],['flower','🌸','bông hoa'],['tree','🌳','cái cây'],['house','🏠','ngôi nhà']].map(([w,h,vi])=>({w,h,vi})),
  color:COLORS.slice(0,7).map(c=>({w:c.w,h:balloon(c.c),bal:1,vi:'màu '+c.n})),
- body:[['eye','👁️','con mắt'],['ear','👂','cái tai'],['nose','👃','cái mũi'],['mouth','👄','cái miệng'],['hand','✋','bàn tay'],['foot','🦶','bàn chân']].map(([w,h,vi])=>({w,h,vi})),
+ body:[['eye',kidFace(PART.eye),'đôi mắt'],['ear',kidFace(PART.ear),'cái tai'],['nose',kidFace(PART.nose),'cái mũi'],['mouth',kidFace(PART.mouth),'cái miệng'],['hand',kid({ring:PART.hand,thick:1}),'bàn tay'],['foot',kid({ring:PART.foot,thick:1}),'bàn chân']].map(([w,h,vi])=>({w,h,vi})),
  num:['one','two','three','four','five','six','seven','eight','nine','ten'].map((w,i)=>({w,h:String(i+1),t:1,vi:'số '+NUMW[i+1]}))
 };
 const CATS=[{n:'hoa quả',items:FRUITS},{n:'con vật',items:ANIMALS},{n:'phương tiện',items:VEH},{n:'rau củ',items:VEGS},{n:'nghề nghiệp',items:JOBS}];
@@ -265,7 +319,7 @@ const SAY='<button class="say" aria-label="Nghe lại"><svg viewBox="0 0 24 24">
 
 function quiz({ask,speak,show,opts:list,right,cls}){
  const st=$('#stage');const n=list.length;
- st.innerHTML=`<div class="ask">${SAY}<span></span></div>${show||''}<div class="opts ${cls||''}${n===4?' c4':''}${n>4?' r2':''}" style="--c:${n<=4?n:3}"></div>`;
+ st.innerHTML=`<div class="ask">${SAY}<span></span></div>${show||''}<div class="opts ${cls||''}${n===4?' c4':''}${n===3?' c3':''}${n>4?' r2':''}" style="--c:${n<=4?n:3}"></div>`;
  st.querySelector('.ask span').textContent=ask;
  st.querySelector('.say').onclick=()=>say(speak);
  const box=st.querySelector('.opts');
@@ -281,7 +335,7 @@ const pic=(x,a,wp)=>({html:x.e,ok:x===a,label:x.n,wrong:(wp||'Đây là ')+x.n+'
 function gColor(){const pool=COLORS.slice(0,[4,7,10][L-1]);const a=fresh(pool,x=>x.n);
  quiz({ask:'Bóng màu '+a.n+' đâu?',speak:'Bé chạm vào quả bóng màu '+a.n,opts:opts(pool,a,N(),x=>x.n).map(c=>({html:balloon(c.c),bal:1,ok:c===a,label:c.n,wrong:'Đây là màu '+c.n+'. Bé thử lại nhé'})),right:'Đúng rồi, màu '+a.n})}
 function soundGame(all){const pool=L>1?all:all.filter(x=>!x.x);const snd=pool.filter(x=>x.s);const bySound=L>1&&Math.random()<.5;
- const a=fresh(bySound?snd:pool,x=>x.n);const list=opts(bySound?snd:pool,a,N(),x=>bySound?x.s:x.n);
+ const a=fresh(bySound?snd:pool,x=>x.n);const list=opts(bySound?snd:pool,a,N(),x=>x.s||x.n);
  quiz({ask:bySound?'Cái gì kêu “'+a.s+'”?':cap(a.n)+' đâu?',speak:bySound?'Cái gì kêu '+a.s+'?':a.n+' đâu nhỉ?',
   opts:list.map(x=>({html:x.e,ok:x===a,label:x.n,wrong:'Đây là '+x.n+(x.s?', kêu '+x.s:'')+'. Bé thử lại nhé'})),right:a.n+(a.s?' kêu '+a.s:'')})}
 function gShape(){const pool=SHAPES.slice(0,[4,6,7][L-1]);const a=fresh(pool,x=>x.n);const list=opts(pool,a,N(),x=>x.n);const cols=sample(COLORS.slice(0,7),list.length);
@@ -324,7 +378,7 @@ function gMath(){const sub=L===3&&Math.random()<.5;const max=L===1?5:10;let a,b,
  const show=sub?`<div class="show rows">${Array.from({length:a},(_,i)=>(i>=a-b?`<span class="x"><i>${e}</i></span>`:`<span>${e}</span>`)).join('')}</div>`:`<div class="show col"><span class="grp">${sp.repeat(a)}</span><b class="op">+</b><span class="grp">${sp.repeat(b)}</span></div>`;
  const op=sub?' bớt ':' thêm ';
  quiz({ask:a+(sub?' − ':' + ')+b+' = ?',speak:nw(a)+op+nw(b)+' bằng mấy?',show,opts:near(r,0,10,N()).map(x=>({html:String(x),txt:1,ok:x===r,label:String(x),wrong:'Chưa đúng, bé đếm lại nhé'})),right:nw(a)+op+nw(b)+' bằng '+nw(r)})}
-function gPattern(){const pool=['🍎','🍌','🍇','⭐','🐱','🐶','🔵','🟢','🚗','🌸'];
+function gPattern(){const pool=['🍎','🍌','🍇','⭐','🐈','🐕','🔵','🟢','🚗','🌸'];
  const ty=pick([[[0,1]],[[0,0,1],[0,1,1]],[[0,1,2],[0,0,1,1],[0,1,2]]][L-1]);const k=new Set(ty).size;const items=sample(pool,k);
  const len=Math.min(6,Math.max(5,ty.length*2));const seq=Array.from({length:len},(_,i)=>items[ty[i%ty.length]]);const ans=items[ty[len%ty.length]];
  quiz({ask:'Tiếp theo là gì?',speak:'Bé nhìn kỹ, hình nào đi tiếp theo?',show:`<div class="seq">${seq.map(x=>`<span>${x}</span>`).join('')}<span class="q">?</span></div>`,opts:opts(items.concat(shuffle(pool)),ans,N(),x=>x).map(x=>({html:x,ok:x===ans,label:'',wrong:'Chưa đúng, bé nhìn lại quy luật nhé'})),right:'Đúng rồi! Bé tìm ra quy luật'})}
@@ -335,7 +389,7 @@ function gEnglish(){const gs=[EN.base];if(L>1)gs.push(EN.color,EN.body);if(L>2)g
 
 const GAMES=[
  {id:'mau',age:'mam',t:'Màu sắc',pic:'🎨',bg:'#e5483d',run:gColor},
- {id:'convat',age:'mam',t:'Con vật',pic:'🐮',bg:'#e09a00',run:()=>soundGame(ANIMALS)},
+ {id:'convat',age:'mam',t:'Con vật',pic:'🐄',bg:'#e09a00',run:()=>soundGame(ANIMALS)},
  {id:'hinh',age:'mam',t:'Hình khối',pic:'🔷',bg:'#2f8fd8',run:gShape},
  {id:'dem5',age:'mam',t:'Đếm số',pic:'🖐️',bg:'#3d9a47',run:gCount},
  {id:'hoaqua',age:'mam',t:'Hoa quả',pic:'🍓',bg:'#d9437a',run:()=>nameGame(FRUITS,a=>cap(a.n)+' đâu?')},
@@ -351,7 +405,7 @@ const GAMES=[
  {id:'cong',age:'choi',t:'Cộng trừ',pic:'➕',bg:'#e2711d',run:gMath},
  {id:'quyluat',age:'choi',t:'Tìm quy luật',pic:'🧩',bg:'#8e3aa8',run:gPattern},
  {id:'khacnhom',age:'choi',t:'Khác nhóm',pic:'🤔',bg:'#16897d',run:gOdd},
- {id:'nghe',age:'choi',t:'Nghề nghiệp',pic:'🧑‍🚒',bg:'#3a63c9',run:()=>nameGame(JOBS,a=>cap(a.n)+' đâu?')},
+ {id:'nghe',age:'choi',t:'Nghề nghiệp',pic:'🚒',bg:'#3a63c9',run:()=>nameGame(JOBS,a=>cap(a.n)+' đâu?')},
  {id:'camxuc',age:'choi',t:'Cảm xúc',pic:'😄',bg:'#d9437a',run:()=>nameGame(FEEL,a=>'Bạn nào đang '+a.n+'?','Bạn này đang ')},
  {id:'thucvat',age:'choi',t:'Hoa quả, rau củ',pic:'🍉',bg:'#c2185b',run:()=>nameGame(pick([FRUITS,VEGS]),a=>cap(a.n)+' đâu?')},
  {id:'xelon',age:'choi',t:'Xe cộ, con vật',pic:'🚂',bg:'#5d6b7c',run:()=>soundGame(pick([VEH,ANIMALS]))},
