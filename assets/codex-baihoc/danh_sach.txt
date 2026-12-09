@@ -1,4 +1,4 @@
-# 78 xong, 124 chua ve (tong 202)
+# 126 xong, 76 chua ve (tong 202)
 xong	nguoi-nghe/cong_an.png	chú công an giao thông
 xong	nguoi-nghe/bo_doi.png	chú bộ đội
 xong	nguoi-nghe/bac_si.png	bác sĩ
@@ -77,54 +77,54 @@ xong	con-vat/oc_sen.png	con ốc sên
 xong	con-vat/kien.png	con kiến
 xong	con-vat/sau.png	con sâu
 xong	con-vat/giun.png	con giun
-chua_ve	do-an/tao.png	quả táo
-chua_ve	do-an/chuoi.png	quả chuối
-chua_ve	do-an/cam.png	quả cam
-chua_ve	do-an/nho.png	chùm nho
-chua_ve	do-an/dua_hau.png	quả dưa hấu
-chua_ve	do-an/dau_tay.png	quả dâu tây
-chua_ve	do-an/dua.png	quả dứa
-chua_ve	do-an/xoai.png	quả xoài
-chua_ve	do-an/le.png	quả lê
-chua_ve	do-an/qua_bo.png	quả bơ
-chua_ve	do-an/kiwi.png	quả kiwi
-chua_ve	do-an/ca_rot.png	củ cà rốt
-chua_ve	do-an/bap_ngo.png	bắp ngô
-chua_ve	do-an/ca_chua.png	quả cà chua
-chua_ve	do-an/dua_chuot.png	quả dưa chuột
-chua_ve	do-an/khoai_tay.png	củ khoai tây
-chua_ve	do-an/sup_lo.png	cây súp lơ xanh
-chua_ve	do-an/ca_tim.png	quả cà tím
-chua_ve	do-an/ot.png	quả ớt
-chua_ve	do-an/nam.png	cây nấm
-chua_ve	do-an/rau_cai.png	cây rau cải
-chua_ve	do-an/khoai_lang.png	củ khoai lang
-chua_ve	do-an/xuong.png	khúc xương
-chua_ve	do-an/co.png	cỏ
-chua_ve	do-an/thit.png	miếng thịt
-chua_ve	do-an/hat_de.png	hạt dẻ
-chua_ve	do-an/com.png	bát cơm
-chua_ve	do-an/noi_canh.png	nồi canh
-chua_ve	do-an/kem.png	que kem
-chua_ve	do-an/keo.png	cái kẹo
-chua_ve	do-an/banh_quy.png	cái bánh quy
-chua_ve	do-an/trung.png	quả trứng
-chua_ve	do-an/coc_sua.png	cốc sữa
-chua_ve	do-an/coc_nuoc.png	cốc nước lạ
-chua_ve	xe-co/o_to.png	ô tô
-chua_ve	xe-co/xe_buyt.png	xe buýt
-chua_ve	xe-co/xe_dap.png	xe đạp
-chua_ve	xe-co/xe_may.png	xe máy
-chua_ve	xe-co/tau_hoa.png	tàu hoả
-chua_ve	xe-co/may_bay.png	máy bay
-chua_ve	xe-co/truc_thang.png	trực thăng
-chua_ve	xe-co/thuyen_buom.png	thuyền buồm
-chua_ve	xe-co/xe_cuu_hoa.png	xe cứu hoả
-chua_ve	xe-co/xe_cuu_thuong.png	xe cứu thương
-chua_ve	xe-co/may_cay.png	máy cày
-chua_ve	xe-co/tau_thuy.png	tàu thuỷ
-chua_ve	xe-co/ca_no.png	ca nô
-chua_ve	xe-co/xe_cong_an.png	xe công an
+xong	do-an/tao.png	quả táo
+xong	do-an/chuoi.png	quả chuối
+xong	do-an/cam.png	quả cam
+xong	do-an/nho.png	chùm nho
+xong	do-an/dua_hau.png	quả dưa hấu
+xong	do-an/dau_tay.png	quả dâu tây
+xong	do-an/dua.png	quả dứa
+xong	do-an/xoai.png	quả xoài
+xong	do-an/le.png	quả lê
+xong	do-an/qua_bo.png	quả bơ
+xong	do-an/kiwi.png	quả kiwi
+xong	do-an/ca_rot.png	củ cà rốt
+xong	do-an/bap_ngo.png	bắp ngô
+xong	do-an/ca_chua.png	quả cà chua
+xong	do-an/dua_chuot.png	quả dưa chuột
+xong	do-an/khoai_tay.png	củ khoai tây
+xong	do-an/sup_lo.png	cây súp lơ xanh
+xong	do-an/ca_tim.png	quả cà tím
+xong	do-an/ot.png	quả ớt
+xong	do-an/nam.png	cây nấm
+xong	do-an/rau_cai.png	cây rau cải
+xong	do-an/khoai_lang.png	củ khoai lang
+xong	do-an/xuong.png	khúc xương
+xong	do-an/co.png	cỏ
+xong	do-an/thit.png	miếng thịt
+xong	do-an/hat_de.png	hạt dẻ
+xong	do-an/com.png	bát cơm
+xong	do-an/noi_canh.png	nồi canh
+xong	do-an/kem.png	que kem
+xong	do-an/keo.png	cái kẹo
+xong	do-an/banh_quy.png	cái bánh quy
+xong	do-an/trung.png	quả trứng
+xong	do-an/coc_sua.png	cốc sữa
+xong	do-an/coc_nuoc.png	cốc nước lạ
+xong	xe-co/o_to.png	ô tô
+xong	xe-co/xe_buyt.png	xe buýt
+xong	xe-co/xe_dap.png	xe đạp
+xong	xe-co/xe_may.png	xe máy
+xong	xe-co/tau_hoa.png	tàu hoả
+xong	xe-co/may_bay.png	máy bay
+xong	xe-co/truc_thang.png	trực thăng
+xong	xe-co/thuyen_buom.png	thuyền buồm
+xong	xe-co/xe_cuu_hoa.png	xe cứu hoả
+xong	xe-co/xe_cuu_thuong.png	xe cứu thương
+xong	xe-co/may_cay.png	máy cày
+xong	xe-co/tau_thuy.png	tàu thuỷ
+xong	xe-co/ca_no.png	ca nô
+xong	xe-co/xe_cong_an.png	xe công an
 chua_ve	do-dung/ban_chai.png	bàn chải đánh răng
 chua_ve	do-dung/thia.png	cái thìa
 chua_ve	do-dung/bat.png	cái bát
