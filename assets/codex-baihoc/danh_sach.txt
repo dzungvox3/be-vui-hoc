@@ -1,4 +1,4 @@
-# 197 xong, 5 chua ve (tong 202)
+# 202 xong, 0 chua ve (tong 202)
 xong	nguoi-nghe/cong_an.png	chú công an giao thông
 xong	nguoi-nghe/bo_doi.png	chú bộ đội
 xong	nguoi-nghe/bac_si.png	bác sĩ
@@ -196,8 +196,8 @@ xong	thien-nhien/may_den.png	mây đen
 xong	thien-nhien/mua.png	trời mưa
 xong	thien-nhien/cau_vong.png	cầu vồng
 xong	thien-nhien/sao.png	ngôi sao
-chua_ve	thien-nhien/hoa.png	bông hoa
-chua_ve	thien-nhien/hoa_dao.png	bông hoa (mật hoa)
-chua_ve	thien-nhien/cay.png	cây to
-chua_ve	thien-nhien/mam.png	mầm non
-chua_ve	thien-nhien/chau_cay.png	cây nhỏ
+xong	thien-nhien/hoa.png	bông hoa
+xong	thien-nhien/hoa_dao.png	bông hoa (mật hoa)
+xong	thien-nhien/cay.png	cây to
+xong	thien-nhien/mam.png	mầm non
+xong	thien-nhien/chau_cay.png	cây nhỏ
