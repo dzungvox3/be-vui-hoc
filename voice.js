@@ -10,8 +10,9 @@ const lv=()=>{if(!syn)return;const vs=syn.getVoices();viV=vs.find(v=>/^vi/i.test
 if(syn){lv();syn.onvoiceschanged=lv}
 const au=new Audio();au.preload='auto';au.setAttribute('playsinline','');
 let seq=0;const blobs=new Map(),miss=new Set();
-function get(k){if(blobs.has(k))return Promise.resolve(blobs.get(k));if(miss.has(k))return Promise.resolve(null);
- return fetch(base+'giong/'+k+'.mp3').then(r=>r.ok?r.blob():null).then(b=>{if(!b||!b.size){miss.add(k);return null}const u=URL.createObjectURL(b);blobs.set(k,u);return u}).catch(()=>null)}
+const pend=new Map();
+function get(k){if(blobs.has(k))return Promise.resolve(blobs.get(k));if(miss.has(k))return Promise.resolve(null);if(pend.has(k))return pend.get(k);
+ const p=fetch(base+'giong/'+k+'.mp3').then(r=>r.ok?r.blob():null).then(b=>{if(!b||!b.size){miss.add(k);return null}const u=URL.createObjectURL(b);blobs.set(k,u);return u}).catch(()=>null).finally(()=>pend.delete(k));pend.set(k,p);return p}
 function tts(t,l,o){return new Promise(r=>{if(!syn)return r();try{const u=new SpeechSynthesisUtterance(t);u.lang=l==='en'?'en-US':'vi-VN';const v=l==='en'?enV:viV;if(v)u.voice=v;u.rate=l==='en'?.8:((o&&o.rate)||.9);u.pitch=(o&&o.pitch)||1.15;
  let d=false;const f=()=>{if(!d){d=true;r()}};u.onend=f;u.onerror=f;setTimeout(f,Math.max(1800,t.length*110));syn.speak(u)}catch(e){r()}})}
 function one(t,l,my,o){return get(key(t,l)).then(u=>{if(my!==seq)return;if(!u)return tts(t,l,o);
