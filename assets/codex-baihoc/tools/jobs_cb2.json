@@ -1,0 +1,431 @@
+[
+{
+"dir": "codex-baihoc/be-cam-xuc",
+"f": "be_buon.png",
+"kind": "item",
+"vi": "bé buồn",
+"d": "cùng bé trai đó, mặt buồn, rơm rớm nước mắt, tay dụi mắt, toàn thân",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-cam-xuc",
+"f": "be_gian.png",
+"kind": "item",
+"vi": "bé tức giận",
+"d": "cùng bé trai đó, mặt tức giận, hai tay nắm chặt, toàn thân",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-cam-xuc",
+"f": "be_so.png",
+"kind": "item",
+"vi": "bé sợ hãi",
+"d": "cùng bé trai đó, mặt sợ hãi, hai tay ôm má, toàn thân",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-cam-xuc",
+"f": "be_buon_ngu.png",
+"kind": "item",
+"vi": "bé buồn ngủ",
+"d": "cùng bé trai đó mặc đồ ngủ, ngáp, ôm gấu bông, toàn thân",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-cam-xuc",
+"f": "be_om.png",
+"kind": "item",
+"vi": "bé bị ốm",
+"d": "cùng bé trai đó quấn chăn, má đỏ, khăn trên trán, mặt mệt, toàn thân",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_mat.png",
+"kind": "item",
+"vi": "đôi mắt",
+"d": "cùng bé trai đó, toàn thân, hai tay chỉ vào đôi mắt, có vòng tròn vàng phát sáng quanh đôi mắt",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_tai.png",
+"kind": "item",
+"vi": "cái tai",
+"d": "cùng bé trai đó, toàn thân, tay chỉ vào tai, vòng tròn vàng phát sáng quanh cái tai",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_mui.png",
+"kind": "item",
+"vi": "cái mũi",
+"d": "cùng bé trai đó, toàn thân, tay chỉ vào mũi, vòng tròn vàng phát sáng quanh mũi",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_mieng.png",
+"kind": "item",
+"vi": "cái miệng",
+"d": "cùng bé trai đó, toàn thân, tay chỉ vào miệng đang cười, vòng tròn vàng phát sáng quanh miệng",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_toc.png",
+"kind": "item",
+"vi": "mái tóc",
+"d": "cùng bé trai đó, toàn thân, tay chải tóc bằng lược, vòng tròn vàng phát sáng quanh mái tóc",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_tay.png",
+"kind": "item",
+"vi": "bàn tay",
+"d": "cùng bé trai đó, toàn thân, giơ một bàn tay xoè ra, vòng tròn vàng phát sáng quanh bàn tay",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_chan.png",
+"kind": "item",
+"vi": "bàn chân",
+"d": "cùng bé trai đó, toàn thân, chân trần, giơ một bàn chân, vòng tròn vàng phát sáng quanh bàn chân",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/be-co-the",
+"f": "bp_bung.png",
+"kind": "item",
+"vi": "cái bụng",
+"d": "cùng bé trai đó, toàn thân, hai tay xoa bụng tròn no, vòng tròn vàng phát sáng quanh cái bụng",
+"ref": "codex-baihoc/be-cam-xuc/be_vui.png",
+"refnote": "this is our boy character, a 4-year-old Vietnamese boy (black hair, yellow t-shirt, blue shorts, red sandals)."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_vang.png",
+"kind": "item",
+"vi": "bóng bay màu vàng",
+"d": "một quả bóng bay màu vàng có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_xanh_duong.png",
+"kind": "item",
+"vi": "bóng bay màu xanh dương",
+"d": "một quả bóng bay màu xanh dương có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_xanh_la.png",
+"kind": "item",
+"vi": "bóng bay màu xanh lá cây",
+"d": "một quả bóng bay màu xanh lá cây có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_cam.png",
+"kind": "item",
+"vi": "bóng bay màu cam",
+"d": "một quả bóng bay màu cam có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_tim.png",
+"kind": "item",
+"vi": "bóng bay màu tím",
+"d": "một quả bóng bay màu tím có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_hong.png",
+"kind": "item",
+"vi": "bóng bay màu hồng",
+"d": "một quả bóng bay màu hồng có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_nau.png",
+"kind": "item",
+"vi": "bóng bay màu nâu",
+"d": "một quả bóng bay màu nâu có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_den.png",
+"kind": "item",
+"vi": "bóng bay màu đen",
+"d": "một quả bóng bay màu đen có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_trang.png",
+"kind": "item",
+"vi": "bóng bay màu trắng",
+"d": "một quả bóng bay màu trắng có dây",
+"ref": "codex-baihoc/bong-bay-mau/bb_do.png",
+"refnote": "this is our balloon. Draw EXACTLY the same balloon shape, size, string and lighting; only the color changes."
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "meo.png",
+"kind": "item",
+"vi": "con mèo",
+"d": "mèo mướp Việt Nam"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "cho.png",
+"kind": "item",
+"vi": "con chó",
+"d": "chó ta lông vàng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ga_trong.png",
+"kind": "item",
+"vi": "con gà trống",
+"d": "gà trống ta lông đỏ cam đuôi đen"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "vit.png",
+"kind": "item",
+"vi": "con vịt",
+"d": "vịt trắng mỏ vàng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "bo.png",
+"kind": "item",
+"vi": "con bò",
+"d": "bò vàng Việt Nam"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "lon.png",
+"kind": "item",
+"vi": "con lợn",
+"d": "lợn hồng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "de.png",
+"kind": "item",
+"vi": "con dê",
+"d": "dê có râu, sừng nhỏ"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "trau.png",
+"kind": "item",
+"vi": "con trâu",
+"d": "trâu đen Việt Nam sừng cong"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ngua.png",
+"kind": "item",
+"vi": "con ngựa",
+"d": "ngựa nâu"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "cuu.png",
+"kind": "item",
+"vi": "con cừu",
+"d": "cừu lông trắng xoăn"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "tho.png",
+"kind": "item",
+"vi": "con thỏ",
+"d": "thỏ trắng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "voi.png",
+"kind": "item",
+"vi": "con voi",
+"d": "voi xám"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "khi.png",
+"kind": "item",
+"vi": "con khỉ",
+"d": "khỉ nâu"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ho.png",
+"kind": "item",
+"vi": "con hổ",
+"d": "hổ vằn"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "soc.png",
+"kind": "item",
+"vi": "con sóc",
+"d": "sóc nâu đuôi xù"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "chuot.png",
+"kind": "item",
+"vi": "con chuột",
+"d": "chuột xám nhỏ"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ca.png",
+"kind": "item",
+"vi": "con cá",
+"d": "cá chép đỏ"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "rua.png",
+"kind": "item",
+"vi": "con rùa",
+"d": "rùa xanh"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "cua.png",
+"kind": "item",
+"vi": "con cua",
+"d": "cua đồng/cua biển đỏ"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "tom.png",
+"kind": "item",
+"vi": "con tôm",
+"d": "tôm hồng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "bach_tuoc.png",
+"kind": "item",
+"vi": "con bạch tuộc",
+"d": "bạch tuộc tím"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ca_heo.png",
+"kind": "item",
+"vi": "con cá heo",
+"d": "cá heo xám xanh"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ca_voi.png",
+"kind": "item",
+"vi": "con cá voi",
+"d": "cá voi xanh"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ca_sau.png",
+"kind": "item",
+"vi": "con cá sấu",
+"d": "cá sấu xanh"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "chim.png",
+"kind": "item",
+"vi": "con chim",
+"d": "chim sẻ"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ong.png",
+"kind": "item",
+"vi": "con ong",
+"d": "ong mật"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "buom.png",
+"kind": "item",
+"vi": "con bướm",
+"d": "bướm cánh xanh vàng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ga_con.png",
+"kind": "item",
+"vi": "con gà con",
+"d": "gà con lông vàng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "ga_no.png",
+"kind": "item",
+"vi": "gà con nở",
+"d": "gà con vừa nở chui ra từ vỏ trứng"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "oc_sen.png",
+"kind": "item",
+"vi": "con ốc sên",
+"d": "ốc sên"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "kien.png",
+"kind": "item",
+"vi": "con kiến",
+"d": "kiến đen"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "sau.png",
+"kind": "item",
+"vi": "con sâu",
+"d": "sâu xanh"
+},
+{
+"dir": "codex-baihoc/con-vat",
+"f": "giun.png",
+"kind": "item",
+"vi": "con giun",
+"d": "giun đất hồng"
+}
+]

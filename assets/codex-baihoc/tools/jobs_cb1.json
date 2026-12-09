@@ -1,0 +1,163 @@
+[
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "cong_an.png",
+"kind": "item",
+"vi": "chú công an giao thông",
+"d": "nam cảnh sát giao thông Việt Nam, áo sơ mi vàng nhạt, quần xanh rêu, mũ kê-pi trắng, tay cầm gậy chỉ huy sọc đỏ trắng giơ lên, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "bo_doi.png",
+"kind": "item",
+"vi": "chú bộ đội",
+"d": "nam bộ đội Việt Nam, quân phục xanh lá, mũ cối xanh, đeo ba lô, đứng nghiêm chào, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "bac_si.png",
+"kind": "item",
+"vi": "bác sĩ",
+"d": "bác sĩ Việt Nam, áo blouse trắng, đeo ống nghe, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "y_ta.png",
+"kind": "item",
+"vi": "cô y tá",
+"d": "nữ y tá Việt Nam, đồng phục hồng nhạt, mũ y tá, tay cầm ống tiêm nhỏ, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "nha_si.png",
+"kind": "item",
+"vi": "cô nha sĩ",
+"d": "nữ nha sĩ Việt Nam, áo xanh ngọc, khẩu trang kéo xuống cằm, tay cầm mô hình chiếc răng, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "dau_bep.png",
+"kind": "item",
+"vi": "chú đầu bếp",
+"d": "đầu bếp Việt Nam, áo trắng, mũ đầu bếp cao, tay cầm chảo, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "cuu_hoa.png",
+"kind": "item",
+"vi": "chú lính cứu hoả",
+"d": "lính cứu hoả Việt Nam, đồng phục chống cháy màu vàng nâu có sọc phản quang, mũ chữa cháy, cầm vòi nước, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "nong_dan.png",
+"kind": "item",
+"vi": "bác nông dân",
+"d": "nông dân Việt Nam, áo nâu, quần xắn ống, đội nón lá, chân đất, ôm bó lúa vàng, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "co_giao.png",
+"kind": "item",
+"vi": "cô giáo",
+"d": "cô giáo mầm non Việt Nam mặc áo dài xanh, ôm quyển sách, mỉm cười, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "cong_nhan.png",
+"kind": "item",
+"vi": "chú công nhân",
+"d": "công nhân xây dựng Việt Nam, mũ bảo hộ vàng, áo phản quang cam, cầm bay xây và viên gạch, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "ky_su.png",
+"kind": "item",
+"vi": "chú kỹ sư",
+"d": "kỹ sư xây dựng Việt Nam, mũ bảo hộ trắng, áo sơ mi xanh nhạt, cầm cuộn bản vẽ, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "tho_may.png",
+"kind": "item",
+"vi": "cô thợ may",
+"d": "cô thợ may Việt Nam, đeo thước dây quanh cổ, cầm kéo và tấm vải, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "tho_cat_toc.png",
+"kind": "item",
+"vi": "chú thợ cắt tóc",
+"d": "thợ cắt tóc Việt Nam, áo đen, cầm kéo và lược, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "ngu_dan.png",
+"kind": "item",
+"vi": "bác ngư dân",
+"d": "ngư dân Việt Nam, đội nón lá, áo xanh, quần xắn, cầm cần câu có con cá, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "tho_moc.png",
+"kind": "item",
+"vi": "chú thợ mộc",
+"d": "thợ mộc Việt Nam, đeo tạp dề da nâu, cầm búa, bên cạnh cái ghế gỗ, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "hoa_si.png",
+"kind": "item",
+"vi": "chú hoạ sĩ",
+"d": "hoạ sĩ, đội mũ nồi, cầm bảng màu và cọ vẽ, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "ca_si.png",
+"kind": "item",
+"vi": "cô ca sĩ",
+"d": "nữ ca sĩ Việt Nam mặc áo dài hồng, cầm micro, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "lao_cong.png",
+"kind": "item",
+"vi": "cô lao công",
+"d": "cô lao công Việt Nam, áo cam phản quang, đội nón lá, cầm chổi tre cán dài, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "ban_hang.png",
+"kind": "item",
+"vi": "cô bán hàng",
+"d": "cô bán hàng ở chợ Việt Nam, đội nón lá, ôm rổ đầy rau quả, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "tho_dien.png",
+"kind": "item",
+"vi": "chú thợ điện",
+"d": "thợ điện Việt Nam, đồng phục xanh dương, mũ bảo hộ, cầm tua vít và cuộn dây điện, toàn thân"
+},
+{
+"dir": "codex-baihoc/nguoi-nghe",
+"f": "tai_xe.png",
+"kind": "item",
+"vi": "bác tài xế",
+"d": "tài xế xe buýt Việt Nam, áo xanh ngọc, mũ lưỡi trai, cầm vô lăng, toàn thân"
+},
+{
+"dir": "codex-baihoc/be-cam-xuc",
+"f": "be_vui.png",
+"kind": "item",
+"vi": "bé vui",
+"d": "một bé trai Việt Nam 4 tuổi (tóc đen, áo phông vàng, quần short xanh dương, dép đỏ) cười tươi, hai tay giơ lên, toàn thân"
+},
+{
+"dir": "codex-baihoc/bong-bay-mau",
+"f": "bb_do.png",
+"kind": "item",
+"vi": "bóng bay màu đỏ",
+"d": "một quả bóng bay màu đỏ có dây"
+}
+]

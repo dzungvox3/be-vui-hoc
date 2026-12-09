@@ -1,0 +1,177 @@
+[
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "benh_vien.png",
+"kind": "item",
+"vi": "bệnh viện",
+"d": "toà nhà bệnh viện nhỏ có chữ thập đỏ (không chữ)"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "rang.png",
+"kind": "item",
+"vi": "phòng khám răng",
+"d": "chiếc răng trắng sạch"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "ban_an.png",
+"kind": "item",
+"vi": "nhà hàng",
+"d": "bàn ăn bày đĩa thức ăn"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "canh_dong.png",
+"kind": "item",
+"vi": "cánh đồng lúa",
+"d": "bó lúa chín vàng trên ruộng"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "truong_hoc.png",
+"kind": "item",
+"vi": "trường học",
+"d": "trường mầm non Việt Nam mái ngói đỏ, tường vàng"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "cong_truong.png",
+"kind": "item",
+"vi": "công trường",
+"d": "công trường có cần cẩu và toà nhà đang xây"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "ngoi_nha.png",
+"kind": "item",
+"vi": "ngôi nhà",
+"d": "ngôi nhà Việt Nam mái ngói đỏ"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "bien.png",
+"kind": "item",
+"vi": "biển",
+"d": "sóng biển xanh"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "duong_pho.png",
+"kind": "item",
+"vi": "đường phố",
+"d": "đoạn đường phố có vạch kẻ"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "den_giao_thong.png",
+"kind": "item",
+"vi": "đèn giao thông",
+"d": "cột đèn giao thông"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "bien_bao.png",
+"kind": "item",
+"vi": "qua đường",
+"d": "biển báo trẻ em qua đường (không chữ)"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "be_boi.png",
+"kind": "item",
+"vi": "bể bơi",
+"d": "bể bơi xanh có thang"
+},
+{
+"dir": "codex-baihoc/noi-chon",
+"f": "bep_lua.png",
+"kind": "item",
+"vi": "bếp lửa",
+"d": "bếp gas đang cháy lửa"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "binh_minh.png",
+"kind": "item",
+"vi": "buổi sáng",
+"d": "mặt trời mọc trên cánh đồng"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "mat_troi.png",
+"kind": "item",
+"vi": "buổi trưa",
+"d": "ông mặt trời rực rỡ"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "trang.png",
+"kind": "item",
+"vi": "buổi tối",
+"d": "trăng lưỡi liềm và sao trên trời đêm"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "may_den.png",
+"kind": "item",
+"vi": "mây đen",
+"d": "đám mây xám"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "mua.png",
+"kind": "item",
+"vi": "trời mưa",
+"d": "đám mây đang mưa"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "cau_vong.png",
+"kind": "item",
+"vi": "cầu vồng",
+"d": "cầu vồng và mây trắng"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "sao.png",
+"kind": "item",
+"vi": "ngôi sao",
+"d": "ngôi sao vàng"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "hoa.png",
+"kind": "item",
+"vi": "bông hoa",
+"d": "hoa hướng dương"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "hoa_dao.png",
+"kind": "item",
+"vi": "bông hoa (mật hoa)",
+"d": "bông hoa hồng phấn"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "cay.png",
+"kind": "item",
+"vi": "cây to",
+"d": "cây xanh to"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "mam.png",
+"kind": "item",
+"vi": "mầm non",
+"d": "mầm cây nhỏ trên đất"
+},
+{
+"dir": "codex-baihoc/thien-nhien",
+"f": "chau_cay.png",
+"kind": "item",
+"vi": "cây nhỏ",
+"d": "cây nhỏ trong chậu"
+}
+]

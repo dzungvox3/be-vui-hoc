@@ -1,0 +1,338 @@
+[
+{
+"dir": "codex-baihoc/do-an",
+"f": "tao.png",
+"kind": "item",
+"vi": "quả táo",
+"d": "táo đỏ"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "chuoi.png",
+"kind": "item",
+"vi": "quả chuối",
+"d": "nải chuối vàng"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "cam.png",
+"kind": "item",
+"vi": "quả cam",
+"d": "quả cam"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "nho.png",
+"kind": "item",
+"vi": "chùm nho",
+"d": "chùm nho tím"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "dua_hau.png",
+"kind": "item",
+"vi": "quả dưa hấu",
+"d": "miếng dưa hấu đỏ có vỏ xanh"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "dau_tay.png",
+"kind": "item",
+"vi": "quả dâu tây",
+"d": "dâu tây"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "dua.png",
+"kind": "item",
+"vi": "quả dứa",
+"d": "quả dứa"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "xoai.png",
+"kind": "item",
+"vi": "quả xoài",
+"d": "xoài chín vàng"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "le.png",
+"kind": "item",
+"vi": "quả lê",
+"d": "lê xanh vàng"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "qua_bo.png",
+"kind": "item",
+"vi": "quả bơ",
+"d": "quả bơ bổ đôi"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "kiwi.png",
+"kind": "item",
+"vi": "quả kiwi",
+"d": "kiwi bổ đôi"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "ca_rot.png",
+"kind": "item",
+"vi": "củ cà rốt",
+"d": "cà rốt có lá"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "bap_ngo.png",
+"kind": "item",
+"vi": "bắp ngô",
+"d": "bắp ngô vàng có lá"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "ca_chua.png",
+"kind": "item",
+"vi": "quả cà chua",
+"d": "cà chua đỏ"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "dua_chuot.png",
+"kind": "item",
+"vi": "quả dưa chuột",
+"d": "dưa chuột xanh"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "khoai_tay.png",
+"kind": "item",
+"vi": "củ khoai tây",
+"d": "khoai tây"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "sup_lo.png",
+"kind": "item",
+"vi": "cây súp lơ xanh",
+"d": "bông súp lơ xanh"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "ca_tim.png",
+"kind": "item",
+"vi": "quả cà tím",
+"d": "cà tím"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "ot.png",
+"kind": "item",
+"vi": "quả ớt",
+"d": "ớt đỏ"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "nam.png",
+"kind": "item",
+"vi": "cây nấm",
+"d": "nấm rơm/nấm mũ nâu ăn được (không phải nấm độc đỏ chấm trắng)"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "rau_cai.png",
+"kind": "item",
+"vi": "cây rau cải",
+"d": "cây cải xanh"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "khoai_lang.png",
+"kind": "item",
+"vi": "củ khoai lang",
+"d": "khoai lang vỏ tím"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "xuong.png",
+"kind": "item",
+"vi": "khúc xương",
+"d": "khúc xương cho chó"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "co.png",
+"kind": "item",
+"vi": "cỏ",
+"d": "bó cỏ xanh tươi"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "thit.png",
+"kind": "item",
+"vi": "miếng thịt",
+"d": "miếng thịt đùi"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "hat_de.png",
+"kind": "item",
+"vi": "hạt dẻ",
+"d": "vài hạt dẻ nâu"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "com.png",
+"kind": "item",
+"vi": "bát cơm",
+"d": "bát cơm trắng"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "noi_canh.png",
+"kind": "item",
+"vi": "nồi canh",
+"d": "nồi canh rau nóng"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "kem.png",
+"kind": "item",
+"vi": "que kem",
+"d": "kem ốc quế"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "keo.png",
+"kind": "item",
+"vi": "cái kẹo",
+"d": "cái kẹo bọc giấy màu"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "banh_quy.png",
+"kind": "item",
+"vi": "cái bánh quy",
+"d": "bánh quy tròn"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "trung.png",
+"kind": "item",
+"vi": "quả trứng",
+"d": "quả trứng gà"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "coc_sua.png",
+"kind": "item",
+"vi": "cốc sữa",
+"d": "cốc sữa trắng"
+},
+{
+"dir": "codex-baihoc/do-an",
+"f": "coc_nuoc.png",
+"kind": "item",
+"vi": "cốc nước lạ",
+"d": "cốc nhựa có ống hút, nước màu lạ"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "o_to.png",
+"kind": "item",
+"vi": "ô tô",
+"d": "ô tô con màu đỏ"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "xe_buyt.png",
+"kind": "item",
+"vi": "xe buýt",
+"d": "xe buýt Việt Nam màu xanh lá/vàng"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "xe_dap.png",
+"kind": "item",
+"vi": "xe đạp",
+"d": "xe đạp"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "xe_may.png",
+"kind": "item",
+"vi": "xe máy",
+"d": "xe máy tay ga kiểu Việt Nam"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "tau_hoa.png",
+"kind": "item",
+"vi": "tàu hoả",
+"d": "đầu máy tàu hoả"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "may_bay.png",
+"kind": "item",
+"vi": "máy bay",
+"d": "máy bay chở khách"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "truc_thang.png",
+"kind": "item",
+"vi": "trực thăng",
+"d": "trực thăng"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "thuyen_buom.png",
+"kind": "item",
+"vi": "thuyền buồm",
+"d": "thuyền buồm"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "xe_cuu_hoa.png",
+"kind": "item",
+"vi": "xe cứu hoả",
+"d": "xe cứu hoả màu đỏ có thang (không chữ)"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "xe_cuu_thuong.png",
+"kind": "item",
+"vi": "xe cứu thương",
+"d": "xe cứu thương màu trắng có chữ thập đỏ (không chữ)"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "may_cay.png",
+"kind": "item",
+"vi": "máy cày",
+"d": "máy cày"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "tau_thuy.png",
+"kind": "item",
+"vi": "tàu thuỷ",
+"d": "tàu thuỷ lớn"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "ca_no.png",
+"kind": "item",
+"vi": "ca nô",
+"d": "ca nô"
+},
+{
+"dir": "codex-baihoc/xe-co",
+"f": "xe_cong_an.png",
+"kind": "item",
+"vi": "xe công an",
+"d": "xe ô tô công an Việt Nam màu trắng xanh có đèn (không chữ)"
+}
+]

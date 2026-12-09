@@ -1,0 +1,359 @@
+[
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ban_chai.png",
+"kind": "item",
+"vi": "bàn chải đánh răng",
+"d": "bàn chải đánh răng"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "thia.png",
+"kind": "item",
+"vi": "cái thìa",
+"d": "cái thìa"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "bat.png",
+"kind": "item",
+"vi": "cái bát",
+"d": "cái bát sứ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ao.png",
+"kind": "item",
+"vi": "cái áo",
+"d": "áo phông"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "giay.png",
+"kind": "item",
+"vi": "đôi giày",
+"d": "đôi giày thể thao trẻ em"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "mu.png",
+"kind": "item",
+"vi": "cái mũ",
+"d": "mũ lưỡi trai"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ba_lo.png",
+"kind": "item",
+"vi": "cái ba lô",
+"d": "ba lô đi học trẻ em"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "giuong.png",
+"kind": "item",
+"vi": "cái giường",
+"d": "giường ngủ có gối chăn"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "gau_bong.png",
+"kind": "item",
+"vi": "gấu bông",
+"d": "gấu bông"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "o.png",
+"kind": "item",
+"vi": "cái ô",
+"d": "cái ô (dù) đang mở"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "xa_phong.png",
+"kind": "item",
+"vi": "bánh xà phòng",
+"d": "bánh xà phòng có bọt"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ghe.png",
+"kind": "item",
+"vi": "cái ghế",
+"d": "ghế gỗ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ao_am.png",
+"kind": "item",
+"vi": "áo ấm",
+"d": "áo khoác ấm"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "kinh_boi.png",
+"kind": "item",
+"vi": "kính bơi",
+"d": "kính bơi"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "dong_ho.png",
+"kind": "item",
+"vi": "cái đồng hồ",
+"d": "đồng hồ treo tường tròn"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "dong_ho_bao_thuc.png",
+"kind": "item",
+"vi": "đồng hồ báo thức",
+"d": "đồng hồ báo thức"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "dien_thoai.png",
+"kind": "item",
+"vi": "cái điện thoại",
+"d": "điện thoại di động"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "cua_so.png",
+"kind": "item",
+"vi": "cái cửa sổ",
+"d": "cửa sổ gỗ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "bong_da.png",
+"kind": "item",
+"vi": "quả bóng",
+"d": "quả bóng đá"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ti_vi.png",
+"kind": "item",
+"vi": "cái ti vi",
+"d": "ti vi"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "cua_ra_vao.png",
+"kind": "item",
+"vi": "cánh cửa",
+"d": "cánh cửa gỗ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "leu.png",
+"kind": "item",
+"vi": "cái lều",
+"d": "cái lều cắm trại"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "am.png",
+"kind": "item",
+"vi": "cái ấm",
+"d": "ấm trà"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "dan.png",
+"kind": "item",
+"vi": "cây đàn",
+"d": "đàn ghi ta"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "pin.png",
+"kind": "item",
+"vi": "cục pin",
+"d": "cục pin"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "nen.png",
+"kind": "item",
+"vi": "cây nến",
+"d": "cây nến đang cháy"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "sach.png",
+"kind": "item",
+"vi": "quyển sách",
+"d": "chồng sách"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "sach_mo.png",
+"kind": "item",
+"vi": "đọc truyện",
+"d": "quyển truyện tranh mở"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "vay.png",
+"kind": "item",
+"vi": "chiếc váy",
+"d": "chiếc váy"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "keo_cat.png",
+"kind": "item",
+"vi": "cái kéo",
+"d": "cái kéo"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "cuon_chi.png",
+"kind": "item",
+"vi": "cuộn chỉ",
+"d": "cuộn chỉ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "bua.png",
+"kind": "item",
+"vi": "cái búa",
+"d": "cái búa"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "tua_vit.png",
+"kind": "item",
+"vi": "cái tua vít",
+"d": "tua vít"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "choi.png",
+"kind": "item",
+"vi": "cái chổi",
+"d": "chổi tre Việt Nam"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ro.png",
+"kind": "item",
+"vi": "cái rổ",
+"d": "rổ tre"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "chao.png",
+"kind": "item",
+"vi": "cái chảo",
+"d": "chảo rán"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "ong_nghe.png",
+"kind": "item",
+"vi": "ống nghe",
+"d": "ống nghe bác sĩ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "kim_tiem.png",
+"kind": "item",
+"vi": "kim tiêm",
+"d": "ống tiêm"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "binh_cuu_hoa.png",
+"kind": "item",
+"vi": "bình cứu hoả",
+"d": "bình cứu hoả đỏ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "can_cau.png",
+"kind": "item",
+"vi": "cần câu",
+"d": "cần câu cá"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "bang_mau.png",
+"kind": "item",
+"vi": "bảng màu",
+"d": "bảng màu vẽ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "buc_tranh.png",
+"kind": "item",
+"vi": "bức tranh",
+"d": "bức tranh có khung"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "micro.png",
+"kind": "item",
+"vi": "cái micro",
+"d": "micro"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "vien_gach.png",
+"kind": "item",
+"vi": "viên gạch",
+"d": "vài viên gạch đỏ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "thuoc_ke.png",
+"kind": "item",
+"vi": "vẽ thiết kế",
+"d": "thước ê-ke và bản vẽ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "thuoc.png",
+"kind": "item",
+"vi": "viên thuốc",
+"d": "vỉ thuốc"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "dao.png",
+"kind": "item",
+"vi": "con dao",
+"d": "con dao bếp"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "o_dien.png",
+"kind": "item",
+"vi": "ổ điện",
+"d": "ổ cắm điện trên tường"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "thung_rac.png",
+"kind": "item",
+"vi": "thùng rác",
+"d": "thùng rác xanh có nắp"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "bong_bay.png",
+"kind": "item",
+"vi": "quả bóng bay",
+"d": "quả bóng bay đỏ"
+},
+{
+"dir": "codex-baihoc/do-dung",
+"f": "mu_bao_hiem.png",
+"kind": "item",
+"vi": "mũ bảo hiểm",
+"d": "mũ bảo hiểm xe máy trẻ em"
+}
+]
