@@ -34,6 +34,7 @@ button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
 .hero p{margin:4px 0 0;font-size:19px;font-weight:700;text-shadow:0 1px 3px rgba(0,40,90,.6),0 0 10px rgba(0,40,90,.35)}
 .hero svg.scene{position:absolute;inset:auto 0 0 0;width:100%;height:120px}
 .sunb{position:absolute;right:max(5vw,16px);top:14px;width:84px;height:84px}
+.bintrip{grid-column:1/-1;text-decoration:none;color:inherit;background:linear-gradient(135deg,#fff 55%,#ffe7e3)}.bintrip img{width:104px;height:120px;object-fit:contain;flex:none}
 .ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;padding:0 max(5vw,16px);margin-top:-56px;position:relative;max-width:1000px;width:100%;align-self:center}
 .age{display:flex;align-items:center;gap:16px;padding:18px;border-radius:28px;background:var(--card);box-shadow:0 8px 0 var(--sh),0 12px 26px rgba(0,0,0,.12);text-align:left;min-height:150px;transition:transform .12s}
 .age:active{transform:translateY(5px);box-shadow:0 3px 0 var(--sh)}
@@ -195,6 +196,10 @@ button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
     <svg class="scene" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="80" cy="130" rx="190" ry="80" fill="#7fd88f"/><ellipse cx="330" cy="135" rx="200" ry="85" fill="#57c46b"/></svg>
   </div>
   <div class="ages">
+    <a class="age bintrip" style="--sh:#e53935" href="bin/index.html">
+      <img src="bin/img/bin_wave.webp" alt="" width="120" height="120">
+      <div><b>Chuyến đi của Bin</b><span>Đi chợ, về nhà, đến lớp, sở thú, đi biển cùng Nghé Bin</span><br><span class="st">Mới · 5 chuyến đi</span></div>
+    </a>
     <button class="age" style="--sh:#f2a900" data-age="mam">
       <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#fff3c4"/><path d="M60 98V60" stroke="#3a9a4c" stroke-width="7" stroke-linecap="round"/><path d="M60 70C40 70 32 56 34 44c14 0 26 8 26 26z" fill="#57c46b"/><path d="M60 62c0-18 12-28 28-28 0 16-10 28-28 28z" fill="#7fd88f"/><ellipse cx="60" cy="100" rx="30" ry="8" fill="#c98a00" opacity=".35"/></svg>
       <div><b>Mầm non nhỏ</b><span>Bé 2 – 3 tuổi · 10 chủ đề</span><br><span class="st" id="st-mam"></span></div>

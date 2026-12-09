@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#2f9be8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Bé Vui Học – Chuyến đi của Bin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Chuyến đi của Nghé Bin: bản đồ làng, 5 chuyến đi, nhiều cách chơi (tìm trong tranh, kéo thả, ghép bóng, đếm, lật thẻ) */
+:root{--sky:#2f9be8;--sun:#ffc93c;--red:#ff5a4e;--grass:#43a047;--ink:#1d2a3a;--card:#fff;--bg:#fff8e7}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.35 "Baloo 2",system-ui,sans-serif;user-select:none;-webkit-user-select:none;overflow:hidden;touch-action:manipulation}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+.app{height:100dvh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--sky);color:#fff;flex:none}
+header h1{flex:1;margin:0;font-size:22px;font-weight:800;line-height:1.1}
+.steps{display:flex;gap:6px}
+.steps i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.3);display:grid;place-items:center;font-style:normal;font-size:16px;transition:.3s}
+.steps i.on{background:var(--sun);transform:scale(1.15)}
+.steps i.done{background:#fff;color:#2e7d32;font-weight:800}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:8px;min-height:0}
+/* Khung cảnh 4:3 vừa khít phần màn hình còn lại */
+.scene{position:relative;aspect-ratio:4/3;width:min(100%,calc((100dvh - 230px)*4/3));container-type:inline-size;border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.15);background:#bfe6ff}
+.scene>img.bgi{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+img.e{width:1em;height:1em;object-fit:contain;display:inline-block;vertical-align:middle;pointer-events:none;-webkit-user-drag:none;-webkit-touch-callout:none}
+.me{position:absolute;left:3%;bottom:2%;height:62%;pointer-events:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.25))}
+.steps i img.e{width:24px;height:24px}.steps i.on img.e{width:30px;height:30px;margin-top:-6px}
+.it{position:absolute;transform-origin:center;font-size:9.5cqw;line-height:1;width:1.25em;height:1.25em;display:grid;place-items:center;margin:-.62em 0 0 -.62em;transition:transform .25s,opacity .3s;touch-action:none;filter:drop-shadow(0 .06em .04em rgba(0,0,0,.25))}
+.it.sel{outline:.08em solid var(--sun);border-radius:50%;background:rgba(255,201,60,.35)}
+.it.drag{transition:none;z-index:5;filter:drop-shadow(0 .2em .15em rgba(0,0,0,.35))}
+.it.no{animation:shake .4s}
+.it.gone{opacity:0;pointer-events:none}
+.chip{position:absolute;right:2.5cqw;top:2.5cqw;background:#fff;border-radius:999px;padding:.6cqw 2.4cqw;font-size:4.6cqw;font-weight:800;box-shadow:0 3px 0 rgba(0,0,0,.15);display:flex;align-items:center;gap:1cqw}
+.chip .t{font-size:6cqw}
+.basket{position:absolute;bottom:3cqw;width:40cqw;height:30cqw;border-radius:4cqw;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;transition:transform .2s}
+.basket>img.bk{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;object-fit:contain;object-position:bottom;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.25))}
+.basket .lab{position:relative;z-index:2;background:var(--lc,#fff);border-radius:999px;padding:0 2.6cqw;font-size:4.4cqw;font-weight:800;margin-bottom:-1cqw;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.basket .in{position:absolute;left:14%;right:14%;top:30%;display:flex;flex-wrap:wrap;justify-content:center;font-size:6cqw;line-height:1;gap:.3cqw;z-index:1}
+.basket.hot{transform:scale(1.08)}
+.basket.no{animation:shake .4s}
+.big{position:absolute;display:grid;place-items:center;line-height:1;transition:transform .2s}
+.big.no{animation:shake .4s}.big.ok{animation:pop .5s}
+.cards{position:absolute;inset:4cqw;display:grid;grid-template-columns:repeat(3,1fr);gap:3cqw}
+.card{perspective:800px}
+.card .f{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.card.up .f{transform:rotateY(180deg)}
+.card .a,.card .b{position:absolute;inset:0;border-radius:3cqw;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center;box-shadow:0 1cqw 0 rgba(0,0,0,.15)}
+.card .a{background:repeating-linear-gradient(45deg,#2f9be8 0 3cqw,#57b0f0 3cqw 6cqw);color:#fff;font-size:10cqw;font-weight:800}
+.card .b{background:#fff;transform:rotateY(180deg);font-size:13cqw}
+.card.done .b{background:#d9f7df}
+/* Nhân vật dẫn đường */
+.guide{flex:none;display:flex;align-items:flex-end;gap:8px;padding:0 12px 10px;min-height:150px;height:164px;max-width:900px;width:100%;align-self:center}
+.bin{width:124px;height:150px;flex:none;cursor:pointer}
+.bin img{width:100%;height:100%;object-fit:contain;object-position:bottom;display:block;filter:drop-shadow(0 5px 5px rgba(0,0,0,.2))}
+.bin.hop img{animation:hop .6s}
+.bin.sad img{animation:sway .6s}
+.bin[data-m=talk] img{animation:bob .45s ease-in-out infinite alternate}
+.bin .eyes{transform-origin:60px 54px;animation:blink 4s infinite}
+.bin .m{display:none}.bin[data-m=happy] .m.h,.bin[data-m=sad] .m.s,.bin[data-m=talk] .m.t{display:block}
+.bin[data-m=talk] .m.t{animation:talk .28s infinite alternate}
+.bin[data-m=happy] .arms{transform:rotate(0)}
+.bubble{position:relative;flex:1;max-height:150px;overflow:auto;background:#fff;border-radius:22px;padding:12px 16px;font-size:clamp(19px,4.8vw,26px);font-weight:800;line-height:1.25;box-shadow:0 4px 0 rgba(0,0,0,.1);margin-bottom:40px;min-height:64px;display:flex;align-items:center}
+.bubble::before{content:"";position:absolute;left:-14px;bottom:18px;border:10px solid transparent;border-right:16px solid #fff;border-left:0}
+.go{background:var(--grass);color:#fff;font-size:26px;font-weight:800;border-radius:999px;padding:10px 34px;min-height:62px;box-shadow:0 6px 0 #2e7d32;animation:pulse 1.4s infinite}
+.go:active{transform:translateY(4px);box-shadow:0 2px 0 #2e7d32}
+.center{position:absolute;inset:0;display:grid;place-items:center}
+.ov{position:fixed;inset:0;background:rgba(10,30,60,.55);display:none;place-items:center;z-index:20;padding:16px}
+.ov.on{display:grid;overflow:auto}
+@media(max-height:560px){.ov .box{padding:10px 14px;max-width:720px;display:grid;grid-template-columns:1fr 1.2fr;column-gap:16px;align-items:center}.ov .box>*{grid-column:1}.ov .box>.tip{grid-column:2;grid-row:1/4;margin:0}.ov .box>div:last-child{grid-column:2;grid-row:4/6;margin:0!important}.ov #ovBin{display:none}.sticker img{width:70px;height:70px}.stars{font-size:34px}}
+.ov .box{background:#fff;border-radius:30px;padding:18px 20px 22px;text-align:center;max-width:420px;width:100%;animation:pop .5s}
+.ov h2{margin:0;font-size:32px;line-height:1.1}
+.stars{font-size:46px;letter-spacing:4px}.stars .off{opacity:.2;filter:grayscale(1)}
+.sticker{display:inline-block;margin:6px auto;padding:8px;border-radius:20px;background:#fff3c4;border:3px dashed #e0a400}
+.sticker img{width:110px;height:110px;object-fit:contain;display:block}
+.tip{background:#e8f5e9;border-radius:16px;padding:10px 12px;margin-top:10px;font-size:16px;text-align:left;line-height:1.35}
+.tip b{display:block;color:#2e7d32}
+.fx{position:fixed;inset:0;pointer-events:none;z-index:30;overflow:hidden}
+.fx i{position:absolute;width:12px;height:18px;border-radius:3px;top:-30px;animation:fall 1.8s ease-in forwards}
+.fly{position:fixed;z-index:15;pointer-events:none;line-height:1;transition:transform .6s cubic-bezier(.5,-0.3,.6,1),opacity .6s}
+@media (orientation:landscape) and (max-height:560px){.app{display:grid;grid-template-columns:1fr 200px;grid-template-rows:auto 1fr}header{grid-column:1/3}main{grid-column:1;grid-row:2}
+ .guide{grid-column:2;grid-row:2;flex-direction:column-reverse;align-items:center;justify-content:center;padding:6px 8px;min-height:0;height:auto}
+ .bin{width:96px;height:110px}.bubble{margin:0;font-size:17px;padding:8px 12px;min-height:0}.bubble::before{display:none}
+ .scene{width:min(100%,calc((100dvh - 64px)*4/3))}}
+body.port .scene{aspect-ratio:3/4;width:min(100%,calc((100dvh - 230px)*3/4))}
+body.port .it{font-size:15cqw}
+body.port .cards{grid-template-columns:repeat(2,1fr)}
+body.port .card .b{font-size:20cqw}body.port .card .a{font-size:14cqw}
+body.port .basket{width:42cqw;height:34cqw}body.port .basket .in{font-size:8cqw}
+@media(max-width:420px){.bubble{font-size:18px;padding:10px 12px}header h1{font-size:19px;white-space:nowrap}.steps{gap:4px}.steps i{width:25px;height:25px;font-size:14px}}
+@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-22px)}70%{transform:translateY(0)}85%{transform:translateY(-6px)}}
+@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(-6deg)}70%{transform:rotate(6deg)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes talk{from{transform:scaleY(.5)}to{transform:scaleY(1.1)}}
+@keyframes shake{0%,100%{translate:0}25%{translate:-8px}75%{translate:8px}}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+@keyframes wob{0%,100%{rotate:-4deg}50%{rotate:4deg}}
+.wob{animation:wob 2.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ---- Bản đồ chọn chuyến đi ---- */
+.screen{display:none}.screen.on{display:flex}
+#mapS{height:100dvh;flex-direction:column}
+#mapS header .home{background:rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:4px 12px;font-weight:800;font-size:17px;white-space:nowrap}
+.age{display:flex;gap:6px}
+.age button{background:rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:4px 10px;font-weight:800;font-size:15px;white-space:nowrap}
+.age button.on{background:var(--sun);color:#5a3b00}
+.mapmain{flex:1;display:flex;align-items:center;justify-content:center;padding:8px;min-height:0}
+.mapw{position:relative;aspect-ratio:3/2;width:min(100%,calc((100dvh - 70px)*3/2));container-type:inline-size;border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.15)}
+body.mport .mapw{aspect-ratio:2/3;width:min(100%,calc((100dvh - 70px)*2/3))}
+.mapw>img.mapimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.spot{position:absolute;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:0;background:rgba(255,255,255,.94);border-radius:4cqw;padding:.6cqw 1.6cqw 1cqw;box-shadow:0 .6cqw 0 rgba(0,0,0,.18);font-weight:800;font-size:max(14px,2.3cqw);line-height:1.1;white-space:nowrap}
+.binm{position:absolute;width:max(56px,9cqw);height:max(56px,9cqw);object-fit:contain;translate:-50% -112%;pointer-events:none;animation:bob .6s ease-in-out infinite alternate;filter:drop-shadow(0 .4cqw .4cqw rgba(0,0,0,.3))}body.mport .binm{width:15cqw;height:15cqw}
+.spot .s{font-size:max(11px,2.2cqw);letter-spacing:.1em}.spot .s .off{opacity:.25;filter:grayscale(1)}
+.spot.next{animation:pulse 1.4s infinite}
+body.mport .spot{font-size:4cqw;border-radius:6cqw;padding:.8cqw 3cqw 1cqw}body.mport .spot .s{font-size:3.2cqw}
+/* ---- Màn chuyến đi ---- */
+#tripS{height:100dvh;flex-direction:column}
+#tripS .app{height:100%}
+header .back{background:rgba(255,255,255,.25);border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:20px;flex:none}
+.tgt{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;border-radius:4cqw;background:rgba(255,255,255,.55);box-shadow:0 .8cqw 0 rgba(0,0,0,.12);transition:transform .2s,background .2s}
+.tgt .pic{flex:1;display:grid;place-items:center;width:100%;min-height:0}
+.tgt .pic img.e{width:86%;height:86%}
+.tgt .sh{filter:brightness(0);opacity:.3}
+.tgt .lab{background:#fff;border-radius:999px;padding:0 2cqw;font-size:3.4cqw;font-weight:800;margin-bottom:-1.6cqw;box-shadow:0 2px 0 rgba(0,0,0,.15);white-space:nowrap}
+.tgt .got{position:absolute;right:-2cqw;top:-2cqw;width:9cqw;height:9cqw}
+.tgt .got img.e{width:100%;height:100%}
+.tgt.hot{transform:translate(-50%,-50%) scale(1.08);background:rgba(255,236,150,.8)}
+.tgt.done{background:rgba(205,245,210,.85)}
+.tgt.no{animation:shake .4s}
+body.port .tgt .lab{font-size:4.4cqw}
+.tray{position:absolute;left:4%;right:4%;bottom:8%;height:45%;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#e9b77d,#b97a3c);box-shadow:inset 0 -1cqw 0 rgba(0,0,0,.2),0 1cqw 1cqw rgba(0,0,0,.2)}
+.num{position:absolute;bottom:3%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;border-radius:4cqw;box-shadow:0 1cqw 0 rgba(0,0,0,.18);font-weight:800;line-height:1;color:#1d6fb8}
+.num b{font-size:9cqw}.num i{font-style:normal;font-size:2.8cqw;letter-spacing:.2em;color:#ff8a00}
+body.port .num b{font-size:13cqw}body.port .num i{font-size:4.4cqw}
+.num.no{animation:shake .4s}.num.ok{background:#d9f7df}
+.it.cnt{outline:.06em solid #57c46b;border-radius:50%;background:rgba(87,196,107,.25)}
+.it .n{position:absolute;right:-.1em;top:-.1em;background:#2e7d32;color:#fff;border-radius:50%;font-size:.32em;width:1.4em;height:1.4em;display:grid;place-items:center;font-weight:800;font-style:normal}
+.ov .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+@media(max-width:560px){#mapS header h1{display:none}#mapS header{justify-content:space-between}}
+.go.alt{background:var(--sky);box-shadow:0 6px 0 #1d6fb8;animation:none}
+</style>
+</head>
+<body>
+<section class="screen" id="mapS">
+  <header><a class="home" href="../index.html" aria-label="Về trang chính">← Bé Vui Học</a><h1>Chuyến đi của Bin</h1><div class="age"><button data-a="S">2–3 tuổi</button><button data-a="B">4–5 tuổi</button></div></header>
+  <div class="mapmain"><div class="mapw" id="mapW"></div></div>
+</section>
+<section class="screen" id="tripS"><div class="app">
+  <header><button class="back" id="toMap" aria-label="Về bản đồ">🗺️</button><h1 id="tripH">Bin đi chợ</h1><div class="steps" id="steps"></div></header>
+  <main><div class="scene" id="scene"></div></main>
+  <div class="guide"><div class="bin" id="bin" data-m="happy" aria-label="Nghe lại"></div><div class="bubble" id="bubble"></div></div>
+</div></section>
+<div class="ov" id="ov"><div class="box">
+  <div id="ovBin" style="width:120px;height:130px;margin:0 auto"></div>
+  <h2 id="ovH">Bé giỏi quá!</h2>
+  <div class="stars" id="ovS"></div>
+  <div>Bé nhận được hình dán mới</div>
+  <div class="sticker" id="stk"></div>
+  <div class="tip"><b>Gợi ý bố mẹ chơi cùng bé</b><span id="tip"></span></div>
+  <div class="row" style="margin-top:14px"><button class="go" id="again">Chơi lại</button><button class="go alt" id="ovMap">Bản đồ</button></div>
+</div></div>
+<div class="fx" id="fx"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const rnd=n=>Math.floor(Math.random()*n),pick=a=>a[rnd(a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const NUMW=['không','một','hai','ba','bốn','năm','sáu','bảy','tám','chín','mười'];
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const cap=t=>t[0].toUpperCase()+t.slice(1);
+const im=k=>/^[a-z_]+$/.test(k)?'<img class="e" src="img/'+k+'.webp" alt="" draggable="false">':k;
+
+/* ---------- Lưu tiến độ (riêng cho phần chuyến đi) ---------- */
+const KEY='bevuihoc.bin';
+let DB={};try{DB=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+DB.trips=DB.trips||{};
+const saveDB=()=>{try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){}};
+let AGE=DB.age||'S';
+
+/* ---------- Giọng đọc, âm thanh ---------- */
+const syn=window.speechSynthesis;let vi=null;
+const lv=()=>{if(syn)vi=syn.getVoices().find(v=>/^vi/i.test(v.lang))||null};if(syn){lv();syn.onvoiceschanged=lv}
+function say(t,keep){if(!syn)return Promise.resolve();try{if(syn.speaking||syn.pending)syn.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='vi-VN';if(vi)u.voice=vi;u.rate=.92;u.pitch=1.2;
+ setMood('talk');return new Promise(r=>{let done=false;const f=()=>{if(done)return;done=true;if(!keep)setMood('happy');r()};u.onend=f;u.onerror=f;setTimeout(f,Math.max(1800,t.length*95));syn.speak(u)})}catch(e){return Promise.resolve()}}
+const hush=()=>{try{if(syn)syn.cancel()}catch(e){}};
+let ac=null;
+function tone(seq){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();let t=ac.currentTime;for(const [f,d,ty] of seq){const o=ac.createOscillator(),g=ac.createGain();o.type=ty||'sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.22,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d);t+=d*.8}}catch(e){}}
+const ding=()=>tone([[660,.12],[880,.12],[1320,.25]]),boop=()=>tone([[260,.22,'triangle'],[200,.25,'triangle']]),pip=k=>tone([[420+k*70,.15]]);
+
+/* ---------- Nghé Bin dẫn đường ---------- */
+const POSE={happy:'bin_wave',talk:'bin_point',sad:'bin_sad',think:'bin_think'};
+let thinkT=0;
+function setMood(m){const b=$('#bin');clearTimeout(thinkT);if(m==='happy')thinkT=setTimeout(()=>setMood('think'),6000);b.dataset.m=m;if(!b._hold)b.querySelector('img').src='img/'+(POSE[m]||'bin_wave')+'.webp'}
+function hop(){const b=$('#bin');b.classList.remove('hop','sad');void b.offsetWidth;b.classList.add('hop');b._hold=1;b.querySelector('img').src='img/bin_jump.webp';clearTimeout(b._ht);b._ht=setTimeout(()=>{b._hold=0;setMood(b.dataset.m)},1100)}
+function sad(){const b=$('#bin');b.classList.remove('hop','sad');void b.offsetWidth;b.classList.add('sad');b._hold=0;setMood('sad');b._hold=1;clearTimeout(b._ht);b._ht=setTimeout(()=>{b._hold=0;setMood(syn&&syn.speaking?'talk':'happy')},1400)}
+let instr='';function talk(t,keep){instr=t;$('#bubble').textContent=t;return say(t,keep)}
+$('#bin').innerHTML='<img src="img/bin_wave.webp" alt="Nghé Bin" draggable="false">';$('#bin').onclick=()=>{if(instr){hop();say(instr)}};
+
+/* ---------- Khung cảnh ---------- */
+let PORT=false;
+const bgImg=bg=>`<img class="bgi" src="img/${bg}_${PORT?'doc':'ngang'}.webp" alt="">`;
+function scene(bg){PORT=innerHeight>innerWidth*1.1;document.body.classList.toggle('port',PORT);const s=$('#scene');s.innerHTML=bgImg(bg);s.dataset.bg=bg;return s}
+const SHELF_L=[[11,55],[26,55],[41,55],[56,55],[71,55],[86,55],[11,76],[26,76],[41,76],[56,76],[71,76],[86,76]];
+const SHELF_P=[[17,44],[39,44],[61,44],[83,44],[17,60],[39,60],[61,60],[83,60],[17,76],[39,76],[61,76],[83,76]];
+const GROUND_L=[[11,58],[26,58],[41,58],[56,58],[71,58],[86,58],[11,79],[26,79],[41,79],[56,79],[71,79],[86,79]];
+const GROUND_P=[[17,50],[39,50],[61,50],[83,50],[17,66],[39,66],[61,66],[83,66],[17,82],[39,82],[61,82],[83,82]];
+const slots=bg=>bg==='cho'?(PORT?SHELF_P:SHELF_L):(PORT?GROUND_P:GROUND_L);
+const spread=(n,y,a=8,b=92)=>Array.from({length:n},(_,i)=>[a+(b-a)*(i+.5)/n,y]);
+/* Vị trí hàng đồ vật phía trên khi phía dưới có giỏ/đích */
+function topRow(bg,n){const sh=bg==='cho';if(!PORT)return n<=6?spread(n,sh?55:56):spread(Math.ceil(n/2),sh?55:50).concat(spread(n-Math.ceil(n/2),sh?55:50).map(([x,y])=>[x,y]));
+ if(n<=4)return spread(n,sh?44:48);const a=Math.ceil(n/2);return spread(a,sh?44:44).concat(spread(n-a,sh?60:60))}
+function onTap(el,fn){let sx=0,sy=0,down=false;el.addEventListener('pointerdown',e=>{down=true;sx=e.clientX;sy=e.clientY});el.addEventListener('pointerup',e=>{if(!down)return;down=false;if(Math.abs(e.clientX-sx)+Math.abs(e.clientY-sy)<14)fn(e)});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn(e)}})}
+function item(s,k,x,y,label){const b=document.createElement('button');b.className='it';b.style.left=x+'%';b.style.top=y+'%';b.innerHTML=im(k);b.setAttribute('aria-label',label||'');b.style.rotate=(rnd(13)-6)+'deg';s.appendChild(b);return b}
+function flyTo(el,target,html,cb){const a=el.getBoundingClientRect(),b=target.getBoundingClientRect();const f=document.createElement('div');f.className='fly';f.innerHTML=html||el.innerHTML;f.style.left=a.left+'px';f.style.top=a.top+'px';f.style.fontSize=getComputedStyle(el).fontSize;document.body.appendChild(f);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{f.style.transform=`translate(${b.left+b.width/2-a.left-a.width/2}px,${b.top+b.height/2-a.top-a.height/2}px) scale(.5)`;f.style.opacity='.2'}));setTimeout(()=>{f.remove();cb&&cb()},620)}
+
+/* Kéo thả (chuột và cảm ứng). Chạm nhẹ = chọn, rồi chạm vào đích cũng được */
+let selected=null,busy=false;
+function draggable(el,targets,onDrop){
+ el.addEventListener('pointerdown',e=>{if(busy||el.classList.contains('gone'))return;e.preventDefault();try{el.setPointerCapture(e.pointerId)}catch(_){}const sx=e.clientX,sy=e.clientY;let moved=false;el.classList.add('drag');
+  const mv=ev=>{const dx=ev.clientX-sx,dy=ev.clientY-sy;if(Math.abs(dx)+Math.abs(dy)>8)moved=true;el.style.transform=`translate(${dx}px,${dy}px) scale(1.2)`;targets().forEach(t=>t.classList.toggle('hot',hit(t,ev.clientX,ev.clientY)))};
+  const up=ev=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);el.removeEventListener('pointercancel',up);el.classList.remove('drag');targets().forEach(t=>t.classList.remove('hot'));
+   if(!moved){el.style.transform='';if(selected)selected.classList.remove('sel');selected=el;el.classList.add('sel');pip(1);return}
+   const t=targets().find(t=>hit(t,ev.clientX,ev.clientY));onDrop(el,t||null)};
+  el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up)})}
+const hit=(t,x,y)=>{const r=t.getBoundingClientRect();return x>=r.left-10&&x<=r.right+10&&y>=r.top-10&&y<=r.bottom+10};
+const clearSel=()=>{if(selected)selected.classList.remove('sel');selected=null};
+const back=el=>{clearSel();el.style.transform='';el.classList.add('no');setTimeout(()=>el.classList.remove('no'),420)};
+let mistakes=0,missUntil=0;
+const miss=(msg,el)=>{if(Date.now()<missUntil){if(el)back(el);return}missUntil=Date.now()+700;if(!(el&&el._missed)){mistakes++;if(el)el._missed=1}boop();sad();if(el)back(el);$('#bubble').textContent=msg;say(msg)};
+const praise=()=>pick(['Bé giỏi quá!','Đúng rồi!','Hoan hô bé!','Tuyệt vời!']);
+
+/* Hình dễ nhầm với nhau: không cho xuất hiện cùng lúc */
+const SIM={cam:['xoai'],xoai:['cam'],raucai:['raumuong'],raumuong:['raucai'],ho:['su_tu'],su_tu:['ho'],gau:['khi'],khi:['gau'],vo_so:['oc'],oc:['vo_so'],cua:['tom'],tom:['cua'],
+ sap_do:['sap_cam'],sap_cam:['sap_do'],sap_tim:['sap_xanh_duong'],sap_xanh_duong:['sap_tim'],gau_bong:['gau'],khoi_vuong:['khoi_chu_nhat'],khoi_chu_nhat:['khoi_vuong']};
+const clash=(a,b)=>(SIM[a]||[]).includes(b);
+function pickApart(pool,n){const r=[];for(const x of shuffle(pool)){if(r.length>=n)break;if(!r.some(y=>clash(y[0],x[0])||y[0]===x[0]))r.push(x)}return r}
+
+/* =====================================================================
+   CÁC CÁCH CHƠI (dùng chung cho mọi chuyến đi)
+   ===================================================================== */
+
+/* 1. Tìm trong tranh: chạm đủ k đồ vật theo yêu cầu */
+function mFind(c){const s=scene(c.bg);const tg=c.target||pick(c.pool);const k=c.k;
+ const others=shuffle(c.pool.filter(x=>x[0]!==tg[0]&&!clash(tg[0],x[0])));let fill=[];while(fill.length<12-k)fill=fill.concat(shuffle(others));
+ const list=shuffle([...Array(k).fill(tg),...fill.slice(0,12-k)]);
+ const chip=document.createElement('div');chip.className='chip';chip.innerHTML=`<span class="t">${im(c.box||'ro')}</span><span id="cnt">0</span>/${k} <span class="t">${im(tg[0])}</span>`;s.appendChild(chip);
+ let got=0;talk(c.text(NUMW[k],tg[1]));
+ return new Promise(res=>{list.forEach((x,i)=>{const [px,py]=slots(c.bg)[i];const b=item(s,x[0],px,py,x[1]);b.dataset.ok=x[0]===tg[0]?1:0;
+  onTap(b,()=>{if(busy||b.classList.contains('gone'))return;if(x[0]===tg[0]){got++;pip(got);b.classList.add('gone');flyTo(b,chip);$('#cnt').textContent=got;say(NUMW[got]);
+    if(got===k){busy=true;setTimeout(async()=>{ding();hop();await talk(c.done(NUMW[k],tg[1]));busy=false;res()},500)}}
+   else miss('Ồ, đây là '+x[1]+'. Bin cần '+tg[1]+' cơ!',b)})})})}
+
+/* Hộp đích ở phía dưới (giỏ, thùng, tủ, hộp màu, mâm) */
+function boxes(s,defs){const n=defs.length;const w=n===2?(PORT?42:36):(PORT?29:26);const gap=(100-n*w)/(n+1);
+ return defs.map((d,i)=>{const e=document.createElement('div');e.className='basket';e.dataset.k=d.k;e.style.left=(gap+i*(w+gap))+'cqw';e.style.width=w+'cqw';e.style.height=(PORT?w*.8:w*.66)+'cqw';
+  e.innerHTML=(d.box==='tray'?'<div class="tray"></div>':'<img class="bk" src="img/'+d.box+'.webp" alt="">')+`<div class="in"></div><span class="lab" style="--lc:${d.col||'#fff'}">${d.label}</span>`;s.appendChild(e);return e})}
+
+/* 2. Phân loại: kéo từng đồ vật vào đúng hộp */
+function mSort(c){const s=scene(c.bg);const G=c.groups;const list=shuffle(G.flatMap((g,gi)=>shuffle(g.items).slice(0,c.per).map(x=>[x[0],x[1],gi])));
+ const T=boxes(s,G.map((g,gi)=>({k:gi,box:g.box,label:g.label,col:g.col})));const pos=topRow(c.bg,list.length);let left=list.length;
+ talk(c.text);
+ return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}const x=el._x;if(+t.dataset.k===x[2]){el.classList.add('gone');clearSel();t.querySelector('.in').insertAdjacentHTML('beforeend','<span>'+im(x[0])+'</span>');ding();say(c.ok?c.ok(x,G[x[2]]):x[1]);left--;
+    if(!left){busy=true;setTimeout(async()=>{hop();await talk(c.done);busy=false;res()},600)}}
+   else{t.classList.add('no');setTimeout(()=>t.classList.remove('no'),420);miss(c.wrong(x,G[x[2]]),el)}};
+  list.forEach((x,i)=>{const b=item(s,x[0],pos[i][0],pos[i][1],x[1]);b._x=x;b.dataset.k=x[2];draggable(b,()=>T,drop)});
+  T.forEach(t=>t.onclick=()=>{if(busy||!selected)return;drop(selected,t)})})}
+
+/* 3. Đếm và kéo đủ n đồ vật vào hộp */
+function mCount(c){const s=scene(c.bg);const n=c.n;let got=0;
+ const [d]=boxes(s,[{k:0,box:c.box,label:im(c.item[0])+` <b id="ec">0</b>/${n}`}]);d.style.left=PORT?'29cqw':'58cqw';d.style.width=PORT?'42cqw':'36cqw';d.style.height=PORT?'34cqw':'25cqw';
+ const base=slots(c.bg);const tray=(PORT?base.slice(0,8):[base[0],base[1],base[2],base[3],base[6],base[7],base[8],base[9]].map(([x,y])=>[x*.62+2,y])).slice(0,Math.max(n+3,8));
+ talk(c.text(NUMW[n]));
+ return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}if(got>=n){back(el);talk('Đủ '+NUMW[n]+' '+c.unit+' rồi bé ơi!');return}
+   got++;el.classList.add('gone');clearSel();t.querySelector('.in').insertAdjacentHTML('beforeend','<span>'+im(c.item[0])+'</span>');$('#ec').textContent=got;pip(got);say(NUMW[got]);
+   if(got===n){busy=true;setTimeout(async()=>{ding();hop();await talk(c.done(NUMW[n]));busy=false;res()},700)}};
+  tray.forEach(([x,y])=>{const b=item(s,c.item[0],x,y,c.item[1]);b.style.rotate='0deg';draggable(b,()=>[d],drop)});d.onclick=()=>{if(busy||!selected)return;drop(selected,d)}})}
+
+/* 4. So sánh to nhỏ: chọn cái to nhất / nhỏ nhất */
+function mSize(c){const s=scene(c.bg);const ch=shuffle(c.choices);const zs=ch.map(x=>x[2]);const want=c.big?Math.max(...zs):Math.min(...zs);
+ talk(c.text);
+ return new Promise(res=>{ch.forEach((x,i)=>{const z=x[2];const b=document.createElement('button');b.className='big';b.setAttribute('aria-label',x[1]);
+  if(PORT){b.style.left='10%';b.style.width='80%';b.style.top=(36+i*21)+'%';b.style.height='19%'}else{b.style.left=(8+i*31)+'%';b.style.width='26%';b.style.top='38%';b.style.height='40%'}
+  b.innerHTML=`<span style="font-size:${z*16}cqw;filter:drop-shadow(0 .05em .04em rgba(0,0,0,.3))">${im(x[0])}</span>`;b.dataset.ok=z===want?1:0;s.appendChild(b);
+  onTap(b,async()=>{if(busy)return;if(z===want){busy=true;b.classList.add('ok');ding();hop();await talk(c.ok(x));busy=false;res()}else miss(c.wrong,b)})})})}
+
+/* 5. Ghép đôi: kéo đồ vật đến đúng chỗ (cho con vật ăn, đồ dùng hằng ngày, ghép bóng) */
+function mMatch(c){const s=scene(c.bg);const P=c.pairs;const n=P.length;
+ const sz=PORT?(n>3?21:25):(n>3?17:20);const tp=spread(n,PORT?76:77,6,94);const order=shuffle(P.map((_,i)=>i));let left=n;
+ const T=order.map((pi,j)=>{const p=P[pi];const e=document.createElement('div');e.className='tgt';e.dataset.i=pi;e.style.left=tp[j][0]+'%';e.style.top=tp[j][1]+'%';e.style.width=sz+'cqw';e.style.height=(sz*1.08)+'cqw';
+  e.innerHTML=`<div class="pic">${c.shadow?'<img class="e sh" src="img/'+p[0]+'.webp" alt="">':im(p[2])}</div>`+(c.shadow?'':`<span class="lab">${p[3]}</span>`);s.appendChild(e);return e});
+ const pos=topRow(s.dataset.bg,n);const so=shuffle(P.map((_,i)=>i));
+ talk(c.text);
+ return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}const i=+el.dataset.i;const p=P[i];
+   if(+t.dataset.i===i){el.classList.add('gone');clearSel();t.classList.add('done');
+    if(c.shadow)t.querySelector('.pic').innerHTML=im(p[0]);else t.insertAdjacentHTML('beforeend','<span class="got">'+im(p[0])+'</span>');
+    ding();say(c.ok(p));left--;if(!left){busy=true;setTimeout(async()=>{hop();await talk(c.done);busy=false;res()},700)}}
+   else{t.classList.add('no');setTimeout(()=>t.classList.remove('no'),420);miss(c.wrong(p,P[+t.dataset.i]),el)}};
+  so.forEach((pi,j)=>{const b=item(s,P[pi][0],pos[j][0],pos[j][1],P[pi][1]);b.dataset.i=pi;draggable(b,()=>T,drop)});
+  T.forEach(t=>onTap(t,()=>{if(busy||!selected)return;drop(selected,t)}))})}
+
+/* 6. Đếm rồi chọn số: chạm từng con để đếm, rồi chọn đúng số */
+function mCountPick(c){const s=scene(c.bg);const n=c.n;const base=slots(c.bg);const area=PORT?base.slice(0,8):base.slice(0,6).concat(base.slice(6,12)).filter(([x,y])=>y<70||PORT);
+ const spots=shuffle(PORT?base.slice(0,8):base.slice(0,6)).slice(0,n);let counted=0;
+ let opts=[n];for(const d of shuffle([-1,1,2,-2]))if(opts.length<3&&n+d>=1&&n+d<=6)opts.push(n+d);opts=opts.sort((a,b)=>a-b);
+ talk(c.text);
+ return new Promise(res=>{spots.forEach(([x,y])=>{const b=item(s,c.item[0],x,y,c.item[1]);onTap(b,()=>{if(busy||b.classList.contains('cnt'))return;counted++;b.classList.add('cnt');b.insertAdjacentHTML('beforeend','<i class="n">'+counted+'</i>');pip(counted);say(NUMW[counted])})});
+  const w=PORT?26:20;const gap=(100-3*w)/4;
+  opts.forEach((v,i)=>{const b=document.createElement('button');b.className='num';b.dataset.v=v;b.style.left=(gap+i*(w+gap))+'cqw';b.style.width=w+'cqw';b.style.height=(PORT?w*.8:w*.75)+'cqw';b.setAttribute('aria-label',NUMW[v]);
+   b.innerHTML=`<b>${v}</b><i>${'●'.repeat(v)}</i>`;s.appendChild(b);
+   onTap(b,async()=>{if(busy)return;if(v===n){busy=true;b.classList.add('ok');ding();hop();await talk(c.done(NUMW[n]));busy=false;res()}else miss('Chưa đúng. Bé chạm vào từng '+c.unit+' để đếm cùng Bin nhé!',b)})})})}
+
+/* 7. Lật thẻ tìm cặp */
+function mMemory(c){const s=scene(c.bg);const np=c.pairs;const p=pickApart(c.pool,np);const cards=shuffle([...p,...p]);
+ const box=document.createElement('div');box.className='cards';const cols=PORT?2:(np>3?4:3);box.style.gridTemplateColumns=`repeat(${cols},1fr)`;s.appendChild(box);
+ if(np>3){box.style.gap=PORT?'2.4cqw':'2cqw';box.style.inset=PORT?'3cqw':'3cqw 8cqw'}
+ let open=[],pairs=0;talk(c.text||'Chơi lật thẻ với Bin nhé. Bé lật tìm hai thẻ giống nhau.');
+ return new Promise(res=>{cards.forEach(x=>{const d=document.createElement('button');d.className='card';d.dataset.e=x[0];d.setAttribute('aria-label','thẻ');d.innerHTML=`<div class="f"><div class="a">?</div><div class="b">${im(x[0])}</div></div>`;box.appendChild(d);
+  onTap(d,()=>{if(busy||d.classList.contains('up'))return;d.classList.add('up');pip(open.length+1);say(x[1]);open.push(d);
+   if(open.length===2){busy=true;const [a,b]=open;open=[];setTimeout(async()=>{if(a.dataset.e===b.dataset.e){a.classList.add('done');b.classList.add('done');ding();pairs++;if(pairs===np){hop();await talk('Bé tìm được hết các cặp rồi!');busy=false;res()}else busy=false}
+    else{a.classList.remove('up');b.classList.remove('up');boop();busy=false}},900)}})})})}
+
+/* =====================================================================
+   DỮ LIỆU CÁC CHUYẾN ĐI
+   ===================================================================== */
+const FRUIT=[['cam','quả cam'],['tao','quả táo'],['chuoi','nải chuối'],['xoai','quả xoài'],['nho','chùm nho'],['dua','quả dứa'],['thanhlong','quả thanh long'],['duahau','quả dưa hấu']];
+const VEG=[['carot','củ cà rốt'],['ngo','bắp ngô'],['khoaitay','củ khoai tây'],['suplo','bông súp lơ xanh'],['raucai','mớ rau cải'],['raumuong','mớ rau muống'],['bido','quả bí đỏ']];
+const ZOO=[['voi','chú voi'],['huou_cao_co','con hươu cao cổ'],['khi','chú khỉ'],['ho','chú hổ'],['gau','chú gấu'],['ngua_van','con ngựa vằn'],['su_tu','chú sư tử'],['ha_ma','con hà mã'],['tho','chú thỏ'],['cong','con chim công'],['chim_se','con chim sẻ'],['rua','chú rùa']];
+const TOYS=[['gau_bong','con gấu bông'],['bong','quả bóng'],['o_to_do_choi','ô tô đồ chơi'],['khoi_go','bộ khối gỗ']];
+const CLOTHES=[['ao_phong','cái áo phông'],['quan_dui','cái quần đùi'],['tat','đôi tất'],['mu_len','cái mũ len']];
+const HOMEUSE=[['ban_chai','bàn chải đánh răng'],['coc_danh_rang','cái cốc'],['khan_mat','khăn mặt'],['bat','cái bát'],['dua_an','đôi đũa'],['thia','cái thìa']];
+const SEA=[['vo_so','vỏ sò'],['sao_bien','con sao biển'],['cua','con cua'],['ca_bien','con cá'],['oc','con ốc'],['tom','con tôm']];
+const BEACH=[['xo','cái xô'],['xeng','cái xẻng'],['phao_boi','cái phao bơi'],['o_di_bien','cái ô'],['kinh_boi','cái kính bơi'],['mu_coi','cái mũ cói'],['lau_dai_cat','lâu đài cát'],['thuyen_thung','thuyền thúng']];
+const COLORS=[['do','đỏ','#ff6b6b'],['vang','vàng','#ffd84d'],['xanh_la','xanh lá','#7bd36b'],['xanh_duong','xanh dương','#69a8ff'],['tim','tím','#c08bff'],['cam','cam','#ffb15c']];
+const SHAPES=[['khoi_tron','hình tròn'],['khoi_vuong','hình vuông'],['khoi_tam_giac','hình tam giác'],['khoi_chu_nhat','hình chữ nhật'],['khoi_sao','ngôi sao'],['khoi_tim','trái tim']];
+const SCHOOL=[['but_chi','cái bút chì'],['sach_tranh','quyển sách'],['binh_nuoc','bình nước'],['keo','cái kéo']];
+const CRAYON=COLORS.map(c=>['sap_'+c[0],'bút sáp màu '+c[1]]);
+const S=()=>AGE==='S';
+const kFind=()=>S()?2+rnd(2):3+rnd(2), nCount=()=>S()?2+rnd(3):3+rnd(4);
+
+const TRIPS=[
+ {id:'cho',name:'Chợ quê',title:'Bin đi chợ',bg:'cho',friend:'me_bin',pose:'bin_basket',
+  hello:'Chào bé! Mình là Nghé Bin. Hôm nay Bin cùng mẹ đi chợ quê. Bé đi cùng Bin nhé!',
+  bye:'Hoan hô! Bé giúp Bin đi chợ xong rồi.',
+  tips:['Khi đi chợ, mẹ cho bé tự đếm số quả cam mẹ mua.','Bày vài loại rau và quả lên bàn, cho bé chia thành hai nhóm: hoa quả và rau củ.','Khi xếp trứng vào tủ lạnh, cho bé đếm cùng mẹ.','Ra chợ, hỏi bé: quả nào to nhất, quả nào nhỏ nhất?'],
+  steps:()=>[
+   ['chuoi',()=>mFind({bg:'cho',pool:FRUIT.concat(VEG),target:pick(FRUIT),k:kFind(),text:(k,t)=>'Mẹ cần mua '+k+' '+t+'. Bé tìm giúp Bin '+k+' '+t+' trong sạp hàng nhé!',done:(k,t)=>'Đủ '+k+' '+t+' rồi! Bé giỏi quá!'})],
+   ['carot',()=>mFind({bg:'cho',pool:FRUIT.concat(VEG),target:pick(VEG),k:kFind(),text:(k,t)=>'Mẹ cần mua '+k+' '+t+'. Bé tìm giúp Bin '+k+' '+t+' nhé!',done:(k,t)=>'Đủ '+k+' '+t+' rồi! Bé giỏi quá!'})],
+   ['ro',()=>mSort({bg:'cho',per:S()?2:3,groups:[{label:im('tao')+' Hoa quả',box:'ro',col:'#ffe0b2',items:FRUIT},{label:im('carot')+' Rau củ',box:'ro',col:'#dcedc8',items:VEG}],
+     text:'Bin mua nhiều thứ quá! Bé kéo hoa quả vào giỏ hoa quả, rau củ vào giỏ rau củ nhé.',done:'Xếp gọn gàng quá! Hoa quả một giỏ, rau củ một giỏ.',
+     wrong:(x,g)=>cap(x[1])+' là '+(g.box&&g.label.includes('Hoa')?'hoa quả':'rau củ')+'. Bé thả vào giỏ '+(g.label.includes('Hoa')?'hoa quả':'rau củ')+' nhé'})],
+   ['trung',()=>mCount({bg:'cho',item:['trung','quả trứng'],unit:'quả',box:'ro',n:nCount(),text:n=>'Mẹ cần mua '+n+' quả trứng. Bé kéo từng quả trứng vào giỏ, vừa kéo vừa đếm cùng Bin nhé!',done:n=>'Đủ '+n+' quả trứng rồi! Bé đếm giỏi quá!'})],
+   ['cam',()=>mSize({bg:'cho',big:true,choices:[['cam','quả cam',.55],['cam','quả cam',.85],['cam','quả cam',1.25]],text:'Mẹ muốn mua quả cam to nhất. Bé chọn giúp Bin nhé!',ok:()=>'Đúng rồi! Đây là quả cam to nhất.',wrong:'Chưa đúng. Bé nhìn kỹ, quả nào to nhất?'})],
+   ['dua',()=>mSize({bg:'cho',big:false,choices:[['dua','quả dứa',.55],['dua','quả dứa',.85],['dua','quả dứa',1.25]],text:'Bin muốn quả dứa nhỏ nhất để tự ôm về. Bé chọn giúp Bin nhé!',ok:()=>'Đúng rồi! Đây là quả dứa nhỏ nhất.',wrong:'Chưa đúng. Bé nhìn kỹ, quả nào nhỏ nhất?'})],
+   ['?',()=>mMemory({bg:'bep',pool:FRUIT.concat(VEG),pairs:S()?3:4,text:'Về nhà rồi! Chơi lật thẻ với Bin nhé. Bé lật tìm hai thẻ giống nhau nhé.'})]]},
+
+ {id:'nha',name:'Nhà Bin',title:'Bin ở nhà',bg:'room',friend:'me_bin',pose:'bin_brush',
+  hello:'Chào bé! Đây là nhà của Bin. Hôm nay bé giúp Bin dọn nhà và chuẩn bị bữa ăn nhé!',
+  bye:'Hoan hô! Nhà Bin gọn gàng sạch sẽ rồi.',
+  tips:['Sau khi chơi, cho bé tự cất đồ chơi vào thùng.','Khi dọn mâm, cho bé đếm số bát bằng số người trong nhà.','Buổi sáng, hỏi bé: con cần gì để đánh răng, rửa mặt?','Khi gấp quần áo, cho bé tìm đôi tất giống nhau.'],
+  steps:()=>[
+   ['hop_do_choi',()=>mSort({bg:'room',per:S()?2:3,groups:[{label:'Thùng đồ chơi',box:'hop_do_choi',col:'#ffe0b2',items:TOYS},{label:'Tủ quần áo',box:'tu_quan_ao',col:'#d6ecff',items:CLOTHES}],
+     text:'Phòng bừa quá! Bé cất đồ chơi vào thùng đồ chơi, quần áo vào tủ quần áo nhé.',done:'Phòng gọn gàng rồi! Bé giỏi quá!',
+     wrong:(x,g)=>cap(x[1])+(g.box==='hop_do_choi'?' là đồ chơi. Bé cất vào thùng đồ chơi nhé':' là quần áo. Bé cất vào tủ quần áo nhé')})],
+   ['ban_chai',()=>{const P=shuffle([['ban_chai','bàn chải','bin_brush','Đánh răng'],['khan_mat','khăn mặt','bin_wash','Rửa mặt'],['bat','bát cháo','bin_eat','Ăn sáng']]).slice(0,S()?2:3);
+     return mMatch({bg:'room',pairs:P,text:'Buổi sáng Bin làm nhiều việc lắm. Bé kéo đồ dùng đến đúng việc Bin đang làm nhé!',ok:p=>cap(p[1])+' để '+p[3].toLowerCase()+'.',done:'Bin sẵn sàng cho ngày mới rồi!',wrong:(p,q)=>cap(p[1])+' không dùng để '+q[3].toLowerCase()+'. Bé thử chỗ khác nhé'})}],
+   ['tat',()=>mFind({bg:'room',pool:TOYS.concat(CLOTHES,HOMEUSE),k:kFind(),box:'hop_do_choi',text:(k,t)=>'Mẹ nhờ bé tìm '+k+' '+t+' trong phòng. Bé chạm vào nhé!',done:(k,t)=>'Bé tìm đủ '+k+' '+t+' rồi!'})],
+   ['bat',()=>{const n=S()?2+rnd(2):3+rnd(3);return mCount({bg:'room',item:['bat','cái bát'],unit:'cái bát',box:'tray',n,text:k=>'Nhà Bin có '+k+' người ăn cơm. Bé lấy '+k+' cái bát đặt lên mâm nhé!',done:k=>'Đủ '+k+' cái bát rồi! Cả nhà cùng ăn cơm nào!'})}],
+   ['bong',()=>mSize({bg:'room',big:Math.random()<.5,choices:[['bong','quả bóng',.55],['bong','quả bóng',.85],['bong','quả bóng',1.25]],get text(){return this.big?'Bin muốn chơi quả bóng to nhất. Bé chọn giúp Bin nhé!':'Em bé muốn quả bóng nhỏ nhất. Bé chọn giúp nhé!'},ok(){return 'Đúng rồi! Đây là quả bóng '+(this.big?'to nhất.':'nhỏ nhất.')},get wrong(){return 'Chưa đúng. Bé nhìn kỹ, quả nào '+(this.big?'to nhất?':'nhỏ nhất?')}})],
+   ['?',()=>mMemory({bg:'room',pool:TOYS.concat(CLOTHES,HOMEUSE),pairs:S()?3:4})]]},
+
+ {id:'truong',name:'Trường mầm non',title:'Bin đến lớp',bg:'class',friend:'co_giao_trau',pose:'bin_school',
+  hello:'Chào bé! Hôm nay Bin đến lớp mầm non. Cô giáo có nhiều trò chơi hay lắm. Bé vào lớp cùng Bin nhé!',
+  bye:'Hoan hô! Hôm nay bé học giỏi lắm. Cô giáo khen bé đấy!',
+  tips:['Cho bé tìm đồ vật cùng màu trong nhà: cái gì màu đỏ, cái gì màu vàng?','Cắt giấy thành hình tròn, vuông, tam giác, cho bé gọi tên.','Tối trước khi đi học, cho bé tự xếp bình nước và khăn vào cặp.','Hỏi bé: hôm nay ở lớp con thấy mấy bạn?'],
+  steps:()=>[
+   ['sap_do',()=>{const cs=pickApart(COLORS.map(c=>['sap_'+c[0],c[1],c[2],c[0]]),S()?2:3);
+     return mSort({bg:'class',per:2,groups:cs.map(c=>({label:'Màu '+c[1],box:'hop_'+c[3],col:c[2],items:[[c[0],'bút sáp màu '+c[1]],[c[0],'bút sáp màu '+c[1]]]})),
+       text:'Cô giáo nhờ bé cất bút sáp vào hộp cùng màu. Bé kéo nhé!',ok:(x,g)=>cap(x[1])+', hộp '+g.label.toLowerCase()+'.',done:'Bút sáp về đúng hộp rồi! Bé giỏi quá!',wrong:(x,g)=>cap(x[1])+'. Bé tìm hộp '+g.label.toLowerCase()+' nhé'})}],
+   ['khoi_sao',()=>{const P=pickApart(SHAPES,S()?3:4).map(x=>[x[0],x[1],x[0],x[1]]);
+     return mMatch({bg:'class',shadow:true,pairs:P,text:'Bé kéo mỗi khối gỗ vào đúng cái bóng của nó nhé!',ok:p=>cap(p[1])+'.',done:'Khối nào cũng về đúng chỗ rồi!',wrong:p=>'Chưa vừa rồi. '+cap(p[1])+' ở chỗ khác bé ơi'})}],
+   ['cap_sach',()=>mSort({bg:'class',per:S()?2:3,groups:[{label:'Cặp sách',box:'cap_sach',col:'#d6ecff',items:SCHOOL},{label:'Thùng đồ chơi',box:'hop_do_choi',col:'#ffe0b2',items:TOYS}],
+     text:'Hết giờ học rồi! Bé cất đồ dùng học tập vào cặp, đồ chơi vào thùng nhé.',done:'Gọn gàng quá! Bin sẵn sàng về nhà rồi.',
+     wrong:(x,g)=>cap(x[1])+(g.box==='cap_sach'?' là đồ dùng học tập. Bé cất vào cặp nhé':' là đồ chơi. Bé cất vào thùng đồ chơi nhé')})],
+   ['sap_vang',()=>mFind({bg:'class',pool:CRAYON,k:kFind(),box:'hop_vang',text:(k,t)=>'Cô cần '+k+' '+t+'. Bé tìm giúp cô nhé!',done:(k,t)=>'Đúng rồi, '+k+' '+t+'! Bé giỏi quá!'})],
+   ['khoi_tim',()=>{const it=pick(SHAPES);return mCountPick({bg:'class',item:it,unit:it[1],n:S()?1+rnd(3):3+rnd(3),text:'Trên sàn có mấy '+it[1]+'? Bé chạm từng cái để đếm, rồi chọn số đúng nhé!',done:n=>'Đúng rồi! Có '+n+' '+it[1]+'.'})}],
+   ['?',()=>mMemory({bg:'class',pool:SCHOOL.concat(SHAPES,CRAYON.slice(0,3)),pairs:S()?3:4})]]},
+
+ {id:'sothu',name:'Sở thú',title:'Bin đi sở thú',bg:'zoo',friend:'me_bin',pose:'bin_zoo',
+  hello:'Chào bé! Hôm nay Bin đi sở thú xem các bạn thú. Bé đi cùng Bin nhé!',
+  bye:'Hoan hô! Chuyến đi sở thú thật vui. Các bạn thú cảm ơn bé!',
+  tips:['Xem tranh con vật, hỏi bé: con này kêu thế nào? Con này ăn gì?','Khi đi dạo, cho bé đếm số con chim trên cây.','Chơi trò giả làm con vật: bé đi như voi, nhảy như thỏ.','Hỏi bé: con nào to hơn, con voi hay con thỏ?'],
+  steps:()=>[
+   ['khi',()=>mFind({bg:'zoo',pool:ZOO,k:kFind(),box:'sao',text:(k,t)=>'Bin muốn chụp ảnh '+t+'. Bé tìm giúp Bin '+k+' '+t+' nhé!',done:(k,t)=>'Bé tìm đủ '+k+' '+t+' rồi! Tách tách, chụp ảnh nào!'})],
+   ['voi',()=>{const P=pickApart(ZOO,S()?3:4).map(x=>[x[0],x[1],x[0],x[1]]);
+     return mMatch({bg:'zoo',shadow:true,pairs:P,text:'Các bạn thú đi lạc rồi! Bé kéo mỗi bạn về đúng cái bóng của mình nhé.',ok:p=>cap(p[1])+' về nhà rồi.',done:'Các bạn thú về đủ rồi!',wrong:p=>'Chưa đúng. Bé nhìn kỹ cái bóng nhé'})}],
+   ['chuoi',()=>{const P=shuffle([['chuoi','nải chuối','khi','Khỉ'],['carot','củ cà rốt','tho','Thỏ'],['ca','con cá','gau','Gấu']]).slice(0,S()?2:3);
+     return mMatch({bg:'zoo',pairs:P,text:'Đến giờ ăn rồi! Bé cho mỗi bạn thú món ăn bạn ấy thích nhé.',ok:p=>p[3]+' thích ăn '+p[1].replace(/^(nải|củ|con) /,'')+'. Ngon quá!',done:'Các bạn thú no rồi, cảm ơn bé!',wrong:(p,q)=>q[3]+' không thích món này. Bé thử bạn khác nhé'})}],
+   ['chim_se',()=>mCountPick({bg:'zoo',item:['chim_se','con chim sẻ'],unit:'con chim',n:S()?1+rnd(3):3+rnd(3),text:'Có mấy con chim sẻ đang nhảy trên cỏ? Bé chạm từng con để đếm, rồi chọn số đúng nhé!',done:n=>'Đúng rồi! Có '+n+' con chim sẻ.'})],
+   ['tho',()=>{const big=Math.random()<.5;return mSize({bg:'zoo',big,choices:[['voi','chú voi',1.3],['ho','chú hổ',.9],['tho','chú thỏ',.55]],text:big?'Bạn thú nào to nhất? Bé chạm vào nhé!':'Bạn thú nào nhỏ nhất? Bé chạm vào nhé!',ok:x=>'Đúng rồi! '+cap(x[1])+' '+(big?'to nhất.':'nhỏ nhất.'),wrong:'Chưa đúng. Bé nhìn kỹ, bạn nào '+(big?'to nhất?':'nhỏ nhất?')})}],
+   ['?',()=>mMemory({bg:'zoo',pool:ZOO,pairs:S()?3:4})]]},
+
+ {id:'bien',name:'Bãi biển',title:'Bin đi biển',bg:'beach',friend:'me_bin',pose:'bin_swim',
+  hello:'Chào bé! Hè rồi, Bin cùng mẹ đi biển. Bé ra biển chơi với Bin nhé!',
+  bye:'Hoan hô! Bé chơi ở biển thật giỏi.',
+  tips:['Khi ra biển, cho bé nhặt và đếm vỏ sò.','Hỏi bé: con gì sống dưới biển? Con cua có mấy cái càng?','Cho bé xếp đồ đi biển vào túi: mũ, kính bơi, phao.','Xây lâu đài cát cùng bé, hỏi lâu đài nào to hơn.'],
+  steps:()=>[
+   ['vo_so',()=>mFind({bg:'beach',pool:SEA.concat(BEACH.slice(0,6)),target:pick(SEA),k:kFind(),box:'xo',text:(k,t)=>'Bin muốn nhặt '+k+' '+t+' trên bãi cát. Bé tìm giúp Bin nhé!',done:(k,t)=>'Bé nhặt đủ '+k+' '+t+' rồi!'})],
+   ['xo',()=>mSort({bg:'beach',per:S()?2:3,groups:[{label:'Con vật biển',box:'xo',col:'#d6ecff',items:SEA},{label:'Đồ đi biển',box:'ro',col:'#ffe0b2',items:BEACH.filter(x=>!['lau_dai_cat','thuyen_thung','xo'].includes(x[0]))}],
+     text:'Bé thả con vật biển vào xô, cất đồ đi biển vào giỏ nhé!',done:'Xong rồi! Bé phân loại giỏi quá!',
+     wrong:(x,g)=>cap(x[1])+(g.box==='xo'?' là con vật biển. Bé thả vào xô nhé':' là đồ đi biển. Bé cất vào giỏ nhé')})],
+   ['phao_boi',()=>{const P=pickApart(BEACH,S()?3:4).map(x=>[x[0],x[1],x[0],x[1]]);
+     return mMatch({bg:'beach',shadow:true,pairs:P,text:'Bé kéo mỗi đồ vật vào đúng cái bóng của nó nhé!',ok:p=>cap(p[1])+'.',done:'Đồ vật nào cũng tìm được bóng rồi!',wrong:()=>'Chưa đúng. Bé nhìn kỹ cái bóng nhé'})}],
+   ['sao_bien',()=>mCountPick({bg:'beach',item:['sao_bien','con sao biển'],unit:'con sao biển',n:S()?1+rnd(3):3+rnd(3),text:'Có mấy con sao biển trên bãi cát? Bé chạm từng con để đếm, rồi chọn số đúng nhé!',done:n=>'Đúng rồi! Có '+n+' con sao biển.'})],
+   ['oc',()=>mCount({bg:'beach',item:['vo_so','vỏ sò'],unit:'vỏ sò',box:'xo',n:nCount(),text:n=>'Mẹ bảo Bin nhặt '+n+' vỏ sò. Bé kéo từng vỏ sò vào xô và đếm cùng Bin nhé!',done:n=>'Đủ '+n+' vỏ sò rồi! Bé đếm giỏi quá!'})],
+   ['lau_dai_cat',()=>{const big=Math.random()<.5;return mSize({bg:'beach',big,choices:[['lau_dai_cat','lâu đài cát',.55],['lau_dai_cat','lâu đài cát',.85],['lau_dai_cat','lâu đài cát',1.25]],text:big?'Lâu đài cát nào to nhất? Bé chạm vào nhé!':'Lâu đài cát nào nhỏ nhất? Bé chạm vào nhé!',ok:()=>'Đúng rồi! Đây là lâu đài cát '+(big?'to nhất.':'nhỏ nhất.'),wrong:'Chưa đúng. Bé nhìn kỹ, lâu đài nào '+(big?'to nhất?':'nhỏ nhất?')})}],
+   ['?',()=>mMemory({bg:'beach',pool:SEA.concat(BEACH),pairs:S()?3:4})]]}
+];
+/* Vị trí các điểm trên bản đồ (% theo ảnh ngang / ảnh dọc) */
+const SPOT={cho:[[14,25],[30,16]],nha:[[48,24],[53,29]],truong:[[82,33],[50,47]],sothu:[[30,80],[53,73]],bien:[[80,88],[45,88]]};
+
+/* =====================================================================
+   BẢN ĐỒ VÀ ĐIỀU KHIỂN CHUYẾN ĐI
+   ===================================================================== */
+let TRIP=null,STEPS=[],cur=-1,restartR=null,RUN=0;
+window.__M={get step(){return cur},get busy(){return busy},get trip(){return TRIP&&TRIP.id},get screen(){return $('#mapS').classList.contains('on')?'map':'trip'}};
+function stars(n){return '⭐'.repeat(n)+'<span class="off">'+'⭐'.repeat(3-n)+'</span>'}
+function drawMap(){const mp=innerHeight>innerWidth*1.1;document.body.classList.toggle('mport',mp);const w=$('#mapW');
+ const nextId=(TRIPS.find(t=>!DB.trips[t.id])||{}).id;
+ w.innerHTML=`<img class="mapimg" src="img/map_${mp?'doc':'ngang'}.webp" alt="Bản đồ làng của Bin">`+TRIPS.map(t=>{const [x,y]=SPOT[t.id][mp?1:0];const r=DB.trips[t.id];
+  return (t.id===nextId?`<img class="binm" src="img/bin_wave.webp" alt="" style="left:${x}%;top:${y}%">`:'')+`<button class="spot${t.id===nextId?' next':''}" data-id="${t.id}" style="left:${x}%;top:${y}%"><span>${t.name}</span><span class="s">${stars(r?r.best:0)}</span></button>`}).join('');
+ w.querySelectorAll('.spot').forEach(b=>onTap(b,()=>startTrip(b.dataset.id)));
+ document.querySelectorAll('.age button').forEach(b=>b.classList.toggle('on',b.dataset.a===AGE))}
+function show(id){document.querySelectorAll('.screen').forEach(e=>e.classList.toggle('on',e.id===id))}
+function goMap(){RUN++;hush();busy=false;clearSel();restartR=null;cur=-1;TRIP=null;$('#ov').classList.remove('on');show('mapS');drawMap()}
+function paintSteps(i){$('#steps').innerHTML=STEPS.map((x,j)=>`<i class="${j<i?'done':j===i?'on':''}">${j<i?'✓':j===i?im('bin_wave'):im(x[0])}</i>`).join('')}
+const stepP=fn=>new Promise(res=>{restartR=()=>res('restart');fn().then(()=>res('ok'))});
+function preload(t){[t.bg+'_ngang',t.bg+'_doc',t.friend,t.pose,'bin_jump','bin_point','bin_sad','bin_think'].concat(t.id==='cho'?['bep_ngang','bep_doc']:[]).forEach(k=>{const i=new Image();i.src='img/'+k+'.webp'})}
+async function intro(){const s=scene(TRIP.bg);s.insertAdjacentHTML('beforeend',`<img class="me" src="img/${TRIP.friend}.webp" alt="">`);
+ const b=document.createElement('div');b.className='center';b.style.paddingLeft='34%';b.innerHTML='<button class="go" id="start">Đi thôi!</button>';s.appendChild(b);
+ instr=TRIP.hello;$('#bubble').textContent=TRIP.hello;setMood('happy');
+ await new Promise(r=>$('#start').onclick=()=>{tone([[523,.1],[659,.1],[784,.2]]);b.remove();hop();talk(TRIP.hello).then(r)})}
+async function run(){const tok=++RUN;mistakes=0;$('#ov').classList.remove('on');STEPS=TRIP.steps();paintSteps(-1);cur=-1;await intro();if(tok!==RUN)return;
+ for(let i=0;i<STEPS.length;i++){cur=i;paintSteps(i);let r;do{r=await stepP(STEPS[i][1]);if(tok!==RUN)return;busy=false;clearSel()}while(r==='restart');restartR=null;await wait(300);if(tok!==RUN)return}
+ cur=STEPS.length;paintSteps(STEPS.length);finish()}
+function confetti(){const fx=$('#fx');const cs=['#ff5a4e','#ffc93c','#2f9be8','#57c46b','#8e24aa'];for(let i=0;i<50;i++){const e=document.createElement('i');e.style.left=rnd(100)+'vw';e.style.background=pick(cs);e.style.animationDelay=(Math.random()*.5)+'s';fx.appendChild(e)}setTimeout(()=>fx.innerHTML='',2400)}
+function finish(){const st=mistakes===0?3:mistakes<=3?2:1;$('#ovS').innerHTML=stars(st);$('#ovBin').innerHTML='<img src="img/bin_jump.webp" alt="" style="height:100%;object-fit:contain">';
+ $('#stk').innerHTML=`<img src="img/${TRIP.pose}.webp" alt="Hình dán ${TRIP.title}">`;$('#tip').textContent=' '+pick(TRIP.tips);
+ $('#ov').classList.add('on');confetti();ding();const r=DB.trips[TRIP.id]||{best:0,done:0};r.best=Math.max(r.best,st);r.done++;DB.trips[TRIP.id]=r;saveDB();
+ talk(TRIP.bye+' Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!')}
+function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{history.pushState({trip:id},'')}catch(e){}run()}
+addEventListener('popstate',()=>{if(TRIP)goMap()});
+$('#toMap').onclick=()=>{if(history.state&&history.state.trip)history.back();else goMap()};
+$('#again').onclick=()=>run();
+$('#ovMap').onclick=()=>$('#toMap').onclick();
+document.querySelectorAll('.age button').forEach(b=>b.onclick=()=>{AGE=b.dataset.a;DB.age=AGE;saveDB();drawMap();say(AGE==='S'?'Bé hai đến ba tuổi':'Bé bốn đến năm tuổi')});
+/* Xoay máy: vẽ lại theo chiều mới */
+let rzT=0;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{if(!TRIP){drawMap();return}const p=innerHeight>innerWidth*1.1;if(p===PORT)return;
+ if(cur===-1){PORT=p;document.body.classList.toggle('port',p);const bg=$('#scene img.bgi');if(bg)bg.outerHTML=bgImg(TRIP.bg)}
+ else if(restartR&&cur<STEPS.length){const at=cur;const tr=()=>{if(cur!==at||!restartR)return;if(busy){setTimeout(tr,300);return}restartR()};tr()}},250)});
+const q=new URLSearchParams(location.search).get('trip');
+show('mapS');drawMap();if(q)startTrip(q);
+}
+</script>
+</body>
+</html>
