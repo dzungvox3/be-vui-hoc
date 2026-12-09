@@ -146,7 +146,7 @@ const ding=()=>tone([[660,.12],[880,.12],[1320,.25]]),boop=()=>tone([[260,.22,'t
 const POSE={happy:'bin_wave',talk:'bin_point',sad:'bin_sad',think:'bin_think'};
 let thinkT=0;function setMood(m){const b=$('#bin');clearTimeout(thinkT);if(m==='happy')thinkT=setTimeout(()=>setMood('think'),6000);b.dataset.m=m;if(!b._hold)b.querySelector('img').src='img/'+(POSE[m]||'bin_wave')+'.webp'}
 function hop(){const b=$('#bin');b.classList.remove('hop','sad');void b.offsetWidth;b.classList.add('hop');b._hold=1;b.querySelector('img').src='img/bin_jump.webp';clearTimeout(b._ht);b._ht=setTimeout(()=>{b._hold=0;setMood(b.dataset.m)},1100)}
-function sad(){const b=$('#bin');b.classList.remove('hop','sad');void b.offsetWidth;b.classList.add('sad');setMood('sad');setTimeout(()=>setMood('happy'),1400)}
+function sad(){const b=$('#bin');b.classList.remove('hop','sad');void b.offsetWidth;b.classList.add('sad');b._hold=0;setMood('sad');b._hold=1;clearTimeout(b._ht);b._ht=setTimeout(()=>{b._hold=0;setMood(syn&&syn.speaking?'talk':'happy')},1400)}
 let instr='';function talk(t,keep){instr=t;$('#bubble').textContent=t;return say(t,keep)}
 $('#bin').innerHTML='<img src="img/bin_wave.webp" alt="Nghé Bin" draggable="false">';$('#bin').onclick=()=>{if(instr){hop();say(instr)}};
 
@@ -182,7 +182,7 @@ const SIM={cam:'xoai',xoai:'cam',raucai:'raumuong',raumuong:'raucai'};
 const FRUIT=[['cam','quả cam'],['tao','quả táo'],['chuoi','nải chuối'],['xoai','quả xoài'],['nho','chùm nho'],['dua','quả dứa'],['thanhlong','quả thanh long'],['duahau','quả dưa hấu']];
 const VEG=[['carot','củ cà rốt'],['ngo','bắp ngô'],['khoaitay','củ khoai tây'],['suplo','bông súp lơ xanh'],['raucai','mớ rau cải'],['raumuong','mớ rau muống'],['bido','quả bí đỏ']];
 let mistakes=0;
-let missUntil=0;const miss=(msg,el)=>{if(Date.now()<missUntil)return;missUntil=Date.now()+700;if(!(el&&el._missed)){mistakes++;if(el)el._missed=1}boop();sad();if(el)back(el);$('#bubble').textContent=msg;say(msg)};
+let missUntil=0;const miss=(msg,el)=>{if(Date.now()<missUntil){if(el)back(el);return}missUntil=Date.now()+700;if(!(el&&el._missed)){mistakes++;if(el)el._missed=1}boop();sad();if(el)back(el);$('#bubble').textContent=msg;say(msg)};
 
 /* ---------- Các chặng của chuyến đi ---------- */
 async function stIntro(){scene();const s=$('#scene');const b=document.createElement('div');b.className='center';b.style.paddingLeft='34%';b.innerHTML='<button class="go" id="start">Đi thôi!</button>';s.insertAdjacentHTML('beforeend','<img class="me" src="img/me_bin.webp" alt="Mẹ của Bin">');s.appendChild(b);
@@ -238,7 +238,7 @@ async function finish(){const st=mistakes===0?3:mistakes<=3?2:1;$('#ovS').innerH
  $('#ov').classList.add('on');confetti();ding();try{const k='bevuihoc.mau';const d=JSON.parse(localStorage.getItem(k)||'{}');d.binChoDone=(d.binChoDone||0)+1;d.best=Math.max(d.best||0,st);localStorage.setItem(k,JSON.stringify(d))}catch(e){}
  talk('Hoan hô! Bé giúp Bin đi chợ xong rồi. Bé được '+NUMW[st]+' ngôi sao và một hình dán Nghé Bin đi chợ!')}
 
-const STEPS=[['cam',()=>stFind(0)],['carot',()=>stFind(1)],['ro',stSort],['trung',stEggs],['cam',()=>stSize(0)],['dua',()=>stSize(1)],['?',stMemory]];
+const STEPS=[['chuoi',()=>stFind(0)],['carot',()=>stFind(1)],['ro',stSort],['trung',stEggs],['cam',()=>stSize(0)],['dua',()=>stSize(1)],['?',stMemory]];
 function paintSteps(i){$('#steps').innerHTML=STEPS.map((x,j)=>`<i class="${j<i?'done':j===i?'on':''}">${j<i?'✓':j===i?im('bin_wave'):im(x[0])}</i>`).join('')}
 window.__M={get step(){return cur},get busy(){return busy}};
 let cur=-1,restartR=null;
