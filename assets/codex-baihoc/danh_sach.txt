@@ -1,4 +1,4 @@
-# 23 xong, 179 chua ve (tong 202)
+# 78 xong, 124 chua ve (tong 202)
 xong	nguoi-nghe/cong_an.png	chú công an giao thông
 xong	nguoi-nghe/bo_doi.png	chú bộ đội
 xong	nguoi-nghe/bac_si.png	bác sĩ
@@ -22,61 +22,61 @@ xong	nguoi-nghe/tho_dien.png	chú thợ điện
 xong	nguoi-nghe/tai_xe.png	bác tài xế
 xong	be-cam-xuc/be_vui.png	bé vui
 xong	bong-bay-mau/bb_do.png	bóng bay màu đỏ
-chua_ve	be-cam-xuc/be_buon.png	bé buồn
-chua_ve	be-cam-xuc/be_gian.png	bé tức giận
-chua_ve	be-cam-xuc/be_so.png	bé sợ hãi
-chua_ve	be-cam-xuc/be_buon_ngu.png	bé buồn ngủ
-chua_ve	be-cam-xuc/be_om.png	bé bị ốm
-chua_ve	be-co-the/bp_mat.png	đôi mắt
-chua_ve	be-co-the/bp_tai.png	cái tai
-chua_ve	be-co-the/bp_mui.png	cái mũi
-chua_ve	be-co-the/bp_mieng.png	cái miệng
-chua_ve	be-co-the/bp_toc.png	mái tóc
-chua_ve	be-co-the/bp_tay.png	bàn tay
-chua_ve	be-co-the/bp_chan.png	bàn chân
-chua_ve	be-co-the/bp_bung.png	cái bụng
-chua_ve	bong-bay-mau/bb_vang.png	bóng bay màu vàng
-chua_ve	bong-bay-mau/bb_xanh_duong.png	bóng bay màu xanh dương
-chua_ve	bong-bay-mau/bb_xanh_la.png	bóng bay màu xanh lá cây
-chua_ve	bong-bay-mau/bb_cam.png	bóng bay màu cam
-chua_ve	bong-bay-mau/bb_tim.png	bóng bay màu tím
-chua_ve	bong-bay-mau/bb_hong.png	bóng bay màu hồng
-chua_ve	bong-bay-mau/bb_nau.png	bóng bay màu nâu
-chua_ve	bong-bay-mau/bb_den.png	bóng bay màu đen
-chua_ve	bong-bay-mau/bb_trang.png	bóng bay màu trắng
-chua_ve	con-vat/meo.png	con mèo
-chua_ve	con-vat/cho.png	con chó
-chua_ve	con-vat/ga_trong.png	con gà trống
-chua_ve	con-vat/vit.png	con vịt
-chua_ve	con-vat/bo.png	con bò
-chua_ve	con-vat/lon.png	con lợn
-chua_ve	con-vat/de.png	con dê
-chua_ve	con-vat/trau.png	con trâu
-chua_ve	con-vat/ngua.png	con ngựa
-chua_ve	con-vat/cuu.png	con cừu
-chua_ve	con-vat/tho.png	con thỏ
-chua_ve	con-vat/voi.png	con voi
-chua_ve	con-vat/khi.png	con khỉ
-chua_ve	con-vat/ho.png	con hổ
-chua_ve	con-vat/soc.png	con sóc
-chua_ve	con-vat/chuot.png	con chuột
-chua_ve	con-vat/ca.png	con cá
-chua_ve	con-vat/rua.png	con rùa
-chua_ve	con-vat/cua.png	con cua
-chua_ve	con-vat/tom.png	con tôm
-chua_ve	con-vat/bach_tuoc.png	con bạch tuộc
-chua_ve	con-vat/ca_heo.png	con cá heo
-chua_ve	con-vat/ca_voi.png	con cá voi
-chua_ve	con-vat/ca_sau.png	con cá sấu
-chua_ve	con-vat/chim.png	con chim
-chua_ve	con-vat/ong.png	con ong
-chua_ve	con-vat/buom.png	con bướm
-chua_ve	con-vat/ga_con.png	con gà con
-chua_ve	con-vat/ga_no.png	gà con nở
-chua_ve	con-vat/oc_sen.png	con ốc sên
-chua_ve	con-vat/kien.png	con kiến
-chua_ve	con-vat/sau.png	con sâu
-chua_ve	con-vat/giun.png	con giun
+xong	be-cam-xuc/be_buon.png	bé buồn
+xong	be-cam-xuc/be_gian.png	bé tức giận
+xong	be-cam-xuc/be_so.png	bé sợ hãi
+xong	be-cam-xuc/be_buon_ngu.png	bé buồn ngủ
+xong	be-cam-xuc/be_om.png	bé bị ốm
+xong	be-co-the/bp_mat.png	đôi mắt
+xong	be-co-the/bp_tai.png	cái tai
+xong	be-co-the/bp_mui.png	cái mũi
+xong	be-co-the/bp_mieng.png	cái miệng
+xong	be-co-the/bp_toc.png	mái tóc
+xong	be-co-the/bp_tay.png	bàn tay
+xong	be-co-the/bp_chan.png	bàn chân
+xong	be-co-the/bp_bung.png	cái bụng
+xong	bong-bay-mau/bb_vang.png	bóng bay màu vàng
+xong	bong-bay-mau/bb_xanh_duong.png	bóng bay màu xanh dương
+xong	bong-bay-mau/bb_xanh_la.png	bóng bay màu xanh lá cây
+xong	bong-bay-mau/bb_cam.png	bóng bay màu cam
+xong	bong-bay-mau/bb_tim.png	bóng bay màu tím
+xong	bong-bay-mau/bb_hong.png	bóng bay màu hồng
+xong	bong-bay-mau/bb_nau.png	bóng bay màu nâu
+xong	bong-bay-mau/bb_den.png	bóng bay màu đen
+xong	bong-bay-mau/bb_trang.png	bóng bay màu trắng
+xong	con-vat/meo.png	con mèo
+xong	con-vat/cho.png	con chó
+xong	con-vat/ga_trong.png	con gà trống
+xong	con-vat/vit.png	con vịt
+xong	con-vat/bo.png	con bò
+xong	con-vat/lon.png	con lợn
+xong	con-vat/de.png	con dê
+xong	con-vat/trau.png	con trâu
+xong	con-vat/ngua.png	con ngựa
+xong	con-vat/cuu.png	con cừu
+xong	con-vat/tho.png	con thỏ
+xong	con-vat/voi.png	con voi
+xong	con-vat/khi.png	con khỉ
+xong	con-vat/ho.png	con hổ
+xong	con-vat/soc.png	con sóc
+xong	con-vat/chuot.png	con chuột
+xong	con-vat/ca.png	con cá
+xong	con-vat/rua.png	con rùa
+xong	con-vat/cua.png	con cua
+xong	con-vat/tom.png	con tôm
+xong	con-vat/bach_tuoc.png	con bạch tuộc
+xong	con-vat/ca_heo.png	con cá heo
+xong	con-vat/ca_voi.png	con cá voi
+xong	con-vat/ca_sau.png	con cá sấu
+xong	con-vat/chim.png	con chim
+xong	con-vat/ong.png	con ong
+xong	con-vat/buom.png	con bướm
+xong	con-vat/ga_con.png	con gà con
+xong	con-vat/ga_no.png	gà con nở
+xong	con-vat/oc_sen.png	con ốc sên
+xong	con-vat/kien.png	con kiến
+xong	con-vat/sau.png	con sâu
+xong	con-vat/giun.png	con giun
 chua_ve	do-an/tao.png	quả táo
 chua_ve	do-an/chuoi.png	quả chuối
 chua_ve	do-an/cam.png	quả cam
