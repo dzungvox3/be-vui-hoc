@@ -1,0 +1,2 @@
+# 2026-12-10 19:52  tong 577, dat 577, loi lan dau 0 (da thu lai tung cau), con loi 0
+# quy tac: 0.06-0.25 s/ky tu (+1.2 s dem), toi thieu 0.4 s, khung MP3 hop le
