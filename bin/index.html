@@ -456,7 +456,7 @@ function confetti(){const fx=$('#fx');const cs=['#ff5a4e','#ffc93c','#2f9be8','#
 function finish(){const st=mistakes===0?3:mistakes<=3?2:1;$('#ovS').innerHTML=stars(st);$('#ovBin').innerHTML='<img src="img/bin_jump.webp" alt="" style="height:100%;object-fit:contain">';
  $('#stk').innerHTML=`<img src="img/${TRIP.pose}.webp" alt="Hình dán ${TRIP.title}">`;$('#tip').textContent=' '+pick(TRIP.tips);
  $('#ov').classList.add('on');confetti();VO.sfx('vo_tay_chuc_mung');const r=DB.trips[TRIP.id]||{best:0,done:0};r.best=Math.max(r.best,st);r.done++;DB.trips[TRIP.id]=r;saveDB();
- talk([TRIP.bye,'Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!'])}
+ const ph=praise();$('#ovH').textContent=ph;talk([ph,TRIP.bye,'Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!'])}
 function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{if(history.state&&history.state.trip)history.replaceState({trip:id},'');else history.pushState({trip:id},'')}catch(e){}run()}
 addEventListener('popstate',()=>{if(TRIP)goMap()});
 $('#toMap').onclick=()=>goMap();

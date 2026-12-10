@@ -686,7 +686,8 @@ function finish(){paintProg();tapBlock=Date.now()+500;const stars=mistakes===0?3
  const last=topic.lessons.length-1;const newDone=lesIdx>=doneOf(topic);if(newDone)D.p[topic.id]=Math.min(topic.lessons.length,lesIdx+1);save();confetti();
  $('#ovH').textContent=stars===3?'Xuất sắc!':stars===2?'Giỏi lắm!':'Bé đã hoàn thành!';$('#ovS').innerHTML='⭐'.repeat(stars)+'<span class="off">'+'⭐'.repeat(3-stars)+'</span>';
  $('#ovP').textContent=lesIdx<last?(newDone?'Bé đã mở được bài mới!':'Bé làm lại bài này rất tốt!'):'Bé đã học hết chủ đề '+topic.t+'! Bài ôn tập có câu hỏi mới mỗi lần chơi.';
- $('#ovGo').textContent=lesIdx<last?'Bài tiếp theo':'Ôn tập tiếp';$('#ov').classList.add('on');if(D.sound)VO.sfx('vo_tay_chuc_mung');setTimeout(()=>{if($('#ov').classList.contains('on'))say([pickP(XONG),FIN[stars]])},1200)}
+ $('#ovGo').textContent=lesIdx<last?'Bài tiếp theo':'Ôn tập tiếp';$('#ov').classList.add('on');if(D.sound)VO.sfx('vo_tay_chuc_mung');const sp2=lesIdx<last?(newDone?'Bé đã mở được bài mới!':'Bé làm lại bài này rất tốt!'):'Bé đã học hết chủ đề '+topic.t+'!';
+ setTimeout(()=>{if($('#ov').classList.contains('on'))say([pickP(XONG),FIN[stars],sp2])},1200)}
 $('#ovGo').onclick=()=>{$('#ov').classList.remove('on');const last=topic.lessons.length-1;startLesson(topic,Math.min(lesIdx+1,last))};
 $('#ovAgain').onclick=()=>{$('#ov').classList.remove('on');paintTopic();go('topic')};
 
