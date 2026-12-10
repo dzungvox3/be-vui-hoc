@@ -1,5 +1,5 @@
 // Lưu app vào máy để chơi khi không có mạng. Tăng số phiên bản khi cập nhật app.
-const CACHE='bevuihoc-v24';
+const CACHE='bevuihoc-v25';
 // Hình, giọng, âm thanh để ở kho riêng, không xoá khi cập nhật app (đỡ phải tải lại)
 const MEDIA='bevuihoc-media-1';const isMedia=u=>/\/(giong|thu-vien|img|am-thanh)\//.test(new URL(u).pathname);
 const FILES=['./','./index.html','./manifest.json','./icon-180.png','./icon-192.png','./icon-512.png'];
