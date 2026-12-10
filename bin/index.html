@@ -449,7 +449,7 @@ async function intro(){const s=scene(TRIP.bg);s.insertAdjacentHTML('beforeend',`
  const b=document.createElement('div');b.className='center';b.style.paddingLeft='34%';b.innerHTML='<button class="go" id="start">Đi thôi!</button>';s.appendChild(b);
  instr=TRIP.hello;$('#bubble').textContent=TRIP.hello;setMood('happy');
  await new Promise(r=>$('#start').onclick=()=>{tone([[523,.1],[659,.1],[784,.2]]);b.remove();hop();talk(TRIP.hello).then(r)})}
-async function run(){const tok=++RUN;mistakes=0;$('#ov').classList.remove('on');STEPS=TRIP.steps();paintSteps(-1);cur=-1;await intro();if(tok!==RUN)return;
+async function run(){VO.pre([TRIP.bye,'Bé giỏi quá!','Đúng rồi!','Hoan hô bé!','Tuyệt vời!','Bé tinh mắt quá!','Bé làm tốt lắm!','Xuất sắc!','Bé nhanh tay quá!','Bin thích quá, bé giỏi ghê!','Bé thông minh quá!',1,2,3].map(x=>typeof x==='number'?'Bé được '+NUMW[x]+' ngôi sao và một hình dán '+TRIP.title+'!':x));const tok=++RUN;mistakes=0;$('#ov').classList.remove('on');STEPS=TRIP.steps();paintSteps(-1);cur=-1;await intro();if(tok!==RUN)return;
  for(let i=0;i<STEPS.length;i++){cur=i;paintSteps(i);let r;do{r=await stepP(STEPS[i][1]);if(tok!==RUN)return;busy=false;clearSel()}while(r==='restart');restartR=null;await wait(300);if(tok!==RUN)return}
  cur=STEPS.length;paintSteps(STEPS.length);finish()}
 function confetti(){const fx=$('#fx');const cs=['#ff5a4e','#ffc93c','#2f9be8','#57c46b','#8e24aa'];for(let i=0;i<50;i++){const e=document.createElement('i');e.style.left=rnd(100)+'vw';e.style.background=pick(cs);e.style.animationDelay=(Math.random()*.5)+'s';fx.appendChild(e)}setTimeout(()=>fx.innerHTML='',2400)}

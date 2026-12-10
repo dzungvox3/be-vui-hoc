@@ -641,7 +641,14 @@ const lesKey=(t,i)=>t.id+'#'+i;
 const doneOf=t=>(D.p||{})[t.id]||0;
 function buildLesson(){used=new Set();const seen=new Set();const L1=topic.lessons[lesIdx];const n=L1.n||(age==='mam'?5:7);const out=[];let guard=0;
  while(out.length<n&&guard++<80){let q=null;try{q=L1.gen()}catch(e){q=null}if(!q)continue;const kk=q.type+'|'+q.key;if(seen.has(kk)&&guard<60)continue;seen.add(kk);used.add(q.key);out.push(q)}return out}
-function startLesson(t,i){topic=t;lesIdx=i;qs=buildLesson();qi=0;mistakes=0;$('#playT').textContent=t.lessons[i].t;go('play');renderQ()}
+/* Tải sẵn hình và giọng của cả bài khi bé mở bài, để không phải chờ từng câu */
+const preImg=new Set();
+function preload(list){const parts=[];const walk=x=>{if(x==null)return;if(Array.isArray(x)){if(x.length===2&&typeof x[0]==='string'&&(x[1]==='en'||x[1]==='vi')){parts.push(x);return}x.forEach(walk);return}if(typeof x==='string'&&x.trim())parts.push(x)};
+ const srcs=new Set();
+ list.forEach(q=>{walk(q.speak);walk(q.right);walk(q.wrong);(q.opts||[]).forEach(o=>walk(o.wrong));(q.items||[]).forEach(x=>{if(x.n)walk(x.n)});
+  const j=JSON.stringify(q);(j.match(EMORE)||[]).forEach(m=>{const k=EMO[m.replace(/\uFE0F/g,'')];if(k)srcs.add(TV(k))});(j.match(/thu-vien\/[\w\-\/]+\.webp/g)||[]).forEach(x=>srcs.add(x))});
+ if(D.sound)VO.pre(parts);srcs.forEach(u=>{if(preImg.has(u))return;preImg.add(u);const im=new Image();im.decoding='async';im.src=u})}
+function startLesson(t,i){topic=t;lesIdx=i;qs=buildLesson();qi=0;mistakes=0;preload(qs);$('#playT').textContent=t.lessons[i].t;go('play');renderQ()}
 function paintProg(){$('#prog').innerHTML=qs.map((_,i)=>`<i class="${i<qi?'d':i===qi?'c':''}"></i>`).join('')}
 const SAY='<button class="say" aria-label="Nghe lại"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="#1d2a3a"/><path d="M16 8.5a5 5 0 010 7M19 5.5a9 9 0 010 13"/></svg></button>';
 function head(st,ask,speak,show){st.innerHTML=`<div class="ask">${SAY}<span></span></div>${show||''}`;st.querySelector('.ask span').textContent=ask;st.querySelector('.say').onclick=()=>say(speak);say(speak)}
@@ -737,6 +744,7 @@ addEventListener('pagehide',save);document.addEventListener('visibilitychange',s
 if(D.day!==today()){D.day=today();D.used=0;D.total=0;D.locked=false;save()}
 if(D.locked){$('#lock').classList.add('on');setInert(true)}
 paintStars();paintParent();paintTimer();setTimeout(checkVoice,1500);
+setTimeout(()=>{if(D.sound)VO.pre([].concat(PRAISE0,TRYAG,XONG,Object.values(FIN)))},2500);
 try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 }
 </script>
