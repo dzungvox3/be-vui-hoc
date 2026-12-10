@@ -202,7 +202,7 @@ let thinkT=0;
 function setMood(m){const b=$('#bin');clearTimeout(thinkT);if(m==='happy')thinkT=setTimeout(()=>setMood('think'),6000);b.dataset.m=m;if(!b._hold)b.querySelector('img').src='img/'+(POSE[m]||'bin_wave')+'.webp'}
 function hop(){const b=$('#bin');b.classList.remove('hop','sad');void b.offsetWidth;b.classList.add('hop');b._hold=1;b.querySelector('img').src='img/bin_jump.webp';clearTimeout(b._ht);b._ht=setTimeout(()=>{b._hold=0;setMood(b.dataset.m)},1100)}
 function sad(){const b=$('#bin');b.classList.remove('hop','sad');void b.offsetWidth;b.classList.add('sad');b._hold=0;setMood('sad');b._hold=1;clearTimeout(b._ht);b._ht=setTimeout(()=>{b._hold=0;setMood(syn&&syn.speaking?'talk':'happy')},1400)}
-let instr='';function talk(t,keep){instr=t;$('#bubble').textContent=t;return say(t,keep)}
+let instr='';function talk(t,keep){instr=t;$('#bubble').textContent=[].concat(t).join(' ');return say(t,keep)}
 $('#bin').innerHTML='<img src="img/bin_wave.webp" alt="Nghé Bin" draggable="false">';$('#bin').onclick=()=>{if(instr){hop();say(instr)}};
 
 /* ---------- Khung cảnh ---------- */
@@ -237,7 +237,7 @@ const hit=(t,x,y)=>{const r=t.getBoundingClientRect();return x>=r.left-10&&x<=r.
 const clearSel=()=>{if(selected)selected.classList.remove('sel');selected=null};
 const back=el=>{clearSel();el.style.transform='';el.classList.add('no');setTimeout(()=>el.classList.remove('no'),420)};
 let mistakes=0,missUntil=0;
-const miss=(msg,el)=>{if(Date.now()<missUntil){if(el)back(el);return}missUntil=Date.now()+700;if(!(el&&el._missed)){mistakes++;if(el)el._missed=1}boop();sad();if(el)back(el);$('#bubble').textContent=msg;say(msg)};
+const miss=(msg,el)=>{if(Date.now()<missUntil){if(el)back(el);return}missUntil=Date.now()+700;if(!(el&&el._missed)){mistakes++;if(el)el._missed=1}boop();sad();if(el)back(el);$('#bubble').textContent=[].concat(msg).join(' ');say(msg)};
 const praise=()=>pick(['Bé giỏi quá!','Đúng rồi!','Hoan hô bé!','Tuyệt vời!','Bé tinh mắt quá!','Bé làm tốt lắm!','Xuất sắc!','Bé nhanh tay quá!','Bin thích quá, bé giỏi ghê!','Bé thông minh quá!']);
 
 /* Hình dễ nhầm với nhau: không cho xuất hiện cùng lúc */
@@ -259,7 +259,7 @@ function mFind(c){const tk=RUN;const s=scene(c.bg);const tg=c.target||pick(c.poo
  return new Promise(res=>{list.forEach((x,i)=>{const [px,py]=slots(c.bg)[i];const b=item(s,x[0],px,py,x[1]);b._pos=()=>slots(c.bg)[i];b.dataset.ok=x[0]===tg[0]?1:0;
   onTap(b,()=>{if(busy||b.classList.contains('gone'))return;if(x[0]===tg[0]){got++;pip(got);b.classList.add('gone');flyTo(b,chip);$('#cnt').textContent=got;say(NUMW[got]);
     if(got===k){busy=true;setTimeout(async()=>{if(tk!==RUN)return;ding();hop();await talk(c.done(NUMW[k],tg[1]));if(tk===RUN){busy=false;res()}},500)}}
-   else miss('Ồ, đây là '+x[1]+'. Mình đang tìm '+tg[1]+' cơ!',b)})})})}
+   else miss(['Ồ, đây là '+x[1]+'.','Mình đang tìm '+tg[1]+' cơ!'],b)})})})}
 
 /* Hộp đích ở phía dưới (giỏ, thùng, tủ, hộp màu, mâm) */
 function boxes(s,defs){const n=defs.length;
@@ -456,7 +456,7 @@ function confetti(){const fx=$('#fx');const cs=['#ff5a4e','#ffc93c','#2f9be8','#
 function finish(){const st=mistakes===0?3:mistakes<=3?2:1;$('#ovS').innerHTML=stars(st);$('#ovBin').innerHTML='<img src="img/bin_jump.webp" alt="" style="height:100%;object-fit:contain">';
  $('#stk').innerHTML=`<img src="img/${TRIP.pose}.webp" alt="Hình dán ${TRIP.title}">`;$('#tip').textContent=' '+pick(TRIP.tips);
  $('#ov').classList.add('on');confetti();VO.sfx('vo_tay_chuc_mung');const r=DB.trips[TRIP.id]||{best:0,done:0};r.best=Math.max(r.best,st);r.done++;DB.trips[TRIP.id]=r;saveDB();
- talk(TRIP.bye+' Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!')}
+ talk([TRIP.bye,'Bé được '+NUMW[st]+' ngôi sao và một hình dán '+TRIP.title+'!'])}
 function startTrip(id){TRIP=TRIPS.find(t=>t.id===id);if(!TRIP)return;preload(TRIP);$('#tripH').textContent=TRIP.title;show('tripS');try{if(history.state&&history.state.trip)history.replaceState({trip:id},'');else history.pushState({trip:id},'')}catch(e){}run()}
 addEventListener('popstate',()=>{if(TRIP)goMap()});
 $('#toMap').onclick=()=>goMap();

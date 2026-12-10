@@ -1,0 +1,4612 @@
+[
+{
+"k": "a7dba6a4",
+"text": "Hoan hô! Bé giúp Bin đi chợ xong rồi.",
+"lang": "vi"
+},
+{
+"k": "5282a443",
+"text": "Bé được một ngôi sao và một hình dán Bin đi chợ!",
+"lang": "vi"
+},
+{
+"k": "f301a137",
+"text": "Bé được hai ngôi sao và một hình dán Bin đi chợ!",
+"lang": "vi"
+},
+{
+"k": "09e547cc",
+"text": "Bé được ba ngôi sao và một hình dán Bin đi chợ!",
+"lang": "vi"
+},
+{
+"k": "36ba12a6",
+"text": "Hoan hô! Nhà Bin gọn gàng sạch sẽ rồi.",
+"lang": "vi"
+},
+{
+"k": "160ebed0",
+"text": "Bé được một ngôi sao và một hình dán Bin ở nhà!",
+"lang": "vi"
+},
+{
+"k": "9826fe5c",
+"text": "Bé được hai ngôi sao và một hình dán Bin ở nhà!",
+"lang": "vi"
+},
+{
+"k": "106608a5",
+"text": "Bé được ba ngôi sao và một hình dán Bin ở nhà!",
+"lang": "vi"
+},
+{
+"k": "32a2205a",
+"text": "Hoan hô! Hôm nay bé học giỏi lắm. Cô giáo khen bé đấy!",
+"lang": "vi"
+},
+{
+"k": "4ff29076",
+"text": "Bé được một ngôi sao và một hình dán Bin đến lớp!",
+"lang": "vi"
+},
+{
+"k": "9699cc1a",
+"text": "Bé được hai ngôi sao và một hình dán Bin đến lớp!",
+"lang": "vi"
+},
+{
+"k": "3af04953",
+"text": "Bé được ba ngôi sao và một hình dán Bin đến lớp!",
+"lang": "vi"
+},
+{
+"k": "ac6516d3",
+"text": "Hoan hô! Chuyến đi sở thú thật vui. Các bạn thú cảm ơn bé!",
+"lang": "vi"
+},
+{
+"k": "8106bd03",
+"text": "Bé được một ngôi sao và một hình dán Bin đi sở thú!",
+"lang": "vi"
+},
+{
+"k": "429ed9bf",
+"text": "Bé được hai ngôi sao và một hình dán Bin đi sở thú!",
+"lang": "vi"
+},
+{
+"k": "cdc90792",
+"text": "Bé được ba ngôi sao và một hình dán Bin đi sở thú!",
+"lang": "vi"
+},
+{
+"k": "422e8538",
+"text": "Hoan hô! Bé chơi ở biển thật giỏi.",
+"lang": "vi"
+},
+{
+"k": "446cf177",
+"text": "Bé được một ngôi sao và một hình dán Bin đi biển!",
+"lang": "vi"
+},
+{
+"k": "460988cb",
+"text": "Bé được hai ngôi sao và một hình dán Bin đi biển!",
+"lang": "vi"
+},
+{
+"k": "b014ffca",
+"text": "Bé được ba ngôi sao và một hình dán Bin đi biển!",
+"lang": "vi"
+},
+{
+"k": "693d73e2",
+"text": "Mẹ cần mua hai quả xoài. Bé tìm giúp Bin hai quả xoài trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "7b88eafb",
+"text": "Đủ hai quả xoài rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "f8b18796",
+"text": "Mẹ cần mua bốn quả xoài. Bé tìm giúp Bin bốn quả xoài trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "b362e3ae",
+"text": "Đủ bốn quả xoài rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "966af364",
+"text": "Mình đang tìm quả xoài cơ!",
+"lang": "vi"
+},
+{
+"k": "7b133b77",
+"text": "Ồ, đây là quả cam.",
+"lang": "vi"
+},
+{
+"k": "ff6baeae",
+"text": "Ồ, đây là quả táo.",
+"lang": "vi"
+},
+{
+"k": "a8cef77d",
+"text": "Ồ, đây là nải chuối.",
+"lang": "vi"
+},
+{
+"k": "eb73f110",
+"text": "Ồ, đây là quả xoài.",
+"lang": "vi"
+},
+{
+"k": "2a9db633",
+"text": "Ồ, đây là chùm nho.",
+"lang": "vi"
+},
+{
+"k": "9871dc00",
+"text": "Ồ, đây là quả dứa.",
+"lang": "vi"
+},
+{
+"k": "30eb5b05",
+"text": "Ồ, đây là quả thanh long.",
+"lang": "vi"
+},
+{
+"k": "e4f67a41",
+"text": "Ồ, đây là quả dưa hấu.",
+"lang": "vi"
+},
+{
+"k": "16444ab5",
+"text": "Ồ, đây là củ cà rốt.",
+"lang": "vi"
+},
+{
+"k": "932476e3",
+"text": "Ồ, đây là bắp ngô.",
+"lang": "vi"
+},
+{
+"k": "0d42738e",
+"text": "Ồ, đây là củ khoai tây.",
+"lang": "vi"
+},
+{
+"k": "2c8d086f",
+"text": "Ồ, đây là bông súp lơ xanh.",
+"lang": "vi"
+},
+{
+"k": "6a0ddbfe",
+"text": "Ồ, đây là mớ rau cải.",
+"lang": "vi"
+},
+{
+"k": "0b569353",
+"text": "Ồ, đây là mớ rau muống.",
+"lang": "vi"
+},
+{
+"k": "72cb271b",
+"text": "Ồ, đây là quả bí đỏ.",
+"lang": "vi"
+},
+{
+"k": "08e2b087",
+"text": "Quả cam",
+"lang": "vi"
+},
+{
+"k": "2638fc80",
+"text": "Quả táo",
+"lang": "vi"
+},
+{
+"k": "7bba3d05",
+"text": "Nải chuối",
+"lang": "vi"
+},
+{
+"k": "cdc0491a",
+"text": "Quả xoài",
+"lang": "vi"
+},
+{
+"k": "2ad04cc3",
+"text": "Chùm nho",
+"lang": "vi"
+},
+{
+"k": "7b75e6e2",
+"text": "Quả dứa",
+"lang": "vi"
+},
+{
+"k": "c8694acd",
+"text": "Quả thanh long",
+"lang": "vi"
+},
+{
+"k": "10b1d8f9",
+"text": "Quả dưa hấu",
+"lang": "vi"
+},
+{
+"k": "7025425d",
+"text": "Củ cà rốt",
+"lang": "vi"
+},
+{
+"k": "53badfd3",
+"text": "Bắp ngô",
+"lang": "vi"
+},
+{
+"k": "d63c92b8",
+"text": "Củ khoai tây",
+"lang": "vi"
+},
+{
+"k": "23791a7f",
+"text": "Bông súp lơ xanh",
+"lang": "vi"
+},
+{
+"k": "847a21f0",
+"text": "Mớ rau cải",
+"lang": "vi"
+},
+{
+"k": "8376b50b",
+"text": "Mớ rau muống",
+"lang": "vi"
+},
+{
+"k": "315d2dd3",
+"text": "Quả bí đỏ",
+"lang": "vi"
+},
+{
+"k": "7a2bd0f9",
+"text": "Mẹ cần mua hai bông súp lơ xanh. Bé tìm giúp Bin hai bông súp lơ xanh nhé!",
+"lang": "vi"
+},
+{
+"k": "d69457b6",
+"text": "Đủ hai bông súp lơ xanh rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "a46b1a29",
+"text": "Mẹ cần mua ba bông súp lơ xanh. Bé tìm giúp Bin ba bông súp lơ xanh nhé!",
+"lang": "vi"
+},
+{
+"k": "35cecfbb",
+"text": "Đủ ba bông súp lơ xanh rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "815f3ad1",
+"text": "Mình đang tìm bông súp lơ xanh cơ!",
+"lang": "vi"
+},
+{
+"k": "a6535af4",
+"text": "Quả cam là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "03b1a16c",
+"text": "Quả cam là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "f9e3e9c1",
+"text": "Quả táo là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "bf4c1c69",
+"text": "Quả táo là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "3383849e",
+"text": "Nải chuối là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "5f448a0e",
+"text": "Nải chuối là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "84904418",
+"text": "Chùm nho là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "f9499480",
+"text": "Chùm nho là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "e8e5e726",
+"text": "Củ cà rốt là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "7410b2d6",
+"text": "Củ cà rốt là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "83340769",
+"text": "Củ khoai tây là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "1637b111",
+"text": "Củ khoai tây là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "a92972d1",
+"text": "Mớ rau cải là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "87ecedb9",
+"text": "Mớ rau cải là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "ac37d330",
+"text": "Mớ rau muống là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "25091a78",
+"text": "Mớ rau muống là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "f72da524",
+"text": "Mẹ cần mua một quả trứng. Bé kéo từng quả trứng vào giỏ, vừa kéo vừa đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "ed81ebda",
+"text": "Đủ một quả trứng rồi! Bé đếm giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "20740bc5",
+"text": "Đủ một quả rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "d180aa11",
+"text": "Đủ hai quả rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "4817ae83",
+"text": "Mẹ cần mua ba quả trứng. Bé kéo từng quả trứng vào giỏ, vừa kéo vừa đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "8ca34589",
+"text": "Đủ ba quả trứng rồi! Bé đếm giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "b300d024",
+"text": "Đủ ba quả rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "b04ef6c0",
+"text": "Đủ bốn quả rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "d07453fd",
+"text": "Đủ năm quả rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "65f2df22",
+"text": "Đủ sáu quả rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "f8ae8700",
+"text": "Chưa đúng. Bé chạm vào từng quả để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "8d9d00a9",
+"text": "Chưa đúng. Bé nhìn kỹ, quả nào to nhất?",
+"lang": "vi"
+},
+{
+"k": "c08a2f63",
+"text": "Chưa đúng. Bé nhìn kỹ, quả nào nhỏ nhất?",
+"lang": "vi"
+},
+{
+"k": "7c585dfa",
+"text": "Mẹ cần mua ba quả táo. Bé tìm giúp Bin ba quả táo trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "787d9660",
+"text": "Đủ ba quả táo rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "655b41c0",
+"text": "Mẹ cần mua bốn quả táo. Bé tìm giúp Bin bốn quả táo trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "5a98120c",
+"text": "Đủ bốn quả táo rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "85af44dc",
+"text": "Mình đang tìm quả táo cơ!",
+"lang": "vi"
+},
+{
+"k": "523fb893",
+"text": "Mẹ cần mua hai củ cà rốt. Bé tìm giúp Bin hai củ cà rốt nhé!",
+"lang": "vi"
+},
+{
+"k": "68f876f6",
+"text": "Đủ hai củ cà rốt rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "3fe32e91",
+"text": "Mẹ cần mua ba củ cà rốt. Bé tìm giúp Bin ba củ cà rốt nhé!",
+"lang": "vi"
+},
+{
+"k": "8793ff99",
+"text": "Đủ ba củ cà rốt rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "6e03d4a1",
+"text": "Mẹ cần mua bốn củ cà rốt. Bé tìm giúp Bin bốn củ cà rốt nhé!",
+"lang": "vi"
+},
+{
+"k": "1762008d",
+"text": "Đủ bốn củ cà rốt rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "12809f7d",
+"text": "Mình đang tìm củ cà rốt cơ!",
+"lang": "vi"
+},
+{
+"k": "bf40bc01",
+"text": "Mẹ cần mua bốn mớ rau muống. Bé tìm giúp Bin bốn mớ rau muống nhé!",
+"lang": "vi"
+},
+{
+"k": "4bf16703",
+"text": "Đủ bốn mớ rau muống rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "cc649d51",
+"text": "Mình đang tìm mớ rau muống cơ!",
+"lang": "vi"
+},
+{
+"k": "c1a1f39a",
+"text": "Mẹ cần mua ba chùm nho. Bé tìm giúp Bin ba chùm nho trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "d56db7bb",
+"text": "Đủ ba chùm nho rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "cb314bd2",
+"text": "Mẹ cần mua bốn chùm nho. Bé tìm giúp Bin bốn chùm nho trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "164c978f",
+"text": "Đủ bốn chùm nho rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "cbf58629",
+"text": "Mình đang tìm chùm nho cơ!",
+"lang": "vi"
+},
+{
+"k": "fd1dea01",
+"text": "Mẹ cần mua ba bắp ngô. Bé tìm giúp Bin ba bắp ngô nhé!",
+"lang": "vi"
+},
+{
+"k": "7cd1ab43",
+"text": "Đủ ba bắp ngô rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "c62fd909",
+"text": "Mẹ cần mua bốn bắp ngô. Bé tìm giúp Bin bốn bắp ngô nhé!",
+"lang": "vi"
+},
+{
+"k": "5b42f7f7",
+"text": "Đủ bốn bắp ngô rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "d25d0853",
+"text": "Mình đang tìm bắp ngô cơ!",
+"lang": "vi"
+},
+{
+"k": "808109fc",
+"text": "Mẹ cần mua hai nải chuối. Bé tìm giúp Bin hai nải chuối trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "77b2136a",
+"text": "Đủ hai nải chuối rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "663ddbe6",
+"text": "Mẹ cần mua bốn nải chuối. Bé tìm giúp Bin bốn nải chuối trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "9c83c3f1",
+"text": "Đủ bốn nải chuối rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "6f71aa95",
+"text": "Mình đang tìm nải chuối cơ!",
+"lang": "vi"
+},
+{
+"k": "df52223f",
+"text": "Mẹ cần mua hai quả bí đỏ. Bé tìm giúp Bin hai quả bí đỏ nhé!",
+"lang": "vi"
+},
+{
+"k": "b4a9399c",
+"text": "Đủ hai quả bí đỏ rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "da54ed41",
+"text": "Mẹ cần mua ba quả bí đỏ. Bé tìm giúp Bin ba quả bí đỏ nhé!",
+"lang": "vi"
+},
+{
+"k": "44430e17",
+"text": "Đủ ba quả bí đỏ rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "a5ac2461",
+"text": "Mẹ cần mua bốn quả bí đỏ. Bé tìm giúp Bin bốn quả bí đỏ nhé!",
+"lang": "vi"
+},
+{
+"k": "cf5a38e3",
+"text": "Đủ bốn quả bí đỏ rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "904e0047",
+"text": "Mình đang tìm quả bí đỏ cơ!",
+"lang": "vi"
+},
+{
+"k": "76fae9a6",
+"text": "Mẹ cần mua hai quả dứa. Bé tìm giúp Bin hai quả dứa trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "7d0fd799",
+"text": "Đủ hai quả dứa rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "81c46126",
+"text": "Mẹ cần mua ba quả dứa. Bé tìm giúp Bin ba quả dứa trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "2a5edfea",
+"text": "Đủ ba quả dứa rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "804d0e50",
+"text": "Mẹ cần mua bốn quả dứa. Bé tìm giúp Bin bốn quả dứa trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "1d724f6e",
+"text": "Đủ bốn quả dứa rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "a2622502",
+"text": "Mình đang tìm quả dứa cơ!",
+"lang": "vi"
+},
+{
+"k": "e7ac9090",
+"text": "Mẹ cần mua hai quả cam. Bé tìm giúp Bin hai quả cam trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "17974940",
+"text": "Đủ hai quả cam rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "bdedf422",
+"text": "Mẹ cần mua ba quả cam. Bé tìm giúp Bin ba quả cam trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "b5cd9f67",
+"text": "Đủ ba quả cam rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "bad3b3d7",
+"text": "Mình đang tìm quả cam cơ!",
+"lang": "vi"
+},
+{
+"k": "16978ed0",
+"text": "Mẹ cần mua hai quả dưa hấu. Bé tìm giúp Bin hai quả dưa hấu trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "6e9010aa",
+"text": "Đủ hai quả dưa hấu rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "f6dd77ae",
+"text": "Mẹ cần mua ba quả dưa hấu. Bé tìm giúp Bin ba quả dưa hấu trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "0a8bbd39",
+"text": "Đủ ba quả dưa hấu rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "bc3adebe",
+"text": "Mẹ cần mua bốn quả dưa hấu. Bé tìm giúp Bin bốn quả dưa hấu trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "cd81712d",
+"text": "Đủ bốn quả dưa hấu rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "2c9d8c6d",
+"text": "Mình đang tìm quả dưa hấu cơ!",
+"lang": "vi"
+},
+{
+"k": "20b7c10d",
+"text": "Mẹ cần mua hai mớ rau cải. Bé tìm giúp Bin hai mớ rau cải nhé!",
+"lang": "vi"
+},
+{
+"k": "6714b629",
+"text": "Đủ hai mớ rau cải rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "3ed53d53",
+"text": "Mẹ cần mua ba mớ rau cải. Bé tìm giúp Bin ba mớ rau cải nhé!",
+"lang": "vi"
+},
+{
+"k": "cdf3da34",
+"text": "Đủ ba mớ rau cải rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "1771ca6a",
+"text": "Mình đang tìm mớ rau cải cơ!",
+"lang": "vi"
+},
+{
+"k": "130d33f1",
+"text": "Mẹ cần mua hai củ khoai tây. Bé tìm giúp Bin hai củ khoai tây nhé!",
+"lang": "vi"
+},
+{
+"k": "b64fade1",
+"text": "Đủ hai củ khoai tây rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "11c0c5bf",
+"text": "Mẹ cần mua ba củ khoai tây. Bé tìm giúp Bin ba củ khoai tây nhé!",
+"lang": "vi"
+},
+{
+"k": "82bc65e0",
+"text": "Đủ ba củ khoai tây rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "1a66450e",
+"text": "Mình đang tìm củ khoai tây cơ!",
+"lang": "vi"
+},
+{
+"k": "efaa943e",
+"text": "Mẹ cần mua hai quả thanh long. Bé tìm giúp Bin hai quả thanh long trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "0a57da50",
+"text": "Đủ hai quả thanh long rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "cfbdcc42",
+"text": "Mẹ cần mua bốn quả thanh long. Bé tìm giúp Bin bốn quả thanh long trong sạp hàng nhé!",
+"lang": "vi"
+},
+{
+"k": "7f5c6cb5",
+"text": "Đủ bốn quả thanh long rồi! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "b6dcca57",
+"text": "Mình đang tìm quả thanh long cơ!",
+"lang": "vi"
+},
+{
+"k": "fbc7178d",
+"text": "Con gấu bông",
+"lang": "vi"
+},
+{
+"k": "b52f9672",
+"text": "Con gấu bông là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "88f36313",
+"text": "Con gấu bông là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "632a4574",
+"text": "Quả bóng",
+"lang": "vi"
+},
+{
+"k": "a00822c5",
+"text": "Quả bóng là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "b45860ae",
+"text": "Quả bóng là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "c53556bc",
+"text": "Chiếc ô tô đồ chơi",
+"lang": "vi"
+},
+{
+"k": "b334a03d",
+"text": "Chiếc ô tô đồ chơi là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "1f9ad416",
+"text": "Chiếc ô tô đồ chơi là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "8eb8d901",
+"text": "Bộ khối gỗ",
+"lang": "vi"
+},
+{
+"k": "16872e2e",
+"text": "Bộ khối gỗ là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "6b197ebf",
+"text": "Bộ khối gỗ là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "34676027",
+"text": "Cái áo phông",
+"lang": "vi"
+},
+{
+"k": "6c4355c8",
+"text": "Cái áo phông là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "17a20355",
+"text": "Cái áo phông là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "48643e2e",
+"text": "Cái quần đùi",
+"lang": "vi"
+},
+{
+"k": "dffdb393",
+"text": "Cái quần đùi là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "10938cf0",
+"text": "Cái quần đùi là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "ef1db535",
+"text": "Đôi tất",
+"lang": "vi"
+},
+{
+"k": "b2576bca",
+"text": "Đôi tất là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "e67527db",
+"text": "Đôi tất là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "0c5bea35",
+"text": "Cái mũ len",
+"lang": "vi"
+},
+{
+"k": "960de2ca",
+"text": "Cái mũ len là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "a045f4db",
+"text": "Cái mũ len là đồ để mặc. Bé cất vào tủ quần áo nhé",
+"lang": "vi"
+},
+{
+"k": "35b98b1f",
+"text": "khăn mặt",
+"lang": "vi"
+},
+{
+"k": "61071b31",
+"text": "Khăn mặt không dùng để rửa mặt. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "e3dac7f9",
+"text": "Khăn mặt không dùng để ăn sáng. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "9fcc2a03",
+"text": "bát cháo",
+"lang": "vi"
+},
+{
+"k": "05c03305",
+"text": "Bát cháo không dùng để rửa mặt. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "acb89d75",
+"text": "Bát cháo không dùng để ăn sáng. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "f89cd1a6",
+"text": "Mẹ nhờ bé tìm hai con gấu bông trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "f83830e2",
+"text": "Bé tìm đủ hai con gấu bông rồi!",
+"lang": "vi"
+},
+{
+"k": "d0b8925f",
+"text": "Mẹ nhờ bé tìm ba con gấu bông trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "b488b553",
+"text": "Bé tìm đủ ba con gấu bông rồi!",
+"lang": "vi"
+},
+{
+"k": "95bf4bbb",
+"text": "Mẹ nhờ bé tìm bốn con gấu bông trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "69eb2541",
+"text": "Bé tìm đủ bốn con gấu bông rồi!",
+"lang": "vi"
+},
+{
+"k": "8a228583",
+"text": "Mình đang tìm con gấu bông cơ!",
+"lang": "vi"
+},
+{
+"k": "a933ddd7",
+"text": "Mẹ nhờ bé tìm hai quả bóng trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "9a25e795",
+"text": "Bé tìm đủ hai quả bóng rồi!",
+"lang": "vi"
+},
+{
+"k": "b639a93e",
+"text": "Mẹ nhờ bé tìm ba quả bóng trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "5c2a5550",
+"text": "Bé tìm đủ ba quả bóng rồi!",
+"lang": "vi"
+},
+{
+"k": "10555502",
+"text": "Mẹ nhờ bé tìm bốn quả bóng trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "fa02eb26",
+"text": "Bé tìm đủ bốn quả bóng rồi!",
+"lang": "vi"
+},
+{
+"k": "f67d495e",
+"text": "Mình đang tìm quả bóng cơ!",
+"lang": "vi"
+},
+{
+"k": "cdfcab13",
+"text": "Mẹ nhờ bé tìm hai chiếc ô tô đồ chơi trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "5c626d1d",
+"text": "Bé tìm đủ hai chiếc ô tô đồ chơi rồi!",
+"lang": "vi"
+},
+{
+"k": "d0535c76",
+"text": "Mẹ nhờ bé tìm ba chiếc ô tô đồ chơi trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "1d887eac",
+"text": "Bé tìm đủ ba chiếc ô tô đồ chơi rồi!",
+"lang": "vi"
+},
+{
+"k": "3c3127a2",
+"text": "Mẹ nhờ bé tìm bốn chiếc ô tô đồ chơi trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "6f769222",
+"text": "Bé tìm đủ bốn chiếc ô tô đồ chơi rồi!",
+"lang": "vi"
+},
+{
+"k": "1600cc42",
+"text": "Mình đang tìm chiếc ô tô đồ chơi cơ!",
+"lang": "vi"
+},
+{
+"k": "c3301d0a",
+"text": "Mẹ nhờ bé tìm hai bộ khối gỗ trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "b01983be",
+"text": "Bé tìm đủ hai bộ khối gỗ rồi!",
+"lang": "vi"
+},
+{
+"k": "a1dea2ab",
+"text": "Mẹ nhờ bé tìm bốn bộ khối gỗ trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "9e5925d9",
+"text": "Bé tìm đủ bốn bộ khối gỗ rồi!",
+"lang": "vi"
+},
+{
+"k": "48bd343b",
+"text": "Mình đang tìm bộ khối gỗ cơ!",
+"lang": "vi"
+},
+{
+"k": "bc67b209",
+"text": "Mẹ nhờ bé tìm ba cái áo phông trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "55c3af7d",
+"text": "Bé tìm đủ ba cái áo phông rồi!",
+"lang": "vi"
+},
+{
+"k": "3f65e275",
+"text": "Mẹ nhờ bé tìm bốn cái áo phông trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "fa457087",
+"text": "Bé tìm đủ bốn cái áo phông rồi!",
+"lang": "vi"
+},
+{
+"k": "ad989151",
+"text": "Mình đang tìm cái áo phông cơ!",
+"lang": "vi"
+},
+{
+"k": "25441f45",
+"text": "Mẹ nhờ bé tìm hai cái quần đùi trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "9871b8db",
+"text": "Bé tìm đủ hai cái quần đùi rồi!",
+"lang": "vi"
+},
+{
+"k": "c8d5af44",
+"text": "Mẹ nhờ bé tìm ba cái quần đùi trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "a59a3d7e",
+"text": "Bé tìm đủ ba cái quần đùi rồi!",
+"lang": "vi"
+},
+{
+"k": "327dbf58",
+"text": "Mẹ nhờ bé tìm bốn cái quần đùi trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "53ab5acc",
+"text": "Bé tìm đủ bốn cái quần đùi rồi!",
+"lang": "vi"
+},
+{
+"k": "fd63ea7c",
+"text": "Mình đang tìm cái quần đùi cơ!",
+"lang": "vi"
+},
+{
+"k": "57f4677c",
+"text": "Mẹ nhờ bé tìm ba đôi tất trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "df7fd614",
+"text": "Bé tìm đủ ba đôi tất rồi!",
+"lang": "vi"
+},
+{
+"k": "a39bba70",
+"text": "Mẹ nhờ bé tìm bốn đôi tất trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "d816270a",
+"text": "Bé tìm đủ bốn đôi tất rồi!",
+"lang": "vi"
+},
+{
+"k": "61c3454a",
+"text": "Mình đang tìm đôi tất cơ!",
+"lang": "vi"
+},
+{
+"k": "ef739da2",
+"text": "Mẹ nhờ bé tìm hai cái mũ len trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "cf36d0ca",
+"text": "Bé tìm đủ hai cái mũ len rồi!",
+"lang": "vi"
+},
+{
+"k": "507de77b",
+"text": "Mẹ nhờ bé tìm ba cái mũ len trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "44d8291f",
+"text": "Bé tìm đủ ba cái mũ len rồi!",
+"lang": "vi"
+},
+{
+"k": "21625177",
+"text": "Mẹ nhờ bé tìm bốn cái mũ len trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "a644a711",
+"text": "Bé tìm đủ bốn cái mũ len rồi!",
+"lang": "vi"
+},
+{
+"k": "31a1f273",
+"text": "Mình đang tìm cái mũ len cơ!",
+"lang": "vi"
+},
+{
+"k": "1b645204",
+"text": "Mẹ nhờ bé tìm hai cái bàn chải đánh răng trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "4815f0d8",
+"text": "Bé tìm đủ hai cái bàn chải đánh răng rồi!",
+"lang": "vi"
+},
+{
+"k": "46690651",
+"text": "Mẹ nhờ bé tìm ba cái bàn chải đánh răng trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "b9813dd1",
+"text": "Bé tìm đủ ba cái bàn chải đánh răng rồi!",
+"lang": "vi"
+},
+{
+"k": "41429d9d",
+"text": "Mình đang tìm cái bàn chải đánh răng cơ!",
+"lang": "vi"
+},
+{
+"k": "a045106c",
+"text": "Mẹ nhờ bé tìm hai cái cốc trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "d19177fe",
+"text": "Bé tìm đủ hai cái cốc rồi!",
+"lang": "vi"
+},
+{
+"k": "fe92b1bb",
+"text": "Mẹ nhờ bé tìm bốn cái cốc trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "46578653",
+"text": "Bé tìm đủ bốn cái cốc rồi!",
+"lang": "vi"
+},
+{
+"k": "5af5b515",
+"text": "Mình đang tìm cái cốc cơ!",
+"lang": "vi"
+},
+{
+"k": "10ea1a61",
+"text": "Mẹ nhờ bé tìm hai cái khăn mặt trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "997b62c7",
+"text": "Bé tìm đủ hai cái khăn mặt rồi!",
+"lang": "vi"
+},
+{
+"k": "3ad7da88",
+"text": "Mẹ nhờ bé tìm ba cái khăn mặt trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "bb53407a",
+"text": "Bé tìm đủ ba cái khăn mặt rồi!",
+"lang": "vi"
+},
+{
+"k": "3568e434",
+"text": "Mẹ nhờ bé tìm bốn cái khăn mặt trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "2a42d5c0",
+"text": "Bé tìm đủ bốn cái khăn mặt rồi!",
+"lang": "vi"
+},
+{
+"k": "1e983328",
+"text": "Mình đang tìm cái khăn mặt cơ!",
+"lang": "vi"
+},
+{
+"k": "4c3b2826",
+"text": "Mẹ nhờ bé tìm hai cái bát trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "a4c97554",
+"text": "Bé tìm đủ hai cái bát rồi!",
+"lang": "vi"
+},
+{
+"k": "2c616199",
+"text": "Mẹ nhờ bé tìm ba cái bát trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "5d56cbd3",
+"text": "Bé tìm đủ ba cái bát rồi!",
+"lang": "vi"
+},
+{
+"k": "58b76cb5",
+"text": "Mẹ nhờ bé tìm bốn cái bát trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "e14b67d9",
+"text": "Bé tìm đủ bốn cái bát rồi!",
+"lang": "vi"
+},
+{
+"k": "6e040c9b",
+"text": "Mình đang tìm cái bát cơ!",
+"lang": "vi"
+},
+{
+"k": "dce3cc6b",
+"text": "Mẹ nhờ bé tìm hai đôi đũa trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "57a7cf93",
+"text": "Bé tìm đủ hai đôi đũa rồi!",
+"lang": "vi"
+},
+{
+"k": "e9a7329c",
+"text": "Mẹ nhờ bé tìm ba đôi đũa trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "c1f68da4",
+"text": "Bé tìm đủ ba đôi đũa rồi!",
+"lang": "vi"
+},
+{
+"k": "d6d892a8",
+"text": "Mẹ nhờ bé tìm bốn đôi đũa trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "0fbab5aa",
+"text": "Bé tìm đủ bốn đôi đũa rồi!",
+"lang": "vi"
+},
+{
+"k": "9f0c6cca",
+"text": "Mình đang tìm đôi đũa cơ!",
+"lang": "vi"
+},
+{
+"k": "569ee95c",
+"text": "Mẹ nhờ bé tìm hai cái thìa trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "006e8a74",
+"text": "Bé tìm đủ hai cái thìa rồi!",
+"lang": "vi"
+},
+{
+"k": "59d74645",
+"text": "Mẹ nhờ bé tìm bốn cái thìa trong phòng. Bé chạm vào nhé!",
+"lang": "vi"
+},
+{
+"k": "ba5e87bf",
+"text": "Bé tìm đủ bốn cái thìa rồi!",
+"lang": "vi"
+},
+{
+"k": "b5eb61e9",
+"text": "Mình đang tìm cái thìa cơ!",
+"lang": "vi"
+},
+{
+"k": "aff21b5d",
+"text": "Ồ, đây là con gấu bông.",
+"lang": "vi"
+},
+{
+"k": "d390b2fa",
+"text": "Ồ, đây là quả bóng.",
+"lang": "vi"
+},
+{
+"k": "6436affa",
+"text": "Ồ, đây là chiếc ô tô đồ chơi.",
+"lang": "vi"
+},
+{
+"k": "ff6d3ac1",
+"text": "Ồ, đây là bộ khối gỗ.",
+"lang": "vi"
+},
+{
+"k": "239cd51f",
+"text": "Ồ, đây là cái áo phông.",
+"lang": "vi"
+},
+{
+"k": "90e2be6c",
+"text": "Ồ, đây là cái quần đùi.",
+"lang": "vi"
+},
+{
+"k": "3e01d2e4",
+"text": "Ồ, đây là đôi tất.",
+"lang": "vi"
+},
+{
+"k": "707bf3a5",
+"text": "Ồ, đây là cái mũ len.",
+"lang": "vi"
+},
+{
+"k": "9859c6a7",
+"text": "Ồ, đây là cái bàn chải đánh răng.",
+"lang": "vi"
+},
+{
+"k": "6ce87e69",
+"text": "Ồ, đây là cái cốc.",
+"lang": "vi"
+},
+{
+"k": "97697758",
+"text": "Ồ, đây là cái khăn mặt.",
+"lang": "vi"
+},
+{
+"k": "5419dbfb",
+"text": "Ồ, đây là cái bát.",
+"lang": "vi"
+},
+{
+"k": "1eb3f97c",
+"text": "Ồ, đây là đôi đũa.",
+"lang": "vi"
+},
+{
+"k": "bb0df54b",
+"text": "Ồ, đây là cái thìa.",
+"lang": "vi"
+},
+{
+"k": "cd7ca57f",
+"text": "Cái bàn chải đánh răng",
+"lang": "vi"
+},
+{
+"k": "08c58c41",
+"text": "Cái cốc",
+"lang": "vi"
+},
+{
+"k": "1b42a1a2",
+"text": "Cái khăn mặt",
+"lang": "vi"
+},
+{
+"k": "68bf3e83",
+"text": "cái bát",
+"lang": "vi"
+},
+{
+"k": "598fa9a3",
+"text": "Cái bát",
+"lang": "vi"
+},
+{
+"k": "01811155",
+"text": "Đôi đũa",
+"lang": "vi"
+},
+{
+"k": "1c111883",
+"text": "Cái thìa",
+"lang": "vi"
+},
+{
+"k": "e1d8e5ea",
+"text": "Nhà Bin có một người ăn cơm. Bé lấy một cái bát đặt lên mâm nhé!",
+"lang": "vi"
+},
+{
+"k": "519ac858",
+"text": "Đủ một cái bát rồi! Cả nhà cùng ăn cơm nào!",
+"lang": "vi"
+},
+{
+"k": "34bdb888",
+"text": "Đủ một cái bát rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "1d32e634",
+"text": "Đủ hai cái bát rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "d943465d",
+"text": "Đủ ba cái bát rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "e09e0849",
+"text": "Đủ bốn cái bát rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "0ee083b0",
+"text": "Đủ năm cái bát rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "3ede24b4",
+"text": "Nhà Bin có sáu người ăn cơm. Bé lấy sáu cái bát đặt lên mâm nhé!",
+"lang": "vi"
+},
+{
+"k": "de68a37b",
+"text": "Đủ sáu cái bát rồi! Cả nhà cùng ăn cơm nào!",
+"lang": "vi"
+},
+{
+"k": "01231457",
+"text": "Đủ sáu cái bát rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "9c20ad01",
+"text": "Chưa đúng. Bé chạm vào từng cái bát để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "adc28b9e",
+"text": "bàn chải",
+"lang": "vi"
+},
+{
+"k": "1fcb0c62",
+"text": "Bàn chải không dùng để đánh răng. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "f40048c2",
+"text": "Bàn chải không dùng để ăn sáng. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "10db2e21",
+"text": "Bát cháo không dùng để đánh răng. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "dc18afe2",
+"text": "Bàn chải không dùng để rửa mặt. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "b4c16fe5",
+"text": "Khăn mặt không dùng để đánh răng. Bé thử chỗ khác nhé",
+"lang": "vi"
+},
+{
+"k": "0c2f3a80",
+"text": "Chiếc bút sáp màu vàng",
+"lang": "vi"
+},
+{
+"k": "df3d6d6b",
+"text": "Chiếc bút sáp màu vàng. Bé tìm hộp màu vàng nhé",
+"lang": "vi"
+},
+{
+"k": "8cbfdceb",
+"text": "Chiếc bút sáp màu vàng, hộp màu đỏ.",
+"lang": "vi"
+},
+{
+"k": "9c6bf3aa",
+"text": "Chiếc bút sáp màu vàng. Bé tìm hộp màu đỏ nhé",
+"lang": "vi"
+},
+{
+"k": "41501a81",
+"text": "chiếc bút sáp màu đỏ",
+"lang": "vi"
+},
+{
+"k": "03a12921",
+"text": "Chiếc bút sáp màu đỏ",
+"lang": "vi"
+},
+{
+"k": "05c76377",
+"text": "Chiếc bút sáp màu đỏ, hộp màu vàng.",
+"lang": "vi"
+},
+{
+"k": "f5c039e0",
+"text": "Chiếc bút sáp màu đỏ. Bé tìm hộp màu vàng nhé",
+"lang": "vi"
+},
+{
+"k": "d58b5559",
+"text": "Chiếc bút sáp màu đỏ. Bé tìm hộp màu đỏ nhé",
+"lang": "vi"
+},
+{
+"k": "bc210a7a",
+"text": "Chưa vừa rồi. Hình vuông ở chỗ khác bé ơi",
+"lang": "vi"
+},
+{
+"k": "ee056a46",
+"text": "Chưa vừa rồi. Trái tim ở chỗ khác bé ơi",
+"lang": "vi"
+},
+{
+"k": "ef4a96bb",
+"text": "Chưa vừa rồi. Ngôi sao ở chỗ khác bé ơi",
+"lang": "vi"
+},
+{
+"k": "5aa0549d",
+"text": "Cái bút chì",
+"lang": "vi"
+},
+{
+"k": "5cb244fb",
+"text": "Cái bút chì là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "bcef9f62",
+"text": "Cái bút chì là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "c43b0c76",
+"text": "Quyển sách",
+"lang": "vi"
+},
+{
+"k": "7de31a58",
+"text": "Quyển sách là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "b2189feb",
+"text": "Quyển sách là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "41b0e9ff",
+"text": "Bình nước",
+"lang": "vi"
+},
+{
+"k": "0900e785",
+"text": "Bình nước là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "b03b59b0",
+"text": "Bình nước là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "261c8bc5",
+"text": "Cái kéo",
+"lang": "vi"
+},
+{
+"k": "0eb9a123",
+"text": "Cái kéo là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "f311e7ba",
+"text": "Cái kéo là đồ chơi. Bé cất vào thùng đồ chơi nhé",
+"lang": "vi"
+},
+{
+"k": "8887ae8b",
+"text": "Con gấu bông là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "5a87b5c6",
+"text": "Quả bóng là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "575db92e",
+"text": "Chiếc ô tô đồ chơi là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "8aaf889f",
+"text": "Bộ khối gỗ là đồ mang đi học. Bé cất vào cặp nhé",
+"lang": "vi"
+},
+{
+"k": "1f1f40f0",
+"text": "Cô cần hai chiếc bút sáp màu xanh dương. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "14a4c3ad",
+"text": "Đúng rồi, hai chiếc bút sáp màu xanh dương! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "28feafdf",
+"text": "Cô cần bốn chiếc bút sáp màu xanh dương. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "97911fe8",
+"text": "Đúng rồi, bốn chiếc bút sáp màu xanh dương! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "42e5899e",
+"text": "Mình đang tìm chiếc bút sáp màu xanh dương cơ!",
+"lang": "vi"
+},
+{
+"k": "404f42f9",
+"text": "Ồ, đây là chiếc bút sáp màu đỏ.",
+"lang": "vi"
+},
+{
+"k": "636464b6",
+"text": "Ồ, đây là chiếc bút sáp màu vàng.",
+"lang": "vi"
+},
+{
+"k": "443d684f",
+"text": "Ồ, đây là chiếc bút sáp màu xanh lá cây.",
+"lang": "vi"
+},
+{
+"k": "bd2bf15e",
+"text": "Ồ, đây là chiếc bút sáp màu xanh dương.",
+"lang": "vi"
+},
+{
+"k": "6f710fcf",
+"text": "Chiếc bút sáp màu xanh lá cây",
+"lang": "vi"
+},
+{
+"k": "546ced90",
+"text": "chiếc bút sáp màu xanh dương",
+"lang": "vi"
+},
+{
+"k": "34f8a4b0",
+"text": "Chiếc bút sáp màu xanh dương",
+"lang": "vi"
+},
+{
+"k": "675c8552",
+"text": "Đúng rồi! Có một ngôi sao.",
+"lang": "vi"
+},
+{
+"k": "4d4db937",
+"text": "Đủ một ngôi sao rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "2478f6d3",
+"text": "Đủ hai ngôi sao rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "2225e8a7",
+"text": "Đúng rồi! Có ba ngôi sao.",
+"lang": "vi"
+},
+{
+"k": "1ed9c358",
+"text": "Đủ ba ngôi sao rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "d30958a5",
+"text": "Đúng rồi! Có bốn ngôi sao.",
+"lang": "vi"
+},
+{
+"k": "46e23634",
+"text": "Đủ bốn ngôi sao rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "fb7f1fb6",
+"text": "Đúng rồi! Có năm ngôi sao.",
+"lang": "vi"
+},
+{
+"k": "dd85332f",
+"text": "Đủ năm ngôi sao rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "6fe5733b",
+"text": "Đúng rồi! Có sáu ngôi sao.",
+"lang": "vi"
+},
+{
+"k": "f788c826",
+"text": "Đủ sáu ngôi sao rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "5b27740e",
+"text": "Chưa đúng. Bé chạm vào từng ngôi sao để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "c368af7f",
+"text": "Hình tròn",
+"lang": "vi"
+},
+{
+"k": "5c7b7cef",
+"text": "Hình vuông",
+"lang": "vi"
+},
+{
+"k": "a4434c13",
+"text": "Hình tam giác",
+"lang": "vi"
+},
+{
+"k": "ffd8f036",
+"text": "Hình chữ nhật",
+"lang": "vi"
+},
+{
+"k": "210aab64",
+"text": "Ngôi sao",
+"lang": "vi"
+},
+{
+"k": "53589bb7",
+"text": "Trái tim",
+"lang": "vi"
+},
+{
+"k": "3961d5a3",
+"text": "Chiếc bút sáp màu xanh dương. Bé tìm hộp màu xanh dương nhé",
+"lang": "vi"
+},
+{
+"k": "5c2e4955",
+"text": "Chiếc bút sáp màu xanh dương, hộp màu xanh lá cây.",
+"lang": "vi"
+},
+{
+"k": "4ab35c88",
+"text": "Chiếc bút sáp màu xanh dương. Bé tìm hộp màu xanh lá cây nhé",
+"lang": "vi"
+},
+{
+"k": "ffcb6b09",
+"text": "Chiếc bút sáp màu xanh lá cây, hộp màu xanh dương.",
+"lang": "vi"
+},
+{
+"k": "dcef78fa",
+"text": "Chiếc bút sáp màu xanh lá cây. Bé tìm hộp màu xanh dương nhé",
+"lang": "vi"
+},
+{
+"k": "81e21d7b",
+"text": "Chiếc bút sáp màu xanh lá cây. Bé tìm hộp màu xanh lá cây nhé",
+"lang": "vi"
+},
+{
+"k": "da81f5c8",
+"text": "Hình chữ nhật.",
+"lang": "vi"
+},
+{
+"k": "f581f9bd",
+"text": "Chưa vừa rồi. Hình chữ nhật ở chỗ khác bé ơi",
+"lang": "vi"
+},
+{
+"k": "6c1ead64",
+"text": "Đúng rồi! Có một hình chữ nhật.",
+"lang": "vi"
+},
+{
+"k": "89c9dfd3",
+"text": "Đủ một hình chữ nhật rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "0edd2098",
+"text": "Đúng rồi! Có hai hình chữ nhật.",
+"lang": "vi"
+},
+{
+"k": "e0769247",
+"text": "Đủ hai hình chữ nhật rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "2b23043e",
+"text": "Đủ ba hình chữ nhật rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "bfa22aa5",
+"text": "Đúng rồi! Có bốn hình chữ nhật.",
+"lang": "vi"
+},
+{
+"k": "25780002",
+"text": "Đủ bốn hình chữ nhật rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "b18e46b0",
+"text": "Đúng rồi! Có năm hình chữ nhật.",
+"lang": "vi"
+},
+{
+"k": "11b9443b",
+"text": "Đủ năm hình chữ nhật rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "d86e67a7",
+"text": "Đúng rồi! Có sáu hình chữ nhật.",
+"lang": "vi"
+},
+{
+"k": "28e812a8",
+"text": "Đủ sáu hình chữ nhật rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "e1ad149e",
+"text": "Chưa đúng. Bé chạm vào từng hình chữ nhật để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "cc0366ae",
+"text": "Chưa vừa rồi. Hình tròn ở chỗ khác bé ơi",
+"lang": "vi"
+},
+{
+"k": "c821c116",
+"text": "Chưa vừa rồi. Hình tam giác ở chỗ khác bé ơi",
+"lang": "vi"
+},
+{
+"k": "56457ea0",
+"text": "Cô cần hai chiếc bút sáp màu vàng. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "b5907cd5",
+"text": "Đúng rồi, hai chiếc bút sáp màu vàng! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "e95c6b86",
+"text": "Mình đang tìm chiếc bút sáp màu vàng cơ!",
+"lang": "vi"
+},
+{
+"k": "5fe2f5cf",
+"text": "Đúng rồi! Có một hình vuông.",
+"lang": "vi"
+},
+{
+"k": "5189af56",
+"text": "Đủ một hình vuông rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "8b260b43",
+"text": "Đúng rồi! Có hai hình vuông.",
+"lang": "vi"
+},
+{
+"k": "a1329c7a",
+"text": "Đủ hai hình vuông rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "9db8a1ee",
+"text": "Đúng rồi! Có ba hình vuông.",
+"lang": "vi"
+},
+{
+"k": "e48f3fd5",
+"text": "Đủ ba hình vuông rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "46790ae4",
+"text": "Đúng rồi! Có bốn hình vuông.",
+"lang": "vi"
+},
+{
+"k": "4d23eb99",
+"text": "Đủ bốn hình vuông rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "9e73340b",
+"text": "Đúng rồi! Có năm hình vuông.",
+"lang": "vi"
+},
+{
+"k": "56224a4e",
+"text": "Đủ năm hình vuông rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "2c465bba",
+"text": "Đúng rồi! Có sáu hình vuông.",
+"lang": "vi"
+},
+{
+"k": "8308396b",
+"text": "Đủ sáu hình vuông rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "76d95038",
+"text": "Trên sàn có mấy hình vuông? Bé chạm từng cái để đếm, rồi chọn số đúng nhé!",
+"lang": "vi"
+},
+{
+"k": "b5c78647",
+"text": "Chưa đúng. Bé chạm vào từng hình vuông để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "14dd1cc5",
+"text": "Chiếc bút sáp màu vàng, hộp màu xanh lá cây.",
+"lang": "vi"
+},
+{
+"k": "752208d8",
+"text": "Chiếc bút sáp màu vàng. Bé tìm hộp màu xanh lá cây nhé",
+"lang": "vi"
+},
+{
+"k": "97843c59",
+"text": "Chiếc bút sáp màu xanh lá cây, hộp màu vàng.",
+"lang": "vi"
+},
+{
+"k": "d55d7fe2",
+"text": "Chiếc bút sáp màu xanh lá cây. Bé tìm hộp màu vàng nhé",
+"lang": "vi"
+},
+{
+"k": "df635f67",
+"text": "Cô cần hai chiếc bút sáp màu đỏ. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "daea57e0",
+"text": "Đúng rồi, hai chiếc bút sáp màu đỏ! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "17862214",
+"text": "Cô cần ba chiếc bút sáp màu đỏ. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "01954859",
+"text": "Đúng rồi, ba chiếc bút sáp màu đỏ! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "90b6c828",
+"text": "Cô cần bốn chiếc bút sáp màu đỏ. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "bc555855",
+"text": "Đúng rồi, bốn chiếc bút sáp màu đỏ! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "00922293",
+"text": "Mình đang tìm chiếc bút sáp màu đỏ cơ!",
+"lang": "vi"
+},
+{
+"k": "c5151caf",
+"text": "Đúng rồi! Có một hình tròn.",
+"lang": "vi"
+},
+{
+"k": "95ff0c68",
+"text": "Đủ một hình tròn rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "d2efc553",
+"text": "Đúng rồi! Có hai hình tròn.",
+"lang": "vi"
+},
+{
+"k": "4df24b2c",
+"text": "Đủ hai hình tròn rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "e20ed108",
+"text": "Đúng rồi! Có ba hình tròn.",
+"lang": "vi"
+},
+{
+"k": "dd13c889",
+"text": "Đủ ba hình tròn rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "ba54571a",
+"text": "Đúng rồi! Có bốn hình tròn.",
+"lang": "vi"
+},
+{
+"k": "3a7386cd",
+"text": "Đủ bốn hình tròn rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "fa3cab2b",
+"text": "Đúng rồi! Có năm hình tròn.",
+"lang": "vi"
+},
+{
+"k": "adbb0cb0",
+"text": "Đủ năm hình tròn rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "8add8aa4",
+"text": "Đúng rồi! Có sáu hình tròn.",
+"lang": "vi"
+},
+{
+"k": "9e726a2b",
+"text": "Đủ sáu hình tròn rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "bd99a808",
+"text": "Trên sàn có mấy hình tròn? Bé chạm từng cái để đếm, rồi chọn số đúng nhé!",
+"lang": "vi"
+},
+{
+"k": "9ce6b381",
+"text": "Chưa đúng. Bé chạm vào từng hình tròn để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "9143ab3b",
+"text": "Chiếc bút sáp màu xanh dương, hộp màu đỏ.",
+"lang": "vi"
+},
+{
+"k": "5485fada",
+"text": "Chiếc bút sáp màu xanh dương. Bé tìm hộp màu đỏ nhé",
+"lang": "vi"
+},
+{
+"k": "876fc26f",
+"text": "Chiếc bút sáp màu đỏ, hộp màu xanh dương.",
+"lang": "vi"
+},
+{
+"k": "a7cc1070",
+"text": "Chiếc bút sáp màu đỏ. Bé tìm hộp màu xanh dương nhé",
+"lang": "vi"
+},
+{
+"k": "d6ff5743",
+"text": "Cô cần hai chiếc bút sáp màu xanh lá cây. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "b88760f4",
+"text": "Đúng rồi, hai chiếc bút sáp màu xanh lá cây! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "3630301f",
+"text": "Mình đang tìm chiếc bút sáp màu xanh lá cây cơ!",
+"lang": "vi"
+},
+{
+"k": "67b7b217",
+"text": "Đúng rồi! Có một trái tim.",
+"lang": "vi"
+},
+{
+"k": "c18b32ea",
+"text": "Đủ một trái tim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "e78a3eae",
+"text": "Đủ hai trái tim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "693bc8f1",
+"text": "Đủ ba trái tim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "8c4b272c",
+"text": "Đúng rồi! Có bốn trái tim.",
+"lang": "vi"
+},
+{
+"k": "45b0e215",
+"text": "Đủ bốn trái tim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "b734b502",
+"text": "Đủ năm trái tim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "ca811186",
+"text": "Đúng rồi! Có sáu trái tim.",
+"lang": "vi"
+},
+{
+"k": "dc3b45b3",
+"text": "Đủ sáu trái tim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "d9cba16f",
+"text": "Chưa đúng. Bé chạm vào từng trái tim để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "d334513e",
+"text": "Chiếc bút sáp màu xanh lá cây, hộp màu đỏ.",
+"lang": "vi"
+},
+{
+"k": "5c45bc0b",
+"text": "Chiếc bút sáp màu xanh lá cây. Bé tìm hộp màu đỏ nhé",
+"lang": "vi"
+},
+{
+"k": "57d1292c",
+"text": "Chiếc bút sáp màu đỏ, hộp màu xanh lá cây.",
+"lang": "vi"
+},
+{
+"k": "6390ca3d",
+"text": "Chiếc bút sáp màu đỏ. Bé tìm hộp màu xanh lá cây nhé",
+"lang": "vi"
+},
+{
+"k": "6d81f0cb",
+"text": "Đúng rồi! Có một hình tam giác.",
+"lang": "vi"
+},
+{
+"k": "1d7b0fbc",
+"text": "Đủ một hình tam giác rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "fd150a17",
+"text": "Đúng rồi! Có hai hình tam giác.",
+"lang": "vi"
+},
+{
+"k": "743ffaa8",
+"text": "Đủ hai hình tam giác rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "03e0b344",
+"text": "Đúng rồi! Có ba hình tam giác.",
+"lang": "vi"
+},
+{
+"k": "25ffb561",
+"text": "Đủ ba hình tam giác rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "a199b842",
+"text": "Đúng rồi! Có bốn hình tam giác.",
+"lang": "vi"
+},
+{
+"k": "c6680fad",
+"text": "Đủ bốn hình tam giác rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "0f832bbf",
+"text": "Đúng rồi! Có năm hình tam giác.",
+"lang": "vi"
+},
+{
+"k": "21f440b4",
+"text": "Đủ năm hình tam giác rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "3cd3d438",
+"text": "Đúng rồi! Có sáu hình tam giác.",
+"lang": "vi"
+},
+{
+"k": "50ce96b7",
+"text": "Đủ sáu hình tam giác rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "99d35e4c",
+"text": "Trên sàn có mấy hình tam giác? Bé chạm từng cái để đếm, rồi chọn số đúng nhé!",
+"lang": "vi"
+},
+{
+"k": "7cb802b9",
+"text": "Chưa đúng. Bé chạm vào từng hình tam giác để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "197e0be8",
+"text": "Chiếc bút sáp màu xanh dương, hộp màu vàng.",
+"lang": "vi"
+},
+{
+"k": "f740be9b",
+"text": "Chiếc bút sáp màu xanh dương. Bé tìm hộp màu vàng nhé",
+"lang": "vi"
+},
+{
+"k": "7239eaf8",
+"text": "Chiếc bút sáp màu vàng, hộp màu xanh dương.",
+"lang": "vi"
+},
+{
+"k": "f11c1e53",
+"text": "Chiếc bút sáp màu vàng. Bé tìm hộp màu xanh dương nhé",
+"lang": "vi"
+},
+{
+"k": "2e1e8622",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai chú voi nhé!",
+"lang": "vi"
+},
+{
+"k": "41940834",
+"text": "Bé tìm đủ hai chú voi rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "fa63480d",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba chú voi nhé!",
+"lang": "vi"
+},
+{
+"k": "85a0ec55",
+"text": "Bé tìm đủ ba chú voi rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "15bf8527",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn chú voi nhé!",
+"lang": "vi"
+},
+{
+"k": "7300e1eb",
+"text": "Bé tìm đủ bốn chú voi rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "683d3526",
+"text": "Mình đang tìm chú voi cơ!",
+"lang": "vi"
+},
+{
+"k": "988d92e2",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai con hươu cao cổ nhé!",
+"lang": "vi"
+},
+{
+"k": "de843954",
+"text": "Bé tìm đủ hai con hươu cao cổ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "fae8ca79",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba con hươu cao cổ nhé!",
+"lang": "vi"
+},
+{
+"k": "55e06bf9",
+"text": "Bé tìm đủ ba con hươu cao cổ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "08b6ab0b",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn con hươu cao cổ nhé!",
+"lang": "vi"
+},
+{
+"k": "a871d397",
+"text": "Bé tìm đủ bốn con hươu cao cổ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "6adc784a",
+"text": "Mình đang tìm con hươu cao cổ cơ!",
+"lang": "vi"
+},
+{
+"k": "1e62e783",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn chú khỉ nhé!",
+"lang": "vi"
+},
+{
+"k": "a29e717f",
+"text": "Bé tìm đủ bốn chú khỉ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "2e28c242",
+"text": "Mình đang tìm chú khỉ cơ!",
+"lang": "vi"
+},
+{
+"k": "03ee63d1",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai chú hổ nhé!",
+"lang": "vi"
+},
+{
+"k": "3cfe3621",
+"text": "Bé tìm đủ hai chú hổ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "0274ea32",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn chú hổ nhé!",
+"lang": "vi"
+},
+{
+"k": "ac2835c4",
+"text": "Bé tìm đủ bốn chú hổ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "1c75ff25",
+"text": "Mình đang tìm chú hổ cơ!",
+"lang": "vi"
+},
+{
+"k": "98282e41",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai chú gấu nhé!",
+"lang": "vi"
+},
+{
+"k": "5ca23bb1",
+"text": "Bé tìm đủ hai chú gấu rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "38c30c52",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba chú gấu nhé!",
+"lang": "vi"
+},
+{
+"k": "d9cee384",
+"text": "Bé tìm đủ ba chú gấu rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "40184268",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn chú gấu nhé!",
+"lang": "vi"
+},
+{
+"k": "d076fcce",
+"text": "Bé tìm đủ bốn chú gấu rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "6532820f",
+"text": "Mình đang tìm chú gấu cơ!",
+"lang": "vi"
+},
+{
+"k": "3b1dfb7f",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai con ngựa vằn nhé!",
+"lang": "vi"
+},
+{
+"k": "f6e7baf3",
+"text": "Bé tìm đủ hai con ngựa vằn rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "dfd81556",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba con ngựa vằn nhé!",
+"lang": "vi"
+},
+{
+"k": "da42d5f0",
+"text": "Bé tìm đủ ba con ngựa vằn rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "b54ab328",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn con ngựa vằn nhé!",
+"lang": "vi"
+},
+{
+"k": "b74bf08e",
+"text": "Bé tìm đủ bốn con ngựa vằn rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "a6a9934f",
+"text": "Mình đang tìm con ngựa vằn cơ!",
+"lang": "vi"
+},
+{
+"k": "94ef932e",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai chú sư tử nhé!",
+"lang": "vi"
+},
+{
+"k": "7e3ea5f8",
+"text": "Bé tìm đủ hai chú sư tử rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "adffa125",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba chú sư tử nhé!",
+"lang": "vi"
+},
+{
+"k": "bebc353d",
+"text": "Bé tìm đủ ba chú sư tử rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "4c454663",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn chú sư tử nhé!",
+"lang": "vi"
+},
+{
+"k": "732899bf",
+"text": "Bé tìm đủ bốn chú sư tử rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "2e920ca2",
+"text": "Mình đang tìm chú sư tử cơ!",
+"lang": "vi"
+},
+{
+"k": "cc882539",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai con hà mã nhé!",
+"lang": "vi"
+},
+{
+"k": "79aa4cf9",
+"text": "Bé tìm đủ hai con hà mã rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "17308e4e",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba con hà mã nhé!",
+"lang": "vi"
+},
+{
+"k": "c56634b8",
+"text": "Bé tìm đủ ba con hà mã rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "8d3297c8",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn con hà mã nhé!",
+"lang": "vi"
+},
+{
+"k": "9fd88fae",
+"text": "Bé tìm đủ bốn con hà mã rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "ec030def",
+"text": "Mình đang tìm con hà mã cơ!",
+"lang": "vi"
+},
+{
+"k": "37ba99eb",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai chú thỏ nhé!",
+"lang": "vi"
+},
+{
+"k": "eaf29177",
+"text": "Bé tìm đủ hai chú thỏ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "5ca350e0",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba chú thỏ nhé!",
+"lang": "vi"
+},
+{
+"k": "0a4a89b6",
+"text": "Bé tìm đủ ba chú thỏ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "af206646",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn chú thỏ nhé!",
+"lang": "vi"
+},
+{
+"k": "7e28fbe0",
+"text": "Bé tìm đủ bốn chú thỏ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "902f6c39",
+"text": "Mình đang tìm chú thỏ cơ!",
+"lang": "vi"
+},
+{
+"k": "9311aa74",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai con chim công nhé!",
+"lang": "vi"
+},
+{
+"k": "eec41de2",
+"text": "Bé tìm đủ hai con chim công rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "79e6a4e3",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba con chim công nhé!",
+"lang": "vi"
+},
+{
+"k": "04520cdf",
+"text": "Bé tìm đủ ba con chim công rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "5b404169",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn con chim công nhé!",
+"lang": "vi"
+},
+{
+"k": "f23504a9",
+"text": "Bé tìm đủ bốn con chim công rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "907a872c",
+"text": "Mình đang tìm con chim công cơ!",
+"lang": "vi"
+},
+{
+"k": "b95a8a66",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai con chim sẻ nhé!",
+"lang": "vi"
+},
+{
+"k": "6e356660",
+"text": "Bé tìm đủ hai con chim sẻ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "7d16050f",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn con chim sẻ nhé!",
+"lang": "vi"
+},
+{
+"k": "c93fad23",
+"text": "Bé tìm đủ bốn con chim sẻ rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "85dd736e",
+"text": "Mình đang tìm con chim sẻ cơ!",
+"lang": "vi"
+},
+{
+"k": "f7608254",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin hai chú rùa nhé!",
+"lang": "vi"
+},
+{
+"k": "a7b0c842",
+"text": "Bé tìm đủ hai chú rùa rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "15ebb797",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin ba chú rùa nhé!",
+"lang": "vi"
+},
+{
+"k": "6aecca7b",
+"text": "Bé tìm đủ ba chú rùa rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "bffb730d",
+"text": "Bin muốn chụp ảnh các bạn thú. Bé tìm giúp Bin bốn chú rùa nhé!",
+"lang": "vi"
+},
+{
+"k": "e2d31435",
+"text": "Bé tìm đủ bốn chú rùa rồi! Tách tách, chụp ảnh nào!",
+"lang": "vi"
+},
+{
+"k": "9ec922d0",
+"text": "Mình đang tìm chú rùa cơ!",
+"lang": "vi"
+},
+{
+"k": "9ecd8b54",
+"text": "Ồ, đây là chú voi.",
+"lang": "vi"
+},
+{
+"k": "735ae82c",
+"text": "Ồ, đây là con hươu cao cổ.",
+"lang": "vi"
+},
+{
+"k": "95aea850",
+"text": "Ồ, đây là chú khỉ.",
+"lang": "vi"
+},
+{
+"k": "0782f993",
+"text": "Ồ, đây là chú hổ.",
+"lang": "vi"
+},
+{
+"k": "c5140f8b",
+"text": "Ồ, đây là chú gấu.",
+"lang": "vi"
+},
+{
+"k": "2136bfb9",
+"text": "Ồ, đây là con ngựa vằn.",
+"lang": "vi"
+},
+{
+"k": "2cd067a0",
+"text": "Ồ, đây là chú sư tử.",
+"lang": "vi"
+},
+{
+"k": "244a7ee3",
+"text": "Ồ, đây là con hà mã.",
+"lang": "vi"
+},
+{
+"k": "723f4bfd",
+"text": "Ồ, đây là chú thỏ.",
+"lang": "vi"
+},
+{
+"k": "ac9fd666",
+"text": "Ồ, đây là con chim công.",
+"lang": "vi"
+},
+{
+"k": "ec76a2a0",
+"text": "Ồ, đây là con chim sẻ.",
+"lang": "vi"
+},
+{
+"k": "ab6d0ff6",
+"text": "Ồ, đây là chú rùa.",
+"lang": "vi"
+},
+{
+"k": "5fce3306",
+"text": "Chú voi",
+"lang": "vi"
+},
+{
+"k": "efacf7e6",
+"text": "Con hươu cao cổ",
+"lang": "vi"
+},
+{
+"k": "3d591562",
+"text": "Chú khỉ",
+"lang": "vi"
+},
+{
+"k": "c3778473",
+"text": "Chú hổ",
+"lang": "vi"
+},
+{
+"k": "8af78763",
+"text": "Chú gấu",
+"lang": "vi"
+},
+{
+"k": "25dc12a9",
+"text": "con ngựa vằn",
+"lang": "vi"
+},
+{
+"k": "86d19fc9",
+"text": "Con ngựa vằn",
+"lang": "vi"
+},
+{
+"k": "4c9ca2f2",
+"text": "Chú sư tử",
+"lang": "vi"
+},
+{
+"k": "6983819b",
+"text": "Con hà mã",
+"lang": "vi"
+},
+{
+"k": "066075f5",
+"text": "Chú thỏ",
+"lang": "vi"
+},
+{
+"k": "01b94510",
+"text": "Con chim công",
+"lang": "vi"
+},
+{
+"k": "3291636a",
+"text": "Con chim sẻ",
+"lang": "vi"
+},
+{
+"k": "24d64070",
+"text": "Chú rùa",
+"lang": "vi"
+},
+{
+"k": "eb33877c",
+"text": "Chưa đúng. Bé nhìn kỹ cái bóng nhé",
+"lang": "vi"
+},
+{
+"k": "b2be55df",
+"text": "Món này chưa đúng của bạn Khỉ. Bé thử bạn khác nhé",
+"lang": "vi"
+},
+{
+"k": "3a2daad2",
+"text": "Món này chưa đúng của bạn Thỏ. Bé thử bạn khác nhé",
+"lang": "vi"
+},
+{
+"k": "790bb3df",
+"text": "Đủ một con chim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "b38206bc",
+"text": "Đúng rồi! Có hai con chim sẻ.",
+"lang": "vi"
+},
+{
+"k": "98f1a033",
+"text": "Đủ hai con chim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "1e335178",
+"text": "Đủ ba con chim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "74abace5",
+"text": "Đúng rồi! Có bốn con chim sẻ.",
+"lang": "vi"
+},
+{
+"k": "02d69b2c",
+"text": "Đủ bốn con chim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "14b80217",
+"text": "Đủ năm con chim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "3fd55f1f",
+"text": "Đúng rồi! Có sáu con chim sẻ.",
+"lang": "vi"
+},
+{
+"k": "dfba932e",
+"text": "Đủ sáu con chim rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "2a9b086e",
+"text": "Chưa đúng. Bé chạm vào từng con chim để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "42eb56a9",
+"text": "Chưa đúng. Bé nhìn kỹ, bạn nào nhỏ nhất?",
+"lang": "vi"
+},
+{
+"k": "80b9e0c8",
+"text": "Món này chưa đúng của bạn Gấu. Bé thử bạn khác nhé",
+"lang": "vi"
+},
+{
+"k": "883b0d97",
+"text": "Chưa đúng. Bé nhìn kỹ, bạn nào to nhất?",
+"lang": "vi"
+},
+{
+"k": "bb3b3798",
+"text": "Chú thỏ về nhà rồi.",
+"lang": "vi"
+},
+{
+"k": "c58d9453",
+"text": "Chú sư tử về nhà rồi.",
+"lang": "vi"
+},
+{
+"k": "dc1e3afe",
+"text": "Bin muốn nhặt bốn vỏ sò trên bãi cát. Bé tìm giúp Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "376af70f",
+"text": "Bé nhặt đủ bốn vỏ sò rồi!",
+"lang": "vi"
+},
+{
+"k": "7f7d99c7",
+"text": "Mình đang tìm vỏ sò cơ!",
+"lang": "vi"
+},
+{
+"k": "2eed0337",
+"text": "Ồ, đây là vỏ sò.",
+"lang": "vi"
+},
+{
+"k": "baab2ba0",
+"text": "Ồ, đây là con sao biển.",
+"lang": "vi"
+},
+{
+"k": "d301b186",
+"text": "Ồ, đây là con cua.",
+"lang": "vi"
+},
+{
+"k": "e93103e5",
+"text": "Ồ, đây là con cá.",
+"lang": "vi"
+},
+{
+"k": "f85f6a99",
+"text": "Ồ, đây là con ốc.",
+"lang": "vi"
+},
+{
+"k": "c93540d2",
+"text": "Ồ, đây là con tôm.",
+"lang": "vi"
+},
+{
+"k": "53e6779a",
+"text": "Ồ, đây là cái xô.",
+"lang": "vi"
+},
+{
+"k": "1f410b3c",
+"text": "Ồ, đây là cái xẻng.",
+"lang": "vi"
+},
+{
+"k": "69ddb4d6",
+"text": "Ồ, đây là cái phao bơi.",
+"lang": "vi"
+},
+{
+"k": "8346034a",
+"text": "Ồ, đây là cái ô.",
+"lang": "vi"
+},
+{
+"k": "f2b00490",
+"text": "Ồ, đây là cái kính bơi.",
+"lang": "vi"
+},
+{
+"k": "ba24a5bf",
+"text": "Ồ, đây là cái mũ cói.",
+"lang": "vi"
+},
+{
+"k": "1c2b3dd7",
+"text": "Vỏ sò",
+"lang": "vi"
+},
+{
+"k": "e4c62c1a",
+"text": "Con sao biển",
+"lang": "vi"
+},
+{
+"k": "da9a0d88",
+"text": "Con cua",
+"lang": "vi"
+},
+{
+"k": "41bda735",
+"text": "Con cá",
+"lang": "vi"
+},
+{
+"k": "69582c39",
+"text": "con ốc",
+"lang": "vi"
+},
+{
+"k": "7353fd99",
+"text": "Con ốc",
+"lang": "vi"
+},
+{
+"k": "501d5af4",
+"text": "Con tôm",
+"lang": "vi"
+},
+{
+"k": "9896d2f4",
+"text": "Cái xô",
+"lang": "vi"
+},
+{
+"k": "87948d66",
+"text": "Cái xẻng",
+"lang": "vi"
+},
+{
+"k": "f22245c0",
+"text": "Cái phao bơi",
+"lang": "vi"
+},
+{
+"k": "0009b97c",
+"text": "Cái ô",
+"lang": "vi"
+},
+{
+"k": "3afb2caa",
+"text": "Cái kính bơi",
+"lang": "vi"
+},
+{
+"k": "9b1e54bf",
+"text": "Cái mũ cói",
+"lang": "vi"
+},
+{
+"k": "127ff3cf",
+"text": "Con sao biển là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "e4ee8cb4",
+"text": "Con sao biển là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "5ead21dd",
+"text": "Con cua là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "6d6f515a",
+"text": "Con cua là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "917a3d12",
+"text": "Con cá là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "2ef5e8eb",
+"text": "Con cá là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "9d924459",
+"text": "Con tôm là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "1a667f66",
+"text": "Con tôm là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "c801f08b",
+"text": "Cái xẻng là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "0d1cbb00",
+"text": "Cái xẻng là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "e6438a85",
+"text": "Cái phao bơi là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "576b4af2",
+"text": "Cái phao bơi là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "672978f1",
+"text": "Cái ô là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "0e6c06ae",
+"text": "Cái ô là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "df1a2aff",
+"text": "Cái kính bơi là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "5597a524",
+"text": "Cái kính bơi là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "4ea41fac",
+"text": "Cái mũ cói là con vật biển. Bé thả vào xô nhé",
+"lang": "vi"
+},
+{
+"k": "fd3b28bd",
+"text": "Cái mũ cói là đồ đi biển. Bé cất vào giỏ nhé",
+"lang": "vi"
+},
+{
+"k": "46d0f2fd",
+"text": "thuyền thúng",
+"lang": "vi"
+},
+{
+"k": "f439a6dd",
+"text": "Đủ một con sao biển rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "c38ae149",
+"text": "Đủ hai con sao biển rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "50b72e26",
+"text": "Đủ ba con sao biển rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "b9527d32",
+"text": "Đủ bốn con sao biển rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "caa56c54",
+"text": "Đúng rồi! Có năm con sao biển.",
+"lang": "vi"
+},
+{
+"k": "3512d155",
+"text": "Đủ năm con sao biển rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "8a9e1ea9",
+"text": "Đúng rồi! Có sáu con sao biển.",
+"lang": "vi"
+},
+{
+"k": "f9792cd4",
+"text": "Đủ sáu con sao biển rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "c8dc9008",
+"text": "Chưa đúng. Bé chạm vào từng con sao biển để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "58cc833b",
+"text": "Mẹ bảo Bin nhặt một vỏ sò. Bé kéo từng vỏ sò vào xô và đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "12245a37",
+"text": "Đủ một vỏ sò rồi! Bé đếm giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "830fd9bc",
+"text": "Đủ một vỏ sò rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "885da827",
+"text": "Mẹ bảo Bin nhặt hai vỏ sò. Bé kéo từng vỏ sò vào xô và đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "b1e926ab",
+"text": "Đủ hai vỏ sò rồi! Bé đếm giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "b372e7f0",
+"text": "Đủ hai vỏ sò rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "00e0f921",
+"text": "Đủ ba vỏ sò rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "a96e5205",
+"text": "Đủ bốn vỏ sò rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "434c2d04",
+"text": "Đủ năm vỏ sò rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "b59148e3",
+"text": "Đủ sáu vỏ sò rồi bé ơi!",
+"lang": "vi"
+},
+{
+"k": "04936135",
+"text": "Chưa đúng. Bé chạm vào từng vỏ sò để đếm cùng Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "fb4ef993",
+"text": "Chưa đúng. Bé nhìn kỹ, lâu đài nào to nhất?",
+"lang": "vi"
+},
+{
+"k": "641e7ae2",
+"text": "Lâu đài cát",
+"lang": "vi"
+},
+{
+"k": "f67392dd",
+"text": "Thuyền thúng",
+"lang": "vi"
+},
+{
+"k": "3b356012",
+"text": "Bin muốn nhặt hai con sao biển trên bãi cát. Bé tìm giúp Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "e0632985",
+"text": "Bé nhặt đủ hai con sao biển rồi!",
+"lang": "vi"
+},
+{
+"k": "6286fda1",
+"text": "Bin muốn nhặt ba con sao biển trên bãi cát. Bé tìm giúp Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "3c790c04",
+"text": "Bé nhặt đủ ba con sao biển rồi!",
+"lang": "vi"
+},
+{
+"k": "ca7e8c6d",
+"text": "Bin muốn nhặt bốn con sao biển trên bãi cát. Bé tìm giúp Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "6e9164fe",
+"text": "Bé nhặt đủ bốn con sao biển rồi!",
+"lang": "vi"
+},
+{
+"k": "887671a0",
+"text": "Mình đang tìm con sao biển cơ!",
+"lang": "vi"
+},
+{
+"k": "de0c8c3d",
+"text": "Chưa đúng. Bé nhìn kỹ, lâu đài nào nhỏ nhất?",
+"lang": "vi"
+},
+{
+"k": "ef9cfee8",
+"text": "Bin muốn nhặt ba con ốc trên bãi cát. Bé tìm giúp Bin nhé!",
+"lang": "vi"
+},
+{
+"k": "4a5d9375",
+"text": "Bé nhặt đủ ba con ốc rồi!",
+"lang": "vi"
+},
+{
+"k": "cd4cbc8b",
+"text": "Mình đang tìm con ốc cơ!",
+"lang": "vi"
+},
+{
+"k": "e292d86f",
+"text": "Quả xoài là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "ecd0281f",
+"text": "Quả xoài là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "f6678d87",
+"text": "Quả dứa là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "b849db97",
+"text": "Quả dứa là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "f94cf9f6",
+"text": "Quả thanh long là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "f26e87e6",
+"text": "Quả thanh long là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "bb4ef62a",
+"text": "Quả dưa hấu là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "f15729fa",
+"text": "Quả dưa hấu là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "35880e88",
+"text": "Bắp ngô là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "c6accf30",
+"text": "Bắp ngô là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "649f675c",
+"text": "Bông súp lơ xanh là hoa quả. Bé thả vào giỏ hoa quả nhé",
+"lang": "vi"
+},
+{
+"k": "9a7dd5b4",
+"text": "Bông súp lơ xanh là rau củ. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "2be4d016",
+"text": "Bí đỏ là rau củ, mẹ nấu canh đấy. Bé thả vào giỏ rau củ nhé",
+"lang": "vi"
+},
+{
+"k": "9720d0e3",
+"text": "Chiếc bút sáp màu xanh lá cây, hộp màu cam.",
+"lang": "vi"
+},
+{
+"k": "d3a76b5c",
+"text": "Chiếc bút sáp màu xanh lá cây. Bé tìm hộp màu cam nhé",
+"lang": "vi"
+},
+{
+"k": "abbaa7ec",
+"text": "Chiếc bút sáp màu xanh lá cây, hộp màu tím.",
+"lang": "vi"
+},
+{
+"k": "f6ca788d",
+"text": "Chiếc bút sáp màu xanh lá cây. Bé tìm hộp màu tím nhé",
+"lang": "vi"
+},
+{
+"k": "2e42e274",
+"text": "chiếc bút sáp màu cam",
+"lang": "vi"
+},
+{
+"k": "88aa3814",
+"text": "Chiếc bút sáp màu cam",
+"lang": "vi"
+},
+{
+"k": "668c3199",
+"text": "Chiếc bút sáp màu cam, hộp màu xanh lá cây.",
+"lang": "vi"
+},
+{
+"k": "516831d4",
+"text": "Chiếc bút sáp màu cam. Bé tìm hộp màu xanh lá cây nhé",
+"lang": "vi"
+},
+{
+"k": "bd4d6bcc",
+"text": "Chiếc bút sáp màu cam, hộp màu cam.",
+"lang": "vi"
+},
+{
+"k": "979ae22f",
+"text": "Chiếc bút sáp màu cam. Bé tìm hộp màu cam nhé",
+"lang": "vi"
+},
+{
+"k": "39d21f33",
+"text": "Chiếc bút sáp màu cam, hộp màu tím.",
+"lang": "vi"
+},
+{
+"k": "e3f9524a",
+"text": "Chiếc bút sáp màu cam. Bé tìm hộp màu tím nhé",
+"lang": "vi"
+},
+{
+"k": "c01d569d",
+"text": "chiếc bút sáp màu tím",
+"lang": "vi"
+},
+{
+"k": "1a863f3d",
+"text": "Chiếc bút sáp màu tím",
+"lang": "vi"
+},
+{
+"k": "59ed00a8",
+"text": "Chiếc bút sáp màu tím, hộp màu xanh lá cây.",
+"lang": "vi"
+},
+{
+"k": "1b8c1001",
+"text": "Chiếc bút sáp màu tím. Bé tìm hộp màu xanh lá cây nhé",
+"lang": "vi"
+},
+{
+"k": "27a8ba79",
+"text": "Chiếc bút sáp màu tím, hộp màu cam.",
+"lang": "vi"
+},
+{
+"k": "cee14b7a",
+"text": "Chiếc bút sáp màu tím. Bé tìm hộp màu cam nhé",
+"lang": "vi"
+},
+{
+"k": "ec2a4d8f",
+"text": "Chiếc bút sáp màu tím. Bé tìm hộp màu tím nhé",
+"lang": "vi"
+},
+{
+"k": "19482ad9",
+"text": "Cô cần hai chiếc bút sáp màu tím. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "ab08caea",
+"text": "Đúng rồi, hai chiếc bút sáp màu tím! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "5d5dcb30",
+"text": "Cô cần ba chiếc bút sáp màu tím. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "3b7932a5",
+"text": "Đúng rồi, ba chiếc bút sáp màu tím! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "e8edd76c",
+"text": "Cô cần bốn chiếc bút sáp màu tím. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "4a4e1349",
+"text": "Đúng rồi, bốn chiếc bút sáp màu tím! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "2beeb825",
+"text": "Mình đang tìm chiếc bút sáp màu tím cơ!",
+"lang": "vi"
+},
+{
+"k": "6c3d516d",
+"text": "Ồ, đây là chiếc bút sáp màu tím.",
+"lang": "vi"
+},
+{
+"k": "473a3602",
+"text": "Ồ, đây là chiếc bút sáp màu cam.",
+"lang": "vi"
+},
+{
+"k": "22550468",
+"text": "Chiếc bút sáp màu tím, hộp màu đỏ.",
+"lang": "vi"
+},
+{
+"k": "6fcc3edd",
+"text": "Chiếc bút sáp màu tím. Bé tìm hộp màu đỏ nhé",
+"lang": "vi"
+},
+{
+"k": "1ec5d2f2",
+"text": "Chiếc bút sáp màu đỏ, hộp màu tím.",
+"lang": "vi"
+},
+{
+"k": "0c7e9073",
+"text": "Chiếc bút sáp màu đỏ. Bé tìm hộp màu tím nhé",
+"lang": "vi"
+},
+{
+"k": "cab02f3e",
+"text": "Cô cần hai chiếc bút sáp màu cam. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "d3cf5e6b",
+"text": "Đúng rồi, hai chiếc bút sáp màu cam! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "dd418097",
+"text": "Cô cần ba chiếc bút sáp màu cam. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "ee408170",
+"text": "Đúng rồi, ba chiếc bút sáp màu cam! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "a4287c13",
+"text": "Cô cần bốn chiếc bút sáp màu cam. Bé tìm giúp cô nhé!",
+"lang": "vi"
+},
+{
+"k": "5bdc8d94",
+"text": "Đúng rồi, bốn chiếc bút sáp màu cam! Bé giỏi quá!",
+"lang": "vi"
+},
+{
+"k": "fdc8311c",
+"text": "Mình đang tìm chiếc bút sáp màu cam cơ!",
+"lang": "vi"
+},
+{
+"k": "6b37f57c",
+"text": "Chiếc bút sáp màu cam, hộp màu vàng.",
+"lang": "vi"
+},
+{
+"k": "90a5f247",
+"text": "Chiếc bút sáp màu cam. Bé tìm hộp màu vàng nhé",
+"lang": "vi"
+},
+{
+"k": "d203db53",
+"text": "Chiếc bút sáp màu tím, hộp màu vàng.",
+"lang": "vi"
+},
+{
+"k": "f04b8e64",
+"text": "Chiếc bút sáp màu tím. Bé tìm hộp màu vàng nhé",
+"lang": "vi"
+},
+{
+"k": "1ee21770",
+"text": "Chiếc bút sáp màu vàng, hộp màu cam.",
+"lang": "vi"
+},
+{
+"k": "5968012b",
+"text": "Chiếc bút sáp màu vàng. Bé tìm hộp màu cam nhé",
+"lang": "vi"
+},
+{
+"k": "96678c57",
+"text": "Chiếc bút sáp màu vàng, hộp màu tím.",
+"lang": "vi"
+},
+{
+"k": "bf744b56",
+"text": "Chiếc bút sáp màu vàng. Bé tìm hộp màu tím nhé",
+"lang": "vi"
+},
+{
+"k": "06c41ae4",
+"text": "Chiếc bút sáp màu cam, hộp màu xanh dương.",
+"lang": "vi"
+},
+{
+"k": "bb5045e7",
+"text": "Chiếc bút sáp màu cam. Bé tìm hộp màu xanh dương nhé",
+"lang": "vi"
+},
+{
+"k": "c5ab7d40",
+"text": "Chiếc bút sáp màu xanh dương, hộp màu cam.",
+"lang": "vi"
+},
+{
+"k": "3e30435b",
+"text": "Chiếc bút sáp màu xanh dương. Bé tìm hộp màu cam nhé",
+"lang": "vi"
+},
+{
+"k": "379777ee",
+"text": "Bé hai đến ba tuổi",
+"lang": "vi"
+},
+{
+"k": "2ba40136",
+"text": "Bé bốn đến năm tuổi",
+"lang": "vi"
+},
+{
+"k": "3cbad8d9",
+"text": "Bé chạm vào từng chú gấu bông để đếm nhé",
+"lang": "vi"
+},
+{
+"k": "26047453",
+"text": "Bé chạm vào từng quả táo để đếm nhé",
+"lang": "vi"
+},
+{
+"k": "639a0913",
+"text": "Bé đếm thử xem nhé",
+"lang": "vi"
+},
+{
+"k": "40b46493",
+"text": "Bên nào có nhiều chiếc ô tô hơn?",
+"lang": "vi"
+},
+{
+"k": "000f2208",
+"text": "Bên nào có nhiều con chim hơn?",
+"lang": "vi"
+},
+{
+"k": "fbc79af7",
+"text": "Bên nào có nhiều con cá hơn?",
+"lang": "vi"
+},
+{
+"k": "ddb00e6c",
+"text": "Bên nào có nhiều quả chuối hơn?",
+"lang": "vi"
+},
+{
+"k": "bb6b037c",
+"text": "Bên nào có nhiều quả táo hơn?",
+"lang": "vi"
+},
+{
+"k": "759a2dc6",
+"text": "Bên nào có ít bông hoa hơn?",
+"lang": "vi"
+},
+{
+"k": "54bfcddd",
+"text": "Bên nào có ít chiếc ô tô hơn?",
+"lang": "vi"
+},
+{
+"k": "79b8b563",
+"text": "Bên nào có ít chú gà con hơn?",
+"lang": "vi"
+},
+{
+"k": "478ef125",
+"text": "Bên nào có ít con cá hơn?",
+"lang": "vi"
+},
+{
+"k": "b646e686",
+"text": "Bên nào có ít quả táo hơn?",
+"lang": "vi"
+},
+{
+"k": "1989c58b",
+"text": "Chạm để đếm nào!",
+"lang": "vi"
+},
+{
+"k": "89ac6105",
+"text": "Có ba bông hoa",
+"lang": "vi"
+},
+{
+"k": "d579465e",
+"text": "Có ba chú gà con",
+"lang": "vi"
+},
+{
+"k": "40c1eb6d",
+"text": "Có ba chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "d56fdf24",
+"text": "Có ba con cá",
+"lang": "vi"
+},
+{
+"k": "74257a19",
+"text": "Có ba quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "2dbb6a8f",
+"text": "Có ba quả chuối",
+"lang": "vi"
+},
+{
+"k": "8800e1f7",
+"text": "Có ba quả táo",
+"lang": "vi"
+},
+{
+"k": "b9f4520e",
+"text": "Có bảy bông hoa",
+"lang": "vi"
+},
+{
+"k": "2e1083a7",
+"text": "Có bảy chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "299cf481",
+"text": "Có bảy chú gà con",
+"lang": "vi"
+},
+{
+"k": "ee6caa16",
+"text": "Có bảy chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "a0d09eae",
+"text": "Có bảy con chim",
+"lang": "vi"
+},
+{
+"k": "09f5519f",
+"text": "Có bảy con cá",
+"lang": "vi"
+},
+{
+"k": "8207044e",
+"text": "Có bảy ngôi sao",
+"lang": "vi"
+},
+{
+"k": "19c513d2",
+"text": "Có bảy quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "a7b8f7be",
+"text": "Có bảy quả chuối",
+"lang": "vi"
+},
+{
+"k": "dc3df70e",
+"text": "Có bảy quả táo",
+"lang": "vi"
+},
+{
+"k": "db2775bc",
+"text": "Có bốn chú gà con",
+"lang": "vi"
+},
+{
+"k": "eb4d1193",
+"text": "Có bốn chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "44860e9b",
+"text": "Có bốn con chim",
+"lang": "vi"
+},
+{
+"k": "ad2ee21a",
+"text": "Có bốn con cá",
+"lang": "vi"
+},
+{
+"k": "9c0b9153",
+"text": "Có bốn ngôi sao",
+"lang": "vi"
+},
+{
+"k": "32c120b1",
+"text": "Có bốn quả chuối",
+"lang": "vi"
+},
+{
+"k": "b5bab119",
+"text": "Có bốn quả táo",
+"lang": "vi"
+},
+{
+"k": "d078ef12",
+"text": "Có chín bông hoa",
+"lang": "vi"
+},
+{
+"k": "c2ab7b3b",
+"text": "Có chín chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "dedcc8fd",
+"text": "Có chín chú gà con",
+"lang": "vi"
+},
+{
+"k": "0bf38d7a",
+"text": "Có chín chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "914402da",
+"text": "Có chín con chim",
+"lang": "vi"
+},
+{
+"k": "af826ba2",
+"text": "Có chín ngôi sao",
+"lang": "vi"
+},
+{
+"k": "e76d087e",
+"text": "Có chín quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "95e1e92a",
+"text": "Có chín quả chuối",
+"lang": "vi"
+},
+{
+"k": "29407652",
+"text": "Có chín quả táo",
+"lang": "vi"
+},
+{
+"k": "279a72fe",
+"text": "Có hai bông hoa",
+"lang": "vi"
+},
+{
+"k": "f147cb77",
+"text": "Có hai chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "8ee37d06",
+"text": "Có hai chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "ce390efe",
+"text": "Có hai con chim",
+"lang": "vi"
+},
+{
+"k": "e606a8ef",
+"text": "Có hai con cá",
+"lang": "vi"
+},
+{
+"k": "77b79d1e",
+"text": "Có hai ngôi sao",
+"lang": "vi"
+},
+{
+"k": "46376ba2",
+"text": "Có hai quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "739f351e",
+"text": "Có hai quả táo",
+"lang": "vi"
+},
+{
+"k": "618bc80f",
+"text": "Có mười bông hoa",
+"lang": "vi"
+},
+{
+"k": "d4381322",
+"text": "Có mười chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "6473bb08",
+"text": "Có mười chú gà con",
+"lang": "vi"
+},
+{
+"k": "8a3d52c7",
+"text": "Có mười chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "b68e9097",
+"text": "Có mười con chim",
+"lang": "vi"
+},
+{
+"k": "652f5eee",
+"text": "Có mười con cá",
+"lang": "vi"
+},
+{
+"k": "dc8eec37",
+"text": "Có mười ngôi sao",
+"lang": "vi"
+},
+{
+"k": "a240785b",
+"text": "Có mười quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "4361459d",
+"text": "Có mười quả chuối",
+"lang": "vi"
+},
+{
+"k": "a53c1aad",
+"text": "Có mười quả táo",
+"lang": "vi"
+},
+{
+"k": "8c022253",
+"text": "Có một chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "492b0945",
+"text": "Có một chú gà con",
+"lang": "vi"
+},
+{
+"k": "bf195d12",
+"text": "Có một chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "eae9d9cb",
+"text": "Có một con cá",
+"lang": "vi"
+},
+{
+"k": "5a337dda",
+"text": "Có một ngôi sao",
+"lang": "vi"
+},
+{
+"k": "62f381a6",
+"text": "Có một quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "610e82e2",
+"text": "Có một quả chuối",
+"lang": "vi"
+},
+{
+"k": "04c723ba",
+"text": "Có một quả táo",
+"lang": "vi"
+},
+{
+"k": "1e39e8be",
+"text": "Có năm bông hoa",
+"lang": "vi"
+},
+{
+"k": "47273837",
+"text": "Có năm chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "9c6b2671",
+"text": "Có năm chú gà con",
+"lang": "vi"
+},
+{
+"k": "d46e9ac6",
+"text": "Có năm chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "ed1d59be",
+"text": "Có năm con chim",
+"lang": "vi"
+},
+{
+"k": "a80612af",
+"text": "Có năm con cá",
+"lang": "vi"
+},
+{
+"k": "00a6bfde",
+"text": "Có năm ngôi sao",
+"lang": "vi"
+},
+{
+"k": "5eec5362",
+"text": "Có năm quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "34cc485e",
+"text": "Có năm quả táo",
+"lang": "vi"
+},
+{
+"k": "1a81074d",
+"text": "Có sáu bông hoa",
+"lang": "vi"
+},
+{
+"k": "31cfe804",
+"text": "Có sáu chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "e308bdf6",
+"text": "Có sáu chú gà con",
+"lang": "vi"
+},
+{
+"k": "1313c015",
+"text": "Có sáu chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "c37bdf65",
+"text": "Có sáu con chim",
+"lang": "vi"
+},
+{
+"k": "d882e1fc",
+"text": "Có sáu con cá",
+"lang": "vi"
+},
+{
+"k": "55f2919d",
+"text": "Có sáu ngôi sao",
+"lang": "vi"
+},
+{
+"k": "d9b61551",
+"text": "Có sáu quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "11ca8237",
+"text": "Có sáu quả chuối",
+"lang": "vi"
+},
+{
+"k": "488dc48f",
+"text": "Có sáu quả táo",
+"lang": "vi"
+},
+{
+"k": "0460243e",
+"text": "Có tám bông hoa",
+"lang": "vi"
+},
+{
+"k": "7b7977b7",
+"text": "Có tám chiếc ô tô",
+"lang": "vi"
+},
+{
+"k": "b44cdef1",
+"text": "Có tám chú gà con",
+"lang": "vi"
+},
+{
+"k": "df177e46",
+"text": "Có tám chú gấu bông",
+"lang": "vi"
+},
+{
+"k": "28a0903e",
+"text": "Có tám con chim",
+"lang": "vi"
+},
+{
+"k": "20c6322f",
+"text": "Có tám con cá",
+"lang": "vi"
+},
+{
+"k": "9221ef5e",
+"text": "Có tám ngôi sao",
+"lang": "vi"
+},
+{
+"k": "2dc82fe2",
+"text": "Có tám quả bóng bay",
+"lang": "vi"
+},
+{
+"k": "e923532e",
+"text": "Có tám quả chuối",
+"lang": "vi"
+},
+{
+"k": "125adfde",
+"text": "Có tám quả táo",
+"lang": "vi"
+},
+{
+"k": "324db362",
+"text": "Hai hình này chưa đi cùng nhau, bé thử lại nhé",
+"lang": "vi"
+},
+{
+"k": "4c96d531",
+"text": "Đúng rồi, ba nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "b3e33471",
+"text": "Đúng rồi, ba ít hơn bảy",
+"lang": "vi"
+},
+{
+"k": "c416cbd6",
+"text": "Đúng rồi, ba ít hơn bốn",
+"lang": "vi"
+},
+{
+"k": "1205dcb5",
+"text": "Đúng rồi, ba ít hơn chín",
+"lang": "vi"
+},
+{
+"k": "39e04b22",
+"text": "Đúng rồi, ba ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "3212e461",
+"text": "Đúng rồi, ba ít hơn năm",
+"lang": "vi"
+},
+{
+"k": "cf575c24",
+"text": "Đúng rồi, ba ít hơn sáu",
+"lang": "vi"
+},
+{
+"k": "9f26d631",
+"text": "Đúng rồi, ba ít hơn tám",
+"lang": "vi"
+},
+{
+"k": "cf29d2ed",
+"text": "Đúng rồi, bảy nhiều hơn ba",
+"lang": "vi"
+},
+{
+"k": "7bf8dd8e",
+"text": "Đúng rồi, bảy nhiều hơn hai",
+"lang": "vi"
+},
+{
+"k": "d45bd592",
+"text": "Đúng rồi, bảy nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "f0c4732a",
+"text": "Đúng rồi, bảy nhiều hơn năm",
+"lang": "vi"
+},
+{
+"k": "df0bb32f",
+"text": "Đúng rồi, bảy nhiều hơn sáu",
+"lang": "vi"
+},
+{
+"k": "6c72f389",
+"text": "Đúng rồi, bảy ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "9ed42238",
+"text": "Đúng rồi, bảy ít hơn tám",
+"lang": "vi"
+},
+{
+"k": "da43958d",
+"text": "Đúng rồi, bốn nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "c80d6575",
+"text": "Đúng rồi, bốn ít hơn bảy",
+"lang": "vi"
+},
+{
+"k": "f56ee191",
+"text": "Đúng rồi, bốn ít hơn chín",
+"lang": "vi"
+},
+{
+"k": "54d3916e",
+"text": "Đúng rồi, bốn ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "da5fdd60",
+"text": "Đúng rồi, bốn ít hơn sáu",
+"lang": "vi"
+},
+{
+"k": "1e4bee85",
+"text": "Đúng rồi, bốn ít hơn tám",
+"lang": "vi"
+},
+{
+"k": "c25d43fb",
+"text": "Đúng rồi, chín nhiều hơn ba",
+"lang": "vi"
+},
+{
+"k": "5c329d48",
+"text": "Đúng rồi, chín nhiều hơn bảy",
+"lang": "vi"
+},
+{
+"k": "5355215f",
+"text": "Đúng rồi, chín nhiều hơn bốn",
+"lang": "vi"
+},
+{
+"k": "e0cb0ec4",
+"text": "Đúng rồi, chín nhiều hơn hai",
+"lang": "vi"
+},
+{
+"k": "f730f560",
+"text": "Đúng rồi, chín nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "d8c86690",
+"text": "Đúng rồi, chín nhiều hơn năm",
+"lang": "vi"
+},
+{
+"k": "c21ed961",
+"text": "Đúng rồi, chín nhiều hơn sáu",
+"lang": "vi"
+},
+{
+"k": "c743e5c4",
+"text": "Đúng rồi, chín nhiều hơn tám",
+"lang": "vi"
+},
+{
+"k": "296a254b",
+"text": "Đúng rồi, chín ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "29cfac68",
+"text": "Đúng rồi, hai ít hơn bảy",
+"lang": "vi"
+},
+{
+"k": "2190013f",
+"text": "Đúng rồi, hai ít hơn bốn",
+"lang": "vi"
+},
+{
+"k": "164f0a76",
+"text": "Đúng rồi, hai ít hơn chín",
+"lang": "vi"
+},
+{
+"k": "952352ed",
+"text": "Đúng rồi, hai ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "b0ecea70",
+"text": "Đúng rồi, hai ít hơn năm",
+"lang": "vi"
+},
+{
+"k": "99a3f981",
+"text": "Đúng rồi, hai ít hơn sáu",
+"lang": "vi"
+},
+{
+"k": "9ec905e4",
+"text": "Đúng rồi, hai ít hơn tám",
+"lang": "vi"
+},
+{
+"k": "4e5b1832",
+"text": "Đúng rồi, mười nhiều hơn ba",
+"lang": "vi"
+},
+{
+"k": "adf569ef",
+"text": "Đúng rồi, mười nhiều hơn bảy",
+"lang": "vi"
+},
+{
+"k": "9c0fee44",
+"text": "Đúng rồi, mười nhiều hơn bốn",
+"lang": "vi"
+},
+{
+"k": "a004ac2f",
+"text": "Đúng rồi, mười nhiều hơn chín",
+"lang": "vi"
+},
+{
+"k": "2aff0a4f",
+"text": "Đúng rồi, mười nhiều hơn hai",
+"lang": "vi"
+},
+{
+"k": "bcd535cb",
+"text": "Đúng rồi, mười nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "76c7e657",
+"text": "Đúng rồi, mười nhiều hơn năm",
+"lang": "vi"
+},
+{
+"k": "7519d01e",
+"text": "Đúng rồi, mười nhiều hơn sáu",
+"lang": "vi"
+},
+{
+"k": "0a535847",
+"text": "Đúng rồi, mười nhiều hơn tám",
+"lang": "vi"
+},
+{
+"k": "e807901f",
+"text": "Đúng rồi, một ít hơn ba",
+"lang": "vi"
+},
+{
+"k": "59b97434",
+"text": "Đúng rồi, một ít hơn bảy",
+"lang": "vi"
+},
+{
+"k": "49c96e53",
+"text": "Đúng rồi, một ít hơn bốn",
+"lang": "vi"
+},
+{
+"k": "0812ccca",
+"text": "Đúng rồi, một ít hơn chín",
+"lang": "vi"
+},
+{
+"k": "62e914f1",
+"text": "Đúng rồi, một ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "d9342b85",
+"text": "Đúng rồi, một ít hơn sáu",
+"lang": "vi"
+},
+{
+"k": "a5483390",
+"text": "Đúng rồi, một ít hơn tám",
+"lang": "vi"
+},
+{
+"k": "0144f281",
+"text": "Đúng rồi, năm nhiều hơn bốn",
+"lang": "vi"
+},
+{
+"k": "f4ff67da",
+"text": "Đúng rồi, năm nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "368c4184",
+"text": "Đúng rồi, năm ít hơn bảy",
+"lang": "vi"
+},
+{
+"k": "9efd0d5a",
+"text": "Đúng rồi, năm ít hơn chín",
+"lang": "vi"
+},
+{
+"k": "c56f7341",
+"text": "Đúng rồi, năm ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "da9ee275",
+"text": "Đúng rồi, năm ít hơn sáu",
+"lang": "vi"
+},
+{
+"k": "8ba78a20",
+"text": "Đúng rồi, năm ít hơn tám",
+"lang": "vi"
+},
+{
+"k": "c194a486",
+"text": "Đúng rồi, sáu nhiều hơn ba",
+"lang": "vi"
+},
+{
+"k": "ad4c43a8",
+"text": "Đúng rồi, sáu nhiều hơn bốn",
+"lang": "vi"
+},
+{
+"k": "e23f74eb",
+"text": "Đúng rồi, sáu nhiều hơn hai",
+"lang": "vi"
+},
+{
+"k": "66e1c057",
+"text": "Đúng rồi, sáu nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "c19448d3",
+"text": "Đúng rồi, sáu nhiều hơn năm",
+"lang": "vi"
+},
+{
+"k": "8ac46007",
+"text": "Đúng rồi, sáu ít hơn bảy",
+"lang": "vi"
+},
+{
+"k": "c6a4fd57",
+"text": "Đúng rồi, sáu ít hơn chín",
+"lang": "vi"
+},
+{
+"k": "4ff34f64",
+"text": "Đúng rồi, sáu ít hơn mười",
+"lang": "vi"
+},
+{
+"k": "a4705dff",
+"text": "Đúng rồi, sáu ít hơn tám",
+"lang": "vi"
+},
+{
+"k": "c8615699",
+"text": "Đúng rồi, tám nhiều hơn ba",
+"lang": "vi"
+},
+{
+"k": "45b971fe",
+"text": "Đúng rồi, tám nhiều hơn bảy",
+"lang": "vi"
+},
+{
+"k": "37f76785",
+"text": "Đúng rồi, tám nhiều hơn bốn",
+"lang": "vi"
+},
+{
+"k": "db41e052",
+"text": "Đúng rồi, tám nhiều hơn hai",
+"lang": "vi"
+},
+{
+"k": "74ebd176",
+"text": "Đúng rồi, tám nhiều hơn một",
+"lang": "vi"
+},
+{
+"k": "1aa57cee",
+"text": "Đúng rồi, tám nhiều hơn năm",
+"lang": "vi"
+},
+{
+"k": "fd8e56fb",
+"text": "Đúng rồi, tám nhiều hơn sáu",
+"lang": "vi"
+},
+{
+"k": "4cb60906",
+"text": "Đúng rồi, tám ít hơn chín",
+"lang": "vi"
+},
+{
+"k": "8a1a253d",
+"text": "Đúng rồi, tám ít hơn mười",
+"lang": "vi"
+}
+]
