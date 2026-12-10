@@ -15,7 +15,7 @@ const dec=a=>new Promise((ok,no)=>{const c=ctx();if(!c)return no();const r=c.dec
 function get(k){if(bufs.has(k))return Promise.resolve(bufs.get(k));if(miss.has(k))return Promise.resolve(null);if(pend.has(k))return pend.get(k);
  const p=fetch(base+'giong/'+k+'.mp3').then(r=>{if(!r.ok){miss.add(k);return null}return r.arrayBuffer()}).then(a=>a&&a.byteLength?dec(a):null).then(b=>{if(b)bufs.set(k,b);return b}).catch(()=>null).finally(()=>pend.delete(k));pend.set(k,p);return p}
 function tts(t,l,o){return new Promise(r=>{if(!syn)return r();try{const u=new SpeechSynthesisUtterance(t);u.lang=l==='en'?'en-US':'vi-VN';const v=l==='en'?enV:viV;if(v)u.voice=v;u.rate=l==='en'?.8:((o&&o.rate)||.9);u.pitch=(o&&o.pitch)||1.15;
- let d=false;const f=()=>{if(!d){d=true;r()}};u.onend=f;u.onerror=f;setTimeout(f,Math.max(1800,t.length*110));syn.speak(u)}catch(e){r()}})}
+ let d=false;const f=()=>{if(!d){d=true;r()}};u.onend=f;u.onerror=f;setTimeout(f,Math.max(2500,t.length*180));syn.speak(u)}catch(e){r()}})}
 let cur=null;
 function halt(){if(cur){try{cur.onended=null;cur.stop()}catch(e){}cur=null}}
 /* Có file thì luôn phát giọng Hoài My qua WebAudio; chỉ câu thật sự chưa có file mới dùng giọng máy */

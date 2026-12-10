@@ -257,8 +257,8 @@ function mFind(c){const tk=RUN;const s=scene(c.bg);const tg=c.target||pick(c.poo
  const chip=document.createElement('div');chip.className='chip';chip.innerHTML=`<span class="t">${im(c.box||'ro')}</span><span id="cnt">0</span>/${k} <span class="t">${im(tg[0])}</span>`;s.appendChild(chip);
  let got=0;talk(c.text(NUMW[k],tg[1]));
  return new Promise(res=>{list.forEach((x,i)=>{const [px,py]=slots(c.bg)[i];const b=item(s,x[0],px,py,x[1]);b._pos=()=>slots(c.bg)[i];b.dataset.ok=x[0]===tg[0]?1:0;
-  onTap(b,()=>{if(busy||b.classList.contains('gone'))return;if(x[0]===tg[0]){got++;pip(got);b.classList.add('gone');flyTo(b,chip);$('#cnt').textContent=got;say(NUMW[got]);
-    if(got===k){busy=true;setTimeout(async()=>{if(tk!==RUN)return;ding();hop();await talk(c.done(NUMW[k],tg[1]));if(tk===RUN){busy=false;res()}},500)}}
+  onTap(b,()=>{if(busy||b.classList.contains('gone'))return;if(x[0]===tg[0]){got++;pip(got);b.classList.add('gone');flyTo(b,chip);$('#cnt').textContent=got;const sp=say(NUMW[got]);
+    if(got===k){busy=true;setTimeout(async()=>{await sp;if(tk!==RUN)return;ding();hop();await talk(c.done(NUMW[k],tg[1]));if(tk===RUN){busy=false;res()}},500)}}
    else miss(['Ồ, đây là '+x[1]+'.','Mình đang tìm '+tg[1]+' cơ!'],b)})})})}
 
 /* Hộp đích ở phía dưới (giỏ, thùng, tủ, hộp màu, mâm) */
@@ -270,8 +270,8 @@ function boxes(s,defs){const n=defs.length;
 function mSort(c){const tk=RUN;const s=scene(c.bg);const G=c.groups;const list=shuffle(G.flatMap((g,gi)=>shuffle(g.items).slice(0,c.per).map(x=>[x[0],x[1],gi])));
  const T=boxes(s,G.map((g,gi)=>({k:gi,box:g.box,label:g.label,col:g.col})));const pos=topRow(c.bg,list.length);let left=list.length;
  talk(c.text);
- return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}const x=el._x;if(+t.dataset.k===x[2]){el.classList.add('gone');clearSel();t.querySelector('.in').insertAdjacentHTML('beforeend','<span>'+im(x[0])+'</span>');ding();say(c.ok?c.ok(x,G[x[2]]):x[1]);left--;
-    if(!left){busy=true;setTimeout(async()=>{if(tk!==RUN)return;hop();await talk(c.done);if(tk===RUN){busy=false;res()}},600)}}
+ return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}const x=el._x;if(+t.dataset.k===x[2]){el.classList.add('gone');clearSel();t.querySelector('.in').insertAdjacentHTML('beforeend','<span>'+im(x[0])+'</span>');ding();const sp=say(c.ok?c.ok(x,G[x[2]]):x[1]);left--;
+    if(!left){busy=true;setTimeout(async()=>{await sp;if(tk!==RUN)return;hop();await talk(c.done);if(tk===RUN){busy=false;res()}},600)}}
    else{t.classList.add('no');setTimeout(()=>t.classList.remove('no'),420);miss(c.wrong(x,G[x[2]]),el)}};
   list.forEach((x,i)=>{const b=item(s,x[0],pos[i][0],pos[i][1],x[1]);b._pos=()=>topRow(c.bg,list.length)[i];b._x=x;b.dataset.k=x[2];draggable(b,()=>T,drop)});
   T.forEach(t=>t.onclick=()=>{if(busy||!selected)return;drop(selected,t)})})}
@@ -304,7 +304,7 @@ function mMatch(c){const tk=RUN;const s=scene(c.bg);const P=c.pairs;const n=P.le
  return new Promise(res=>{const drop=(el,t)=>{if(!t){back(el);return}const i=+el.dataset.i;const p=P[i];
    if(+t.dataset.i===i){el.classList.add('gone');clearSel();t.classList.add('done');
     if(c.shadow)t.querySelector('.pic').innerHTML=im(p[0]);else t.insertAdjacentHTML('beforeend','<span class="got">'+im(p[0])+'</span>');
-    ding();say(c.ok(p));left--;if(!left){busy=true;setTimeout(async()=>{if(tk!==RUN)return;hop();await talk(c.done);if(tk===RUN){busy=false;res()}},700)}}
+    ding();const sp=say(c.ok(p));left--;if(!left){busy=true;setTimeout(async()=>{await sp;if(tk!==RUN)return;hop();await talk(c.done);if(tk===RUN){busy=false;res()}},700)}}
    else{t.classList.add('no');setTimeout(()=>t.classList.remove('no'),420);miss(c.wrong(p,P[+t.dataset.i]),el)}};
   so.forEach((pi,j)=>{const b=item(s,P[pi][0],pos[j][0],pos[j][1],P[pi][1]);b._pos=()=>topRow(s.dataset.bg,n)[j];b.dataset.i=pi;draggable(b,()=>T,drop)});
   T.forEach(t=>onTap(t,()=>{if(busy||!selected)return;drop(selected,t)}))})}
