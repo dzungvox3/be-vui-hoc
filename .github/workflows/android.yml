@@ -1,4 +1,5 @@
 name: Dong goi app Android
+# Chạy lại khi sửa app Android hoặc file cài đã ký
 
 on:
   push:

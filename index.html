@@ -30,13 +30,13 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 "Baloo 2",syst
 button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation}
 button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
 .scr{display:none;min-height:100%;flex-direction:column}.scr.on{display:flex}
-.hero{position:relative;background:linear-gradient(var(--sky),var(--sky2));color:#fff;padding:22px max(5vw,16px) 90px;overflow:hidden}
-.hero h1{margin:0;font-size:clamp(38px,9vw,56px);line-height:1.05;font-weight:800;text-shadow:0 3px 0 rgba(0,0,0,.15)}
+.hero{position:relative;background:linear-gradient(var(--sky),var(--sky2));color:#fff;padding:22px 5vw 90px;padding:22px max(5vw,16px) 90px;overflow:hidden}
+.hero h1{margin:0;font-size:44px;font-size:clamp(38px,9vw,56px);line-height:1.05;font-weight:800;text-shadow:0 3px 0 rgba(0,0,0,.15)}
 .hero p{margin:4px 0 0;font-size:19px;font-weight:700;text-shadow:0 1px 3px rgba(0,40,90,.6),0 0 10px rgba(0,40,90,.35)}
-.hero svg.scene{position:absolute;inset:auto 0 0 0;width:100%;height:120px}
-.sunb{position:absolute;right:max(5vw,16px);top:14px;width:84px;height:84px}
+.hero svg.scene{position:absolute;left:0;right:0;bottom:0;inset:auto 0 0 0;width:100%;height:120px}
+.sunb{position:absolute;right:5vw;right:max(5vw,16px);top:14px;width:84px;height:84px}
 .bintrip{grid-column:1/-1;text-decoration:none;color:inherit;background:linear-gradient(135deg,#fff 55%,#ffe7e3)}.bintrip img{width:104px;height:120px;object-fit:contain;flex:none}
-.ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;padding:0 max(5vw,16px);margin-top:-56px;position:relative;max-width:1000px;width:100%;align-self:center}
+.ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;padding:0 5vw;padding:0 max(5vw,16px);margin-top:-56px;position:relative;max-width:1000px;width:100%;align-self:center}
 .age{display:flex;align-items:center;gap:16px;padding:18px;border-radius:28px;background:var(--card);box-shadow:0 8px 0 var(--sh),0 12px 26px rgba(0,0,0,.12);text-align:left;min-height:150px;transition:transform .12s}
 .age:active{transform:translateY(5px);box-shadow:0 3px 0 var(--sh)}
 .age svg{flex:none;width:110px;height:110px}
