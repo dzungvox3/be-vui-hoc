@@ -9,6 +9,8 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 import android.webkit.CookieManager;
+import android.webkit.RenderProcessGoneDetail;
+import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceError;
 import android.webkit.WebResourceRequest;
@@ -21,6 +23,11 @@ public class MainActivity extends Activity {
     static final String HOME = "https://dzungvox3.github.io/be-vui-hoc/";
     static final String HOST = "dzungvox3.github.io";
     static final String PATH = "/be-vui-hoc";
+    static final String OFFLINE = "file:///android_asset/offline.html";
+    // Nút Quay lại của máy: bấm nút quay lại đang hiện trên trang (nếu có)
+    static final String BACK_JS = "(function(){var b=[].slice.call(document.querySelectorAll("
+            + "'[data-back],#toMap')).filter(function(e){return e.offsetParent!==null});"
+            + "if(b.length){b[0].click();return 'ok'}return 'none'})()";
     private WebView web;
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -67,30 +74,37 @@ public class MainActivity extends Activity {
 
             @Override
             public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
-                if (r.isForMainFrame()) v.loadUrl("file:///android_asset/offline.html");
+                if (r.isForMainFrame()) v.loadUrl(OFFLINE);
             }
 
-            @SuppressWarnings("deprecation")
             @Override
-            public void onReceivedError(WebView v, int code, String desc, String url) {
-                if (Build.VERSION.SDK_INT < 23 && url != null && url.startsWith(HOME))
-                    v.loadUrl("file:///android_asset/offline.html");
+            public void onPageFinished(WebView v, String url) {
+                // Trang báo mất mạng: xoá lịch sử để nút Quay lại không kẹt
+                if (OFFLINE.equals(url)) v.clearHistory();
+            }
+
+            @Override
+            public boolean onRenderProcessGone(WebView v, RenderProcessGoneDetail d) {
+                // Máy yếu hết bộ nhớ: mở lại app thay vì bị văng
+                if (web == v) { ((android.view.ViewGroup) v.getParent()).removeView(v); v.destroy(); web = null; }
+                recreate();
+                return true;
             }
         });
 
-        if (state != null) web.restoreState(state);
-        else web.loadUrl(HOME);
+        if (state == null || web.restoreState(state) == null) web.loadUrl(HOME);
     }
 
     static boolean isOurs(Uri u) {
         if (u == null) return false;
         String sch = u.getScheme();
-        if ("file".equals(sch)) return "/android_asset/offline.html".equals(u.getPath());
+        if ("file".equals(sch)) return OFFLINE.equals(u.toString());
         return "https".equals(sch) && HOST.equals(u.getHost())
-                && u.getPath() != null && u.getPath().startsWith(PATH);
+                && u.getPath() != null && (u.getPath().equals(PATH) || u.getPath().startsWith(PATH + "/"));
     }
 
     private void hideBars() {
+        if (web == null) return;
         web.setSystemUiVisibility(View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
                 | View.SYSTEM_UI_FLAG_FULLSCREEN
                 | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
@@ -105,15 +119,19 @@ public class MainActivity extends Activity {
         if (hasFocus) hideBars();
     }
 
-    @Override protected void onResume() { super.onResume(); web.onResume(); hideBars(); }
-    @Override protected void onPause() { web.onPause(); CookieManager.getInstance().flush(); super.onPause(); }
-    @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
+    @Override protected void onResume() { super.onResume(); if (web != null) { web.onResume(); hideBars(); } }
+    @Override protected void onPause() { if (web != null) web.onPause(); CookieManager.getInstance().flush(); super.onPause(); }
+    @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); if (web != null) web.saveState(out); }
 
     @SuppressWarnings("deprecation")
     @Override
     public void onBackPressed() {
-        if (web.canGoBack()) web.goBack();
-        else super.onBackPressed();
+        if (web == null || OFFLINE.equals(web.getUrl())) { finish(); return; }
+        web.evaluateJavascript(BACK_JS, new ValueCallback<String>() {
+            @Override public void onReceiveValue(String r) {
+                if (r == null || !r.contains("ok")) finish();   // đang ở trang đầu: thoát app
+            }
+        });
     }
 
     @Override

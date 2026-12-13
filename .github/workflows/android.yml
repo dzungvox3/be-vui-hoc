@@ -62,13 +62,19 @@ jobs:
             adb shell input tap 1280 800
             sleep 15
             adb exec-out screencap -p > api${{ matrix.api }}-2-sau-cham.png
+            adb shell input keyevent KEYCODE_BACK
+            sleep 5
+            adb exec-out screencap -p > api${{ matrix.api }}-2b-sau-nut-quay-lai.png
+            adb shell pidof vn.bevuihoc.app > /dev/null && echo "SAU_QUAY_LAI_1: APP_CON_CHAY" | tee -a api${{ matrix.api }}-ketqua.txt || echo "SAU_QUAY_LAI_1: APP_DA_THOAT" | tee -a api${{ matrix.api }}-ketqua.txt
+            adb shell dumpsys package vn.bevuihoc.app | grep versionName | tee -a api${{ matrix.api }}-ketqua.txt || true
             adb shell am force-stop vn.bevuihoc.app
             adb shell svc wifi disable; adb shell svc data disable; adb shell cmd connectivity airplane-mode enable || adb shell settings put global airplane_mode_on 1
             sleep 5
             adb shell am start -W -n vn.bevuihoc.app/.MainActivity
             sleep 25
             adb exec-out screencap -p > api${{ matrix.api }}-3-offline.png
-            adb shell pidof vn.bevuihoc.app && echo "APP_DANG_CHAY" || echo "APP_KHONG_CHAY"
+            adb shell pidof vn.bevuihoc.app > /dev/null && echo "OFFLINE: APP_CON_CHAY" | tee -a api${{ matrix.api }}-ketqua.txt || echo "OFFLINE: APP_DA_THOAT" | tee -a api${{ matrix.api }}-ketqua.txt
+            adb shell dumpsys webviewupdate | grep -i "current webview package" | tee -a api${{ matrix.api }}-ketqua.txt || true
             adb logcat -d | grep -iE "chromium|AndroidRuntime|bevuihoc|FATAL" | tail -150 > api${{ matrix.api }}-logcat.txt || true
       - uses: actions/upload-artifact@v4
         if: always()

@@ -1,1 +1,4 @@
 *.keystore
+*.jks
+*.p12
+*.pk8
