@@ -56,6 +56,7 @@ jobs:
           script: |
             cat test-kind.txt; adb install -r test.apk
             adb shell dumpsys package vn.bevuihoc.app | grep -E "versionName|minSdk|targetSdk" || true
+            adb shell settings put secure immersive_mode_confirmations confirmed
             adb shell am start -W -n vn.bevuihoc.app/.MainActivity
             sleep 60
             adb exec-out screencap -p > api${{ matrix.api }}-1-online.png
@@ -66,6 +67,10 @@ jobs:
             sleep 5
             adb exec-out screencap -p > api${{ matrix.api }}-2b-sau-nut-quay-lai.png
             adb shell pidof vn.bevuihoc.app > /dev/null && echo "SAU_QUAY_LAI_1: APP_CON_CHAY" | tee -a api${{ matrix.api }}-ketqua.txt || echo "SAU_QUAY_LAI_1: APP_DA_THOAT" | tee -a api${{ matrix.api }}-ketqua.txt
+            adb shell input keyevent KEYCODE_BACK
+            sleep 4
+            adb shell pidof vn.bevuihoc.app > /dev/null && echo "SAU_QUAY_LAI_2: APP_CON_CHAY" | tee -a api${{ matrix.api }}-ketqua.txt || echo "SAU_QUAY_LAI_2: APP_DA_THOAT" | tee -a api${{ matrix.api }}-ketqua.txt
+            adb shell dumpsys activity activities | grep -E "ResumedActivity|mResumedActivity" | head -2 | tee -a api${{ matrix.api }}-ketqua.txt || true
             adb shell dumpsys package vn.bevuihoc.app | grep versionName | tee -a api${{ matrix.api }}-ketqua.txt || true
             adb shell am force-stop vn.bevuihoc.app
             adb shell svc wifi disable; adb shell svc data disable; adb shell cmd connectivity airplane-mode enable || adb shell settings put global airplane_mode_on 1
